@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T13:06-06:00",
+ "actualizado": "2026-11-29T13:32-06:00",
  "avisos": [
   {
    "titulo": "TSE publica los requisitos para integrar las Juntas Electorales Departamentales del 2027",
@@ -7,15 +7,36 @@
    "medio": "Prensa Libre",
    "resumen": "El Tribunal Supremo Electoral (TSE) publicó una guía con 10 requisitos obligatorios y ocho criterios deseables para quienes aspiren a integrar las juntas electorales en los…",
    "fecha": "2026-11-28T11:03:45-06:00"
+  },
+  {
+   "titulo": "Frente frío se acercará a Guatemala este lunes 30 de noviembre",
+   "enlace": "https://republica.com/actualidad/frente-frio-se-acercara-a-guatemala-este-lunes-30-de-noviembre-2026112816400",
+   "medio": "República",
+   "resumen": "La Conred advierte sobre posibles lluvias en el norte y el Caribe, mientras coordina la habilitación de albergues para atender a personas vulnerables.",
+   "fecha": "2026-11-28T16:40:00-06:00"
   }
  ],
  "eventos": [
   {
-   "titulo": "El Manchester United toca fondo en la Premier League",
-   "enlace": "https://emisorasunidas.com/deportes/2026/11/28/el-manchester-united-toca-fondo-en-la-premier-league/",
-   "medio": "Emisoras Unidas",
-   "resumen": "El Manchester United atraviesa uno de los momentos más complicados de su historia reciente. El equipo que juega en el emblemático \\'Teatro de los Sueños\\' parece vivir una…",
-   "fecha": "2026-11-28T10:54:05-06:00"
+   "titulo": "Unas 150 bandas musicales de todo el país participan en desfile navideño en la zona 1",
+   "enlace": "https://www.prensalibre.com/vida/escenario/unas-150-bandas-musicales-de-todo-el-pais-participan-en-desfile-navideno-en-la-zona-1/",
+   "medio": "Prensa Libre",
+   "resumen": "Al ritmo de villancicos y otras melodías festivas, músicos de los 22 departamentos de Guatemala recorren la Sexta Avenida en la 13 edición de este tradicional desfile.",
+   "fecha": "2026-11-28T18:46:45-06:00"
+  },
+  {
+   "titulo": "Bajas temperaturas de hasta 3 grados podrían afectar cultivos en siete departamentos del altiplano guatemalteco",
+   "enlace": "https://www.prensalibre.com/guatemala/comunitario/bajas-temperaturas-de-hasta-3-grados-podrian-afectar-cultivos-en-siete-departamentos-del-altiplano-guatemalteco/",
+   "medio": "Prensa Libre",
+   "resumen": "Las bajas temperaturas que se registrarán este fin de semana y hasta el lunes pueden afectar cultivos como frijol, maíz y café, entre otros.",
+   "fecha": "2026-11-28T15:17:43-06:00"
+  },
+  {
+   "titulo": "“Se me salió la cadera”: Alejandra Guzmán sale del escenario en camilla al inicio de su concierto",
+   "enlace": "https://www.prensalibre.com/vida/escenario/se-me-salio-la-cadera-alejandra-guzman-sale-del-escenario-en-camilla-al-inicio-de-su-concierto/",
+   "medio": "Prensa Libre",
+   "resumen": "Alejandra Guzmán vuelve a interrumpir un concierto tras sufrir un problema en la cadera, esta vez en la Ciudad de México. Varios videos registraron el incidente.",
+   "fecha": "2026-11-28T14:16:39-06:00"
   },
   {
    "titulo": "Conciertos, convivios y ofertas en más de 75 centros comerciales podrían complicar el tránsito este fin de semana",
@@ -25,25 +46,18 @@
    "fecha": "2026-11-27T16:07:47-06:00"
   },
   {
+   "titulo": "Alejandra Guzmán suspende concierto tras sufrir nueva lesión en la cadera",
+   "enlace": "https://www.publinews.gt/noticias/2026/11/28/alejandra-guzman-suspende-concierto-tras-sufrir-nueva-lesion-en-la-cadera/",
+   "medio": "Publinews",
+   "resumen": "La cantante mexicana fue retirada en camilla a pocos minutos de iniciar su espectáculo y trasladada a un hospital para recibir atención médica.",
+   "fecha": "2026-11-28T13:12:11-06:00"
+  },
+  {
    "titulo": "Desfile Navideño en La Sexta: conoce los horarios y puntos de formación",
    "enlace": "https://www.publinews.gt/tendencias/2026/11/28/desfile-navideno-en-la-sexta-conoce-los-horarios-y-puntos-de-formacion/",
    "medio": "Publinews",
    "resumen": "El ambiente navideño llegará al Centro Histórico de la Ciudad de Guatemala este sábado 28 de noviembre con la realización de la 13.ª",
    "fecha": "2026-11-27T21:36:00-06:00"
-  },
-  {
-   "titulo": "Shakira en Guatemala 2027: agotan las entradas de preventa y habilitan la venta general para el concierto del 23 de enero",
-   "enlace": "https://www.prensalibre.com/vida/escenario/shakira-en-guatemala-2027-agotan-las-entradas-de-preventa-y-habilitan-la-venta-general-para-el-concierto-del-23-de-enero/",
-   "medio": "Prensa Libre",
-   "resumen": "La cantante colombiana Shakira regresará a Guatemala y sus admiradores en el país podrán disfrutar de la exitosa gira mundial \"Las mujeres ya no lloran World Tour\".",
-   "fecha": "2026-11-27T14:00:00-06:00"
-  },
-  {
-   "titulo": "Festival de danza japonesa en el Centro Histórico",
-   "enlace": "https://www.prensalibre.com/vida/escenario/festival-de-danza-japonesa-en-el-centro-historico/",
-   "medio": "Prensa Libre",
-   "resumen": "Será una jornada en la que los guatemaltecos podrán disfrutar de diversas presentaciones de danza y una exposición de trajes tradicionales, entre otras actividades.",
-   "fecha": "2026-11-27T04:00:00-06:00"
   },
   {
    "titulo": "El Canto del Retorno ofrecerá dos conciertos gratuitos en Guatemala",
