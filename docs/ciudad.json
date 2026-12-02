@@ -1,13 +1,49 @@
 {
- "actualizado": "2026-11-30T18:19-06:00",
- "avisos": [],
+ "actualizado": "2026-12-02T03:22-06:00",
+ "avisos": [
+  {
+   "titulo": "En Guatemala se reportan avalanchas y flujos piroclásticos en los volcanes de Fuego y Santiaguito",
+   "enlace": "https://www.infobae.com/guatemala/2026/12/01/en-guatemala-se-reportan-avalanchas-y-flujos-piroclasticos-en-los-volcanes-de-fuego-y-santiaguito/",
+   "medio": "Infobae",
+   "resumen": "La Municipalidad de Quetzaltenango mantiene una restricción de cinco kilómetros alrededor de los domos de Santiaguito. La disposición, sustentada en un boletín especial por la…",
+   "fecha": "2026-12-01T14:49:02-06:00"
+  }
+ ],
  "eventos": [
   {
-   "titulo": "La ciudad de Guatemala desde la mirada artística: un encuentro con la identidad",
-   "enlace": "https://www.prensalibre.com/vida/escenario/la-ciudad-de-guatemala-desde-la-mirada-artistica-un-encuentro-con-la-identidad/",
+   "titulo": "La leyenda de “Vanushka” llega al Teatro Roma",
+   "enlace": "https://www.prensalibre.com/vida/escenario/la-leyenda-de-vanushka-llega-al-teatro-roma/",
    "medio": "Prensa Libre",
-   "resumen": "Un conversatorio que se realiza en el marco de los 250 años del traslado de la ciudad capital y conmemora los 55 años de la Feria Municipal del Libro.",
-   "fecha": "2026-11-30T16:00:00-06:00"
+   "resumen": "La historia de la gitana que ha intrigado e inspirado a Quetzaltenango durante décadas se presenta en esta puesta en escena.",
+   "fecha": "2026-12-01T07:47:38-06:00"
+  },
+  {
+   "titulo": "Concierto navideño de los Heraldos del Evangelio 2026: fecha, lugar y valor de las entradas",
+   "enlace": "https://www.prensalibre.com/vida/escenario/concierto-navideno-de-los-heraldos-del-evangelio-2026-fecha-lugar-y-valor-de-las-entradas/",
+   "medio": "Prensa Libre",
+   "resumen": "Con un coro infantil y una orquesta, los Heraldos del Evangelio rendirán homenaje al Niño Jesús en una velada de música y villancicos para toda la familia.",
+   "fecha": "2026-12-01T10:37:34-06:00"
+  },
+  {
+   "titulo": "“El Mesías” de Händel llega a Guatemala con dos conciertos y voces internacionales",
+   "enlace": "https://www.prensalibre.com/vida/escenario/el-mesias-de-handel-llega-a-guatemala-con-dos-conciertos-y-voces-internacionales/",
+   "medio": "Prensa Libre",
+   "resumen": "La emblemática obra reunirá a orquesta, coro y solistas en dos escenarios de la capital y Antigua Guatemala.",
+   "fecha": "2026-12-01T04:00:00-06:00"
+  },
+  {
+   "titulo": "Luis Miguel confirma su regreso a los escenarios con una gira para 2027",
+   "enlace": "https://www.publinews.gt/espectaculos/2026/12/01/luis-miguel-confirma-su-regreso-a-los-escenarios-con-una-gira-para-2027/",
+   "medio": "Publinews",
+   "resumen": "Luis Miguel confirmó una nueva gira para 2027. Conoce qué se sabe de sus conciertos y si Guatemala podría estar entre sus destinos.",
+   "fecha": "2026-11-30T21:52:26-06:00"
+  },
+  {
+   "titulo": "El espíritu navideño llega con un concierto inspirado en “El Cascanueces” en Guatemala",
+   "enlace": "https://www.publinews.gt/tendencias/2026/12/01/el-espiritu-navideno-llega-con-un-concierto-inspirado-en-el-cascanueces-en-guatemala/",
+   "medio": "Publinews",
+   "resumen": "La Orquesta Sinfónica Nacional ofrecerá un concierto navideño inspirado en “El Cascanueces”.",
+   "fecha": "2026-11-30T21:34:12-06:00"
   },
   {
    "titulo": "Shakira en Guatemala: estas son las localidades que aún están disponibles para el concierto",
@@ -15,27 +51,6 @@
    "medio": "Publinews",
    "resumen": "Según el listado de precios y localidades, varias áreas ya aparecen con el aviso de sold out (agotado).",
    "fecha": "2026-11-30T13:45:31-06:00"
-  },
-  {
-   "titulo": "Unas 150 bandas musicales de todo el país participan en desfile navideño en la zona 1",
-   "enlace": "https://www.prensalibre.com/vida/escenario/unas-150-bandas-musicales-de-todo-el-pais-participan-en-desfile-navideno-en-la-zona-1/",
-   "medio": "Prensa Libre",
-   "resumen": "Al ritmo de villancicos y otras melodías festivas, músicos de los 22 departamentos de Guatemala recorren la Sexta Avenida en la 13 edición de este tradicional desfile.",
-   "fecha": "2026-11-28T18:46:45-06:00"
-  },
-  {
-   "titulo": "Alejandra Guzmán suspende concierto tras sufrir nueva lesión en la cadera",
-   "enlace": "https://www.publinews.gt/noticias/2026/11/28/alejandra-guzman-suspende-concierto-tras-sufrir-nueva-lesion-en-la-cadera/",
-   "medio": "Publinews",
-   "resumen": "La cantante mexicana fue retirada en camilla a pocos minutos de iniciar su espectáculo y trasladada a un hospital para recibir atención médica.",
-   "fecha": "2026-11-28T13:12:11-06:00"
-  },
-  {
-   "titulo": "Desfile Navideño en La Sexta: conoce los horarios y puntos de formación",
-   "enlace": "https://www.publinews.gt/tendencias/2026/11/28/desfile-navideno-en-la-sexta-conoce-los-horarios-y-puntos-de-formacion/",
-   "medio": "Publinews",
-   "resumen": "El ambiente navideño llegará al Centro Histórico de la Ciudad de Guatemala este sábado 28 de noviembre con la realización de la 13.ª",
-   "fecha": "2026-11-27T21:36:00-06:00"
   }
  ],
  "cartelera": {
@@ -91,10 +106,6 @@
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/werwulf/"
    },
    {
-    "titulo": "Behemoth!",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/behemoth/"
-   },
-   {
     "titulo": "DUNE: PARTE 3",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/dune-parte-3-2/"
    },
@@ -121,6 +132,10 @@
    {
     "titulo": "The Rescue",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/the-rescue/"
+   },
+   {
+    "titulo": "Spider-man: Un Nuevo Día",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/spider-man-un-nuevo-da-2/"
    }
   ]
  }
