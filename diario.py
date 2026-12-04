@@ -1147,7 +1147,82 @@ def escribir_ciudad(noticias, alertas):
         json.dump(datos, f, ensure_ascii=False, indent=1)
 
 
+# ---------------------------------------------------------------- Noticias deportivas para Pedro.html
+# Titulares de Google Noticias (que junta Prensa Libre, Soy502, Diario de Centroamérica, ESPN, etc.)
+# Cada tema es una búsqueda; se guardan solo los de los últimos 2 días, sin repetidos.
+TEMAS_NOTICIAS = [
+    ("cremas", "Comunicaciones", ['"Comunicaciones" cremas', '"Comunicaciones" Liga Nacional fútbol', '"Comunicaciones FC"']),
+    ("liga", "Liga Nacional", ['"Liga Nacional" Guatemala fútbol', 'Liga Nacional Guatemala Apertura OR Clausura OR liguilla']),
+    ("seleccion", "Selección", ['"Selección de Guatemala" fútbol', 'Bicolor Guatemala selección convocatoria']),
+    ("concacaf", "Concacaf", ['"Copa Centroamericana" Concacaf', 'Concachampions OR "Copa de Campeones" Concacaf', '"Superliga Centroamericana" OR "Super Liga Centroamericana"', 'Concacaf torneo selección OR clubes']),
+    ("estadios", "Estadios", ['estadio remodelación Guatemala fútbol', 'estadio construcción Guatemala OR Centroamérica fútbol', 'estadio Doroteo Guamuch OR "Cementos Progreso" OR "Mateo Flores"']),
+    ("legion", "Legionarios", ['legionario guatemalteco fútbol', 'futbolista guatemalteco extranjero gol OR fichaje']),
+    ("rumores", "Rumores y polémicas", ['fichaje OR refuerzo Liga Nacional Guatemala', 'polémica fútbol guatemalteco', 'rumor fichaje Comunicaciones OR Municipal']),
+    ("combate", "Boxeo, UFC y WWE", ['UFC', 'WWE', 'boxeo pelea campeonato']),
+]
+MAX_POR_TEMA = 8
+
+
+def google_noticias(busqueda, horas=48):
+    url = ("https://news.google.com/rss/search?q=" + requests.utils.quote(busqueda + " when:2d")
+           + "&hl=es-419&gl=GT&ceid=GT:es-419")
+    try:
+        datos = feedparser.parse(descargar(url, timeout=20).content)
+    except Exception as err:
+        AVISOS.append(f"Google Noticias no respondió para «{busqueda}» ({type(err).__name__}).")
+        return []
+    limite = AHORA - dt.timedelta(hours=horas)
+    notas = []
+    for it in datos.entries:
+        titulo = limpiar_html(it.get("title", ""))
+        medio = ""
+        fuente = it.get("source") or {}
+        if isinstance(fuente, dict):
+            medio = fuente.get("title", "")
+        if medio and titulo.endswith(" - " + medio):
+            titulo = titulo[: -len(medio) - 3].strip()
+        elif " - " in titulo and not medio:
+            titulo, medio = titulo.rsplit(" - ", 1)
+        cuando = it.get("published_parsed")
+        fecha = dt.datetime.fromtimestamp(calendar.timegm(cuando), dt.timezone.utc).astimezone(TZ) if cuando else None
+        if not titulo or (fecha and fecha < limite):
+            continue
+        notas.append({"titulo": titulo, "medio": medio, "enlace": it.get("link", ""), "fecha": fecha})
+    return notas
+
+
+def escribir_noticias():
+    """Guarda docs/noticias.json con titulares por tema para la pestaña Fútbol y Deportes de Pedro.html."""
+    vistas = []
+    temas = []
+    for clave, nombre, busquedas in TEMAS_NOTICIAS:
+        juntas = []
+        for b in busquedas:
+            juntas += google_noticias(b)
+        juntas.sort(key=lambda n: n["fecha"] or AHORA - dt.timedelta(days=3), reverse=True)
+        elegidas = []
+        for n in juntas:
+            t = normal(n["titulo"])
+            if any(difflib.SequenceMatcher(None, t, v).ratio() > 0.72 for v in vistas):
+                continue
+            vistas.append(t)
+            elegidas.append({"titulo": n["titulo"], "medio": n["medio"], "enlace": n["enlace"],
+                             "fecha": n["fecha"].isoformat(timespec="minutes") if n["fecha"] else ""})
+            if len(elegidas) >= MAX_POR_TEMA:
+                break
+        temas.append({"id": clave, "nombre": nombre, "notas": elegidas})
+    datos = {"actualizado": AHORA.isoformat(timespec="minutes"), "temas": temas}
+    with open(os.path.join(SALIDA, "noticias.json"), "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=1)
+    return sum(len(t["notas"]) for t in temas)
+
+
 def main():
+    if "--noticias" in sys.argv:  # corrida rápida durante el día: solo actualiza noticias.json
+        print(f"Noticias: {escribir_noticias()} titulares.")
+        for a in AVISOS:
+            print("  -", a)
+        return
     noticias, alertas = juntar_noticias()
     proximos, resultados = leer_partidos()
     tabla, fuente_tabla = leer_tabla()
@@ -1164,6 +1239,10 @@ def main():
         escribir_ciudad(noticias, alertas)
     except Exception as err:
         AVISOS.append(f"No pude guardar ciudad.json ({type(err).__name__}).")
+    try:
+        escribir_noticias()
+    except Exception as err:
+        AVISOS.append(f"No pude guardar noticias.json ({type(err).__name__}).")
     total = sum(len(v) for v in noticias.values())  # incluye "Lo tuyo"
     print(f"Listo: {total} notas, {len(alertas)} alertas, {len(AVISOS)} avisos.")
     for a in AVISOS:
