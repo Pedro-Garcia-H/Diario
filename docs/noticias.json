@@ -1,0 +1,352 @@
+{
+ "actualizado": "2026-12-04T13:51-06:00",
+ "temas": [
+  {
+   "id": "cremas",
+   "nombre": "Comunicaciones",
+   "notas": [
+    {
+     "titulo": "Así quedaron los partidos de ida en el acceso a semifinales",
+     "medio": "La Voz de Xela",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNE9ZUEpuODRUa1NNY3JDc3J1VjV1Yk1BSHV5RlV3NnhLaTE2Umhqa0QtTXlQQ3p5WWluYnZFOHM2MXBwMnpTY0dPc2oyeXllZEFTWnZCRmdKN3FSc3dCUGlnUU5haTl5Yng4Qy1uSlN5a3VNdzlzcTY1WG9JaDlxV0kwTkV4Vk91NWV3ZnI4Z2RPVFNacGhxMQ?oc=5",
+     "fecha": "2026-12-04T10:45-06:00"
+    },
+    {
+     "titulo": "River Plate Vs Provincial Rosario: estadísticas y pronóstico",
+     "medio": "365Scores",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUzlEY2FUbFlnbl81OVAta2dsZjhKU0Y4dEVVeTl2X2t4YXVkaHhlOFRkSDBMNTRqU1ZHdzFTMzNiZ0NWTWtkQ0p4Y2E3cTNlVHRMbTN1ZExZOE5IeTZhamYyX094REMwaWxQbG9nZTNyY3VDNThvVDdmbmxjQ0E2ejNQdkhWU3JCNWZPRDJqaHFMbHFGcE5Pdy15aWtRMkJlVzlkMXFxcjJ3MmRmakNIVVJXUQ?oc=5",
+     "fecha": "2026-12-04T03:43-06:00"
+    },
+    {
+     "titulo": "Comu, entonado, busca cerrar una gira ideal",
+     "medio": "República de Corrientes",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFpWU003YWdtcTJabzFFX244OHh1cll6V0Z1QzdFZHVRQ0E5R043bUo0cHBncWliNm5nM2oyWDVxS3c1d1lvcDR0WUtDc2tGWDd1RDZtRUs3OENzRkRyMkpHRVdlVkRGd3BMQV9kMkt4RW15X0RWQzR5ZUtmUkIxaWxLajktdkRUOG8zZEln?oc=5",
+     "fecha": "2026-12-03T21:04-06:00"
+    },
+    {
+     "titulo": "Xelajú MC pide evitar la violencia en el partido ante Guastatoya",
+     "medio": "La Voz de Xela",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGEtNVRGRWJJMlBpZXBIQWxzUDdmMld6bHZxOW9jczNhUHgtbGt0ckl1SEJDRjhsMS1UV25jUHVRdnMtZzNfNkV4d1hENmNrWTZaVXJlOFdRUjhzazhuTmN3Wk9wN0FRS2FNamlIOGtGd0R5eVBvTml5VGpBYm5VcUI4MlBtcFlFWGhZbEkwVGFMQnZGaWM1VWp5MUZCQQ?oc=5",
+     "fecha": "2026-12-03T11:41-06:00"
+    },
+    {
+     "titulo": "Comunicaciones y Almirante Brown se enfrentan en la Promoción",
+     "medio": "Radio Zona",
+     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3E4MXJ2OVFJd0hBRmpFd2ZWMFlQRGx6ZGgxbmxCMHRZX2sweU9NZTNRMmttbHVub0dCN2xzeGhsNEgzQ09ja0J5Vms4c2UzVmpnMHRBRlhpNlZTOW9wOGdLQXZpbHJWd2FGVlkwak5rN2JReFNXVEp3RGYycWdMdTd2elN3ZllfU0Vob1M0TXM?oc=5",
+     "fecha": "2026-12-03T08:00-06:00"
+    },
+    {
+     "titulo": "Guastatoya vs. Xelajú MC (2 Dic., 2026) Resultados en Vivo",
+     "medio": "ESPN República Dominicana",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZnlDcjdMY2ltQ25faXpWdUNjMS1XcE5UVUduZ3RsUi1hUE1GMkhqVGZfTTA0Q1VUTHVEUDZwYmpUbHN6SmNMUHh4ZjRqLWUtTXdzZUIxNU5BU0xhRHRRa2tZNDJQWU1VT1ZXSzN1VW5OWlpsLU4yRHpUand0SlNTZHl4c21Yc0NiMnc?oc=5",
+     "fecha": "2026-12-02T23:20-06:00"
+    },
+    {
+     "titulo": "Previa | Liga de Primera Mercado Libre — Fecha 30 | Palestino vs Everton",
+     "medio": "Palestino",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXFreU9FRWJJQjVEbDNGbkVjNjE2aktNZ1VBWm9qOTB4eTc5b1AwUUFhbU8tcndjZ2l1SnQyakZoZFFNNUVQaHJIOFpHNmxIeFEtYnhjV1FaVmcxVVRnX1ZXS1Q2NlYtMTZHeE54S1RWY0hvYm5BVFFTT0QxT1pVN3U4RDNWRloxSk5JeThVMXBQQQ?oc=5",
+     "fecha": "2026-12-02T21:23-06:00"
+    },
+    {
+     "titulo": "Esto dice el Código Disciplinario sobre si Nacional pierde los puntos con Santa Fe por el gas pimienta",
+     "medio": "Bolavip",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVWk2UVhOeTluQzJOcTBBcHlRNW83UWZhXzRVWlJWclNXYnFvUE52WVFINmQwUGx6UmY4OHptOVZlcXRHSkFiMm5od2xyMUJlVnVCMnd1bnBYd1dWQ2VSbDhTckY4bVlGTExfMk14VEhjUjV6ZURGM3lETGxscDktM0tCWGFOMTdCdnEtejd1Ulg2OHpHOUxjS1dUcXN4bTJSeW0xMHhteXpRZTBzcVY1LUFNenMwM3FhMHVCb3FJMURlVFdtVzFFTlFpbWotUFkycUkzUtIB2gFBVV95cUxNMnQ4a2VCalQ3OW5WVEI4Y2RObmlXZENuMFdPUm9KRV9EY08wV2hjSzhnLTVvelItN3hfRUVQa3VNQ3BhT1Brbk1yUHNhZmlYOHpTazRBUlFrZHQ4bFNoTTB3YWttbFRKV0wxM2l4NTZlNWI4WlFXU3BpVmFraGxTTnNndEpmWEFsM2xqd1BxNlZIU1l0SktIOEZwaF9FUU9kTDBxV2JoOU9wdG9JVkpQV2ExUEloTmJCWldTT0hkakhJVVdQM3lNZUZHZFVGQjlpYVozaWlveFpfQQ?oc=5",
+     "fecha": "2026-12-02T18:27-06:00"
+    }
+   ]
+  },
+  {
+   "id": "liga",
+   "nombre": "Liga Nacional",
+   "notas": [
+    {
+     "titulo": "La Universidad con técnico de experiencia",
+     "medio": "Guatefutbol.com",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZU1yRDVKNURnaVVWTnJLeFA5TDMxdGpxWDZPbXVhNngzWnZEV3A1Nlo2SHB0RmNKN21CRm5YSW5XczlEOTlPTmVkbGdpekNIY3lqYWtQT09uSnhUdmVCOS0ydEg0Skg5TVI5OXBMYTJtNmJSeTA3bzlwT2EtOGFQS1YxNA?oc=5",
+     "fecha": "2026-12-04T11:30-06:00"
+    },
+    {
+     "titulo": "🔴 PRIMER PARTIDO DEL 2027; SELECCIÓN MEXICANA ANUNCIA AMISTOSO ANTE GUATEMALA La Selección Mexicana de Futbol ya se alista de cara a un nuevo año de competencia en donde tendrá la mira puesta tanto en las Semifinales de la Nations League como en la Copa Oro, y ante ello ya han anunciado como arrancará el MexTour 2027 con partidos de preparación. El Tricolor da a conocer que el próximo año, su primer partido del 2027, será ante su similar de Guatemala en duelo amistoso a celebrarse el domingo 31 de enero desde el Estadio Q2 de Austin, Texas, siendo este el regreso de México a dicha ciudad desde el 2021. Más información en comentarios 👇🏼",
+     "medio": "Facebook",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX2NQS2FFdFdsRlZxNzFid08tbTI4QldVZlJEeThvdWNnNHd0TGJMelZfZ2ZBaE5ydVpnWFZVazhBSnp3QmFYaDZ1OXdhaFVmVWRfd3pBenVzdVBBamFQV00wamxCZnA2bGtPMmJPazBRWW5kZkIyM3BxakRIcGctVVM0UUo0Mjg2emVVWi1nXzRrMGVTTXM0T3NOblRMek9YWXdPb2VDVE1aWjY0Mkh2REVBamJWRGpOemFsbzduanVNT0tYYUxZMUktSml0ZjBqRnYwZ3hncWZHakczTUdVSDJ2MA?oc=5",
+     "fecha": "2026-12-04T11:27-06:00"
+    },
+    {
+     "titulo": "Resultados de Fútbol",
+     "medio": "espn.com.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yQk5EdXJUeUVZZEZsdTkycUFzWlQ1NDhVM3ZlTTNqUXJ0TDZnb3dRN3p4Y01KZmJuaHhxcXU5blAtalMwVDdYZFlQNXpLRkFDUVlORjJFbmw4dnVvUnh0SE54VmJjUGEy?oc=5",
+     "fecha": "2026-12-04T11:14-06:00"
+    },
+    {
+     "titulo": "Xelajú MC vs Guastatoya en vivo: horario y dónde mirar el Playoffs de la Liga de Guatemala 2026 y el pase a Semifinales",
+     "medio": "Claro Sports",
+     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNkRVLXh2NGdKanZuRVpmRml5M1R2WHRfOVNJR2YxSkJGQy1Uc3lFOUtPbXk2TGV2YXI2Rlc4aHJ4M3p1RHItTDNjQ05jcW1vY2RjdE91eFlJU3ZxVC1nNEZjRTJxUjBtQVlCNW9XT0U2MTdXbzFKOHp0am9NZnNZdEIybjFESm03R2pNcElDQ3VSWDhLeUZXMFZqLWxnbXRTRjVCN2k3QWs4Z09wV1B1SjhOb1FoT3JMTnd2bkNDWkpSLWtZelZGNl9PbWVTeGwtbGxIWEVlMTcwM1BIWXhqb2xsUk1YMVZLdkhrSXN6bmJTSHQxa1ppeTBtZVRvVkJSa2JhZQ?oc=5",
+     "fecha": "2026-12-04T10:48-06:00"
+    },
+    {
+     "titulo": "Guatemala enfrentará a México en Austin: fecha del amistoso y venta de boletos",
+     "medio": "CRN Noticias",
+     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRY2lGU0tPYlhQMWRKTERQZk5jREt0WlE0NEN5dlBZYnNRR1NoNFJBNS1yRGo2T3ZERkp5MVAxTENzY2d3TjZvRTU1NVpsNENaUmxBTEJ3eXgtUDlzcEF1TFNmT1RlSXkzLW5VWmg2VW5nZFdGc1E?oc=5",
+     "fecha": "2026-12-04T09:12-06:00"
+    },
+    {
+     "titulo": "El Clausura 2027 de la Primera División ya tiene fecha de inicio",
+     "medio": "Guatefutbol.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1UxdTZ0Skd0WDkwaEE4OFZ2SXlLbDBCVVZDZzNtTm1Ycm1JZ3RyaGFZZDh5dmxtdmZOU1M5eURoMUxzLUY5X0Y5M2ZCY3h2TU1adGF0Y2VtYzJ2QXFfYjFKSUg0cTlUdEM4NG42Yy1xWkN3cy0zT2ZWSjZRaXN1X0FRTXVFd21QMFpFZlNNRnhpcENlN214N09ZT2Y3N1lkNlE?oc=5",
+     "fecha": "2026-12-04T09:00-06:00"
+    },
+    {
+     "titulo": "Copa del Rey: así quedaron los cruces de dieciseisavos de final",
+     "medio": "Tv Azteca Guatemala",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUxWclRXWHhlT21ISENDMm1sckxkb0dTMVBuZm4tb25EWWZMbHM0MFpWSmdJejczTTdnNFV1RTdKWUlQeVYxci1EMTJwRlNUYi1DNnB1b2VCOUQyTjZzM2N1SmFUbFA4dUZFeS13TEhZd2RVcGxDVlJqZkFTM0w3dE5HRnh5Q21Ob0hDa2w2X2xkRkY2RzQwWE1KTkVQRWs4LWtGZnNDbkE4UzVkLXc?oc=5",
+     "fecha": "2026-12-04T08:19-06:00"
+    },
+    {
+     "titulo": "Primera División Pone Fecha Al Arranque Del Clausura 2027",
+     "medio": "La Red 106.1 FM",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONlJldVg5S21IU2pGS1Q2dm1kVlRlVE52T3FoeW9WLTlCWEhZamxVNlE2UGxGSy1LZlhWN3AzYjZ2cWE0TVlXQnI4RWFER3RsemVRY0hKbnhtSU9uVTQ1amFQdnhyWmZGemlQUzNKblZQSkxucGN4WHY2c3F4WEVsOGllUk9JTnNMRmYydExXcEtvYnc?oc=5",
+     "fecha": "2026-12-04T08:14-06:00"
+    }
+   ]
+  },
+  {
+   "id": "seleccion",
+   "nombre": "Selección",
+   "notas": [
+    {
+     "titulo": "Arquímides Ordóñez expresa su disposición a volver a la Selección de Guatemala",
+     "medio": "Fútbol Centroamérica",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPejY0amcxYU9Mc0h6U2JaTVRKbEh2UkkzVEpJSkdVQlNBQnJmSk14YWlDQ1lNYzVPWnNHb0wyd29aTXhTREc1MGU2TmFSdUNzUlhRTWZIQjVMdlpiSHZCLW81YzdnVmV0QXBISVRGMzRBM3RNam1RYUJ5Nkh5Z1FIQXJYR0pCaEhtZXV3a2cyUExQX2dEOFVuZ3VSYy1zVjB6RFJpOUF1UmN1NGdZeVgtODdQYnhNYUVVV052ekZwQ3FTTTY1eU9ocElfWTc?oc=5",
+     "fecha": "2026-12-04T05:09-06:00"
+    },
+    {
+     "titulo": "Falta de recursos médicos, deportivos y económicos: futbolista renuncia a la Bicolor tras exponer deficiencias",
+     "medio": "La Hora",
+     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMEdsc2pDQjVLRXB5ZDQxSERYNWRXWW9OQnF5eWt5aEVON2trMnNaODhOdXpsX0NkSkZiaFZBTmYwZTQtT3pMQV9Yc1JfX3c4ZjJWcmhUUUxqRWsyM2kxWmF1SjVTR2dVOERMVzcwcGNtOVdPVTVNR2lmR2JSeXN5UjJEQXVtSGJWel9iMjJSdnNUdnEyakUxckpSdkp5M0d2YVQ4YUFFUWMtLVVHMFY2ZnA5TGNsUUdDQWVKbHJiZl9IZUJBVTN0WUNrcURldmlkSElkOTNVLTMtUmlZVTJNQ2lscXpNeEZKbnhCME5MeExMX2pyRVdYVWJ3bldpQlNuY3c?oc=5",
+     "fecha": "2026-12-03T19:14-06:00"
+    },
+    {
+     "titulo": "La Selección Mexicana ya tiene su primer rival para el 2027; el 31 de enero enfrentará a Guatemala",
+     "medio": "Cambio de Michoacán",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMk43c3NUcVl0UXlTbXNibThnNl9XX20wa1N2RV9YSHh2QThXQnhIODBkdnBMTUdDbEdHT1JtM0VMUDFIOWpJeDN2blJxZGpXRUpxQUZzUFAwWWozT2FyNm5LQllFQjlqUVNiNHVSSjhBS2hYUmZHMWVUTHlLcFZiSGRIbVFOS19XZFpXOEp2QlJ0blFzOHVzNS00aEx3Rk5SRkoyXzRQb3JscW4tam55aTNiV2dhTDQwZGZMNzQ0UjBDN3V5TnMwb1EydW5kME1BN0ktY25TLXg0UdIB2gFBVV95cUxQMk43c3NUcVl0UXlTbXNibThnNl9XX20wa1N2RV9YSHh2QThXQnhIODBkdnBMTUdDbEdHT1JtM0VMUDFIOWpJeDN2blJxZGpXRUpxQUZzUFAwWWozT2FyNm5LQllFQjlqUVNiNHVSSjhBS2hYUmZHMWVUTHlLcFZiSGRIbVFOS19XZFpXOEp2QlJ0blFzOHVzNS00aEx3Rk5SRkoyXzRQb3JscW4tam55aTNiV2dhTDQwZGZMNzQ0UjBDN3V5TnMwb1EydW5kME1BN0ktY25TLXg0UQ?oc=5",
+     "fecha": "2026-12-03T17:04-06:00"
+    },
+    {
+     "titulo": "Liga Nacional: Mixco consigue un valioso empate ante San Pedro en los cuartos de final del Apertura 2026",
+     "medio": "Prensa Libre",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVVNDOURDREowSDZEM0xCTVg3ZUphQ0JkRHB0alN6ZHNCc09laGxud003cE1vTDg1SHlucDJTOC1qR0pZUFJCaWNrRnNNZXJWOUdGUHR3Z19EM05qdkhCdVlSczFuZF85RE8tOEJlZkVJV2gxaTlBbzR6ZDB1VUdiRlJleWVrb2xibjB0X3ZPbmlFWWhCOXFMVHh0V2tDdzVPTlM5VVpmSjdRY1Z4UndPX2F2ZDVPd1FXV042eWZNY0t5T1BPbmN2NGRBNmM1YkY5Sm1hS3FxUmF5c0ZIdHBWN1U2QmRZR3RvcWUwV3VB?oc=5",
+     "fecha": "2026-12-03T17:00-06:00"
+    },
+    {
+     "titulo": "México anuncia partido amistoso contra Guatemala: ¿cuándo y dónde se jugará?",
+     "medio": "Tv Azteca Guatemala",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXdaazJwMmU1d3Q0SzU1NllObXdNaFNlOEpqTmQ1UGpxYUxhazcweXV0dGdPX3hmMkpCNUVlMFN3eHo5dTlUeTZhQ1ZEdEhUOTNZN2hCV28zY195ZWhYMXoyZ1QzcHRJSU9wQXNwSmd0XzFxaEs2VVJJWE92S25EUUxhRFJ6S0VOMUg3bDNvU0dNOUdhdXJBLWVfN2J5T2NpSFlHQWluR0hjXzBQc3l1cWFZa1RQdUNuYUdsUg?oc=5",
+     "fecha": "2026-12-03T14:29-06:00"
+    },
+    {
+     "titulo": "¡Reencuentro de oro en Austin! | La Selección Mexicana arrancará el 2027 ante la Guatemala de Luis Fernando Tena",
+     "medio": "Reporte Indigo",
+     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTUxNT3B2aUZEdzR5aGw2enNkaHcyeEVSVnNJLVhiRmxBY3FNeFNUSDBjZ0FsUFU1U0RIWEV1NmpiTVpLRk5aVTdpU0VuOXRmbEtGUkdfR2o0OFIxc0lqQ3RXWDR3QnlaQmJzNGhfQUJEbFdRN0JGb0M4b2xOUDU5eHRmQWprcmN1Q0VXU1NxX0NUYjBZSW5KRDE1R2NnbW92X19hU2VlRVhzMERRT2tmOGRtN2NoeWoxX0U2LXIyVkxBTVpJNUpUem1rdWxxNTNDWXhrNEFCcWNQZEJUQWU4RzRmWVNOaEtDTDl4Z25rRzdyNXNnakpLMXBPSQ?oc=5",
+     "fecha": "2026-12-03T12:41-06:00"
+    },
+    {
+     "titulo": "Selección Mexicana: Guatemala será el primer rival del Tri en 2027",
+     "medio": "sdpnoticias",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3NRMnlNRlVBdnJDdVVOaTBwNFNVWXRVdHJpOGFybXdZS0w5MGQ1ckRuY1V3OTEyY2lLbE8tNWdtb3BNcFlkTS1vY3RsVV9sQlRIdTExYThMM29pQV9KUXowbTZuUEdybTlMRHNybUVONzlKYmtwWnE5aldRZW9Cd3BpNDBMc3ZtNkMwbDNhU3RXcDJCTUQ0ZXg1SUZua2ZjZjB2UWJR?oc=5",
+     "fecha": "2026-12-03T12:37-06:00"
+    },
+    {
+     "titulo": "Selección de Guatemala: cuándo, dónde y contra quién disputará su primer partido de 2027",
+     "medio": "Prensa Libre",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWZhUEc0N09oREc5RDdxMzRKRC1NYmVMY3QzLTl5blJjMUhPRUZDREgxUE84bTNGWFJLUExfWVkyeHhJeFM2UGE5MmU4Z094UTYwd3dvd3BjU2EtV0haODRBZy0wZWt2eVBVRUVDSFBHWENzeG9YRlFia2h0c3dxQ2Q4Qzd3WEI0dmJmYktJZHZfWEFSTmwxU3B4ZkNiV1Z4NnhFb3NrYnoyVXJGOVh0bUljMGM1QnpRajA3MHl4X0J1R1lMSWtieElpNm8xNkVsbTN3T29sTQ?oc=5",
+     "fecha": "2026-12-03T12:25-06:00"
+    }
+   ]
+  },
+  {
+   "id": "concacaf",
+   "nombre": "Concacaf",
+   "notas": [
+    {
+     "titulo": "América Femenil lidera el ranking de clubes de Concacaf; siete equipos mexicanos figuran en el Top 20",
+     "medio": "Periódico Zócalo",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNREZWU0IzZlA5T2p5SG1tNTJFZXloN0c0UnNLWVNWTjdIR2M4ZXJMdk1mSGFydFNsVkFkNHVDTjdvckc0S1g1VGhGM2RIV0pTdE5ldk9SRms1Y3J3eS1qRVJxREdzZk5ZdDdteE5XRjZTRTBqcFBkTXEzR2hoejEyQktpWElwa3pveTNrVmJwSlhsUlFpekk3VWhObmd3czlrOTBDNHUwQ0NUelMzbnlrZXVlTFJPQ1BwUG5qRVQ2R0lMTUpYd1E?oc=5",
+     "fecha": "2026-12-04T13:37-06:00"
+    },
+    {
+     "titulo": "México Femenil se mide ante EU por el tercer puesto de la CONCACAF W",
+     "medio": "Estadio Deportes",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOTF0MmdBWnRkdDc1ODRIUXM4V2hnT3czQndSM2RUTGxzYTZ4SDQ5XzZ3WVBINC1MTDIwNmdlY244TzFwR3E1NHI2VGFkTy1kNlh6dzVRX2FPN01pNUhiUW43dnA4Z1ptZnBCa3NQOGZwS0pkWFJqbnhkTGVSaUtCMlBaM29IOU83UmRVRHhDT3U0anp5VmFweDVlSnV4Uk9tRmFzNURnUTlRYU5HN1J0QnUwMFN1TlhHaDBIcmhlZFVwOVE?oc=5",
+     "fecha": "2026-12-04T13:36-06:00"
+    },
+    {
+     "titulo": "Coloca Concacaf al América y Monterrey entre sus 3 mejores clubes femeniles",
+     "medio": "El Comentario",
+     "enlace": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uLXh4MzBxc3U0U3JfenJxSno1VjE1QjZxdWpncUFZcjE5U21SYzFCdnltcTJJNTN3c1BMM0t2eC1rRzR4NVdqMGFwNzNUZlU?oc=5",
+     "fecha": "2026-12-04T12:34-06:00"
+    },
+    {
+     "titulo": "Selección Mexicana Femenil enfrentará a Estados Unidos por el tercer lugar de la Concacaf W",
+     "medio": "El Informador",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZFdRNjRoWHJMSmhFaXJwaWJnMUE3Y0ZOek9vNUV1cmcxcjNPMU9scHhhMVlRT0p5NURLMXNxRWh4clhtRkRLaXBoV01raUxHNlJ6Y2pURjlnS3d0ZWdzZ1hnNnh3Z3dEUVlkcDVYV3JveXFuYkplVm1JejEyLUVFcFdmd0ducjJQZVduenM0akVYbFlSRXZuRUluVW82U0laUy1DTVYzQi1NQ1RpOU82SVJQQ3RaZ0NFYkhnQXVEaE1uMTNNM2U4Y1k1V2Jwa0pXNWtMTENMMEhqMUtzZ2fSAeMBQVVfeXFMTjdXS1VraXBST0dTU3ZGOGI5S2szeVZXSE9TS2xSVjJwTjFBalBWYTR0eXpCVlhBRkN2NV9sQ2hodTF3ZFdjTWx2WUxHOU5JS1RFZ0llUHFIM3dtb2IwZDAtbTVVcXVNM0g3dzJLRzZWN1dBUVh0b3R3TmZtcjJmUnNpTVI2dDBXUWQzdDFmLVpyUlBWajJPd2J5bUlnSlpMbmJ5UU1Wd1Q2VDhyZ0JMWngwblJQZ0ZwNzRCcEg4MHl3V0owbmlHUjZQSnpxWHU5RURqOU43TUVGZ19KSmpVZ2RCOVU?oc=5",
+     "fecha": "2026-12-04T12:02-06:00"
+    },
+    {
+     "titulo": "Por primera vez en 16 años, Estados Unidos queda fuera de la final femenil de Concacaf",
+     "medio": "López-Dóriga Digital",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnhVUjR5eDJ6dXUtcmpGXzlaV25XYXIxQ05wVTdBaFhhSEw3SHBSUjE1bG4wR19OUDkwek9fS1pvN2E2TWl6ZWZ1OWRVVy00d3hzN3NIb1JTWUJrUEk2M2FjS1RVOURJbWlsZGUzT3otMjR6aW40T0RJT29TVjQ0OTVWUVpnS1Z0Qy1sdmRRVW8yMDdSV3JRNUJzT0ptek9hMkdqTjBQTEcyZFU4cldtUDIycmR6V3RUQkpF?oc=5",
+     "fecha": "2026-12-04T11:46-06:00"
+    },
+    {
+     "titulo": "Concacaf tiene seis boletos para la Copa América 2028, ¿cómo puede clasificar Nicaragua?",
+     "medio": "La Prensa - Noticias de Nicaragua y el mundo",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzFyVUpFZzNuMUpLRWoyS291NHRudUFOQ3JYeXVaOGJ1Y01xMWlwbWZ6VlZ4MV9LTE52c3BhOUcwQnBYVVNWeExuMEhmeEVYeDIxbTBydDZ3cWtLODM1R3FLX0dLOHUzeE1PME1oSEN6RXFiN1lQeVUxRmZzTzY5X1NpaHlfbTNwdnhyMzBEYTUxdGpQRGRsT2pyX1g?oc=5",
+     "fecha": "2026-12-04T11:46-06:00"
+    },
+    {
+     "titulo": "La Selección Mexicana Femenil busca cerrar con triunfo ante Estados Unidos en el tercer lugar",
+     "medio": "El Diario de Sonora",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHk0OS1HcGtDeGl3c3daU0Z0TGViMmt1LXVWLXk5d0c3SFl0YUd6d18yNklDZjJWTUx4MHVvRDd2bTNZQWY4LWYybHNvbG81YUlvR1NRMTZOTXRTSm93QkRRd25MVlowd21ZR2J5ckd0ZVpzR3F1bUw4MlFuLTJLNjZNTW81ZE9OU0FWZDhfVEF5YTlZRGlJUzN6aTVMY0tURm1QaUwwcXI1NXc4bkNnZjRMa2t4R0NpUkROLXVleWQxaFlkMnZBVkhqQVM?oc=5",
+     "fecha": "2026-12-04T11:26-06:00"
+    },
+    {
+     "titulo": "Concachampions Femenil 2027: Equipos clasificados, fechas y formato de competencia",
+     "medio": "Mediotiempo",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHZvZUpreENYc1Zkd1lIcUV4am1jTXZySC1NNTRtVE5aYWxRUm5xNzM4S1ZoRWhWVjJtNnc4MjNoREFEbGpYUnBmUDhxY2Z5MG5PX29fOGNhc2lnNUZheFFOMlJzZnhwbFRVZHZDTGlkeDQ3eDhBcDZVVFhVV0pMdDM2VGhrYTBzcVdYMnBmSWZBN3ppTlE2ZE0xM3JmNFVoTWhWOGsyOHBWdXBrZnVNR254dWtUMktQZWfSAboBQVVfeXFMT2puVEZMZy1fU2xacUxNaldZZ3U4ci1iTENJdFZKcnRsclJ4N0Rva0ROSFppUjk4LUQ2YUFrZWRvZF90VVNhYUJSMjJuckpzYkNBN2tLeGViRkJFdzhaeDNkLXlSczRGS1ltQ0FXUUtUeVZ3WmY1bHN4SFk4bFA1aVA3cVJRWVNUTXB4dmJWOTk5NlRWLW9qWmNDTTBUTy0zQXo1YUw2c2lmbzRTSHFaSVg2LXJOSV9nNjR3?oc=5",
+     "fecha": "2026-12-04T11:01-06:00"
+    }
+   ]
+  },
+  {
+   "id": "estadios",
+   "nombre": "Estadios",
+   "notas": [
+    {
+     "titulo": "La Selección Mexicana confirma su primer partido de 2027: rival, fecha y sede",
+     "medio": "Telemundo",
+     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1NkN1NHd0VIdE1XM3VweXVPTEoxejZhR042YnM5d1VtUGpWQkdRemNnZTFwTTVwT0Y5NjR4S2FzZHlCOVFBQUJNejI3Q1M4YzJIN3NuaU9nUmhkMTNxUGxuOHdhVjBqZjVkNGJYdU1zOFZ0azdtOUxtcTgtYTNLXzAyUjJ0bVh3ZE96WHRnNE11SEtaQ3c4RzZaSkhmX19JRzF2RjFDWDkzX19LcjhVZHRsYlZCakJldTA4N2pnXzI0dzFqenlGeS1GUC13LWM?oc=5",
+     "fecha": "2026-12-03T11:16-06:00"
+    },
+    {
+     "titulo": "Cruz Azul tendría listo el terreno para construir su estadio y anunciaría el proyecto en diciembre",
+     "medio": "Soy Futbol",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORGhHUGFsc2lwal9Ua3VDV1NzRk1hX2xIT1c1cWtXVGJxTEN0OGR3aVgzQUdobVF0THgzOHBiWlNGUVoxVTJuWkRRRTJtMzdQY3dueWZGT21HWlhHYTdKVzYzMUs3Q2lSd1pBdGVkaXMxXy02czZ3SldOb3NycGpuT2hjVkRKYWpFdld6S1pPeWpLMkQxSURRTndWMGhuOVMzclQ1Y09qNHBYRnhkU2paNGlkeFpLX29RQ0FSWnZpRXpod1ZGdHpFQW9PQjVqZGJheDc1bVFQMGlneVpJcXJEUERqcThGS2s?oc=5",
+     "fecha": "2026-12-03T10:41-06:00"
+    }
+   ]
+  },
+  {
+   "id": "legion",
+   "nombre": "Legionarios",
+   "notas": []
+  },
+  {
+   "id": "rumores",
+   "nombre": "Rumores y polémicas",
+   "notas": [
+    {
+     "titulo": "FIFA enviará aporte económico a la Fedefut",
+     "medio": "Guatefutbol.com",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNFVjSXlWRVNDRkZGVTZZdnRKOWtwWHlGcXVNQmFRdHcwQUZxeDNRbWlvcUhZemllb0c2c1I1MFpZUTRGUFhpUWJ5RTRrU3JxTVluZm5FRmdoSS02N3ZlWUtrTWtVdHBXbjZ5RkFBNUtXQzlNakFHYzNGaDJOdmgyZTNXM2k?oc=5",
+     "fecha": "2026-12-04T07:00-06:00"
+    },
+    {
+     "titulo": "Un chileno queda libre en Argentina y antes sonó como refuerzo de Colo Colo y la U",
+     "medio": "AS Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTGotcVdlbjFOREwySGRHOXFncGloU3lHMnBla0hZck14dEdxZlg1bC1KaFdXRURwY2E0eGEwREJQUUE4S2V6d3B6M0I1ekp6ZVFyQkxEMU9oa2pOQnBxcVIyT1U5QWtjWGNHQ1NmU0s5LW5MZkpNWUhYRnlhTFhaUFlnZ2hfaXRBaGJDMWtHSUQ0OGZzUkVMcG1nd1BoSWJSMUdjckJWRUVGQjNvRG5DN0FoVmFobV94VGJJckpObk9uZnhSZmxrOGcyTkdRMHVBbDQ3NE4zZnNEUUXSAe8BQVVfeXFMTnF0b05kVmxzQ2tiMlNnTk9nRjZsb2xrWFNobS1XdzBnLWJ4RXVjX29ROTlrb0VGZnhHQzJCOURMelducDJNdWtVcEdReFNFUGNhSENkUE1SS3cwZUdVdmo3OHdZWU9TNy1ZOWp5NFVGcGlHUWFHaXk2cGVwWU9aQk1NOU5Ld191emJQd0R6WjdhNW9KS1prOVdGOHBhUUxWbkhwTmg4SWVpVGV3NnJjQThtTnNpN3FNai1nLWtUOTB1SXYzRjNRc3N6RWRNclA3VmRGZzJCb25YbktVODRvSm9zdjh0Mm1oaTFVNUd5cHM?oc=5",
+     "fecha": "2026-12-04T05:42-06:00"
+    },
+    {
+     "titulo": "México y Guatemala acuerdan un duelo amistoso en 2027, esta será la sede y la fecha",
+     "medio": "PostaMx",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeUwzTko0YXl5ZTRmOXh4R3djeV81UHlBd0l2aDJMSW9mbUQ2TXUtUmhXazRncmRsdEo0MC01ZWlMZnJ5bnJ5UzNlUm5YcjJ3aVBSYmF5ZXpIcGR0cGltMHdMNGtacWNWVUVpamxhMTVGTEh5WC1ZQ0VtNjJPeUt1UUFzeWgxekhOZm1VeENYM05jaGc4UWlIWVNTVjhzZkwzX0x3cWt1RkxIdzFXUXVwTngwaVJPblozWkZTMFlDWTlFYUtObkHSAcsBQVVfeXFMTlpla1A2RTJ1R2NHRXBDTHpLQkRIRDVxU0FSU2xDNnpUVm52Sk5SaWhIai1uREl1WFZ3bE1UemFIZjdIRXJUS0ZFLVNUeHcxWjZsekM5YnRIMmpsQWpITVoyMjRVNTVnR3paU2I4QzRKWThoeWFKemtVZlpNZHB4TFJpOHhaSTBONjhYVHZ6ZHppdEdWNlBncUNsUDJMMllRUkF2S3IzZXFRWkhZeWdBSFpMNkliVTFncmlfNFdqSlEtSHNSQWlZRUFQUlE?oc=5",
+     "fecha": "2026-12-03T23:27-06:00"
+    },
+    {
+     "titulo": "Llega refuerzo dominicano para El Águila para la Liga Mexicana de Beisbol",
+     "medio": "Imagen de Veracruz",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTUc2VmpVUlVqUC1LWndZemI5WE9MT0kxRFN0cnFWbnp3NWVHUlFWTVVGSmFqUVh0MWFXclZfcDA3YjBSQklHYjFMVFk4emN0T2pxcTFSSDN6b1Mxa1A3SHdXMG9jMUZBRUJmRUlacmtlM3ZLa29VMFpOQmI4LVBXSEhuYlNGTjZPeEpnVzBpWTV1cUJjckdWWGN2ZVhINTBZdnJIYndBV1l1d0ZHM0ZwNW9kNEN0VzZ5M0owMm0zZWxWZmxXcTZRRFBZS0l1d9IBzgFBVV95cUxPTUc2VmpVUlVqUC1LWndZemI5WE9MT0kxRFN0cnFWbnp3NWVHUlFWTVVGSmFqUVh0MWFXclZfcDA3YjBSQklHYjFMVFk4emN0T2pxcTFSSDN6b1Mxa1A3SHdXMG9jMUZBRUJmRUlacmtlM3ZLa29VMFpOQmI4LVBXSEhuYlNGTjZPeEpnVzBpWTV1cUJjckdWWGN2ZVhINTBZdnJIYndBV1l1d0ZHM0ZwNW9kNEN0VzZ5M0owMm0zZWxWZmxXcTZRRFBZS0l1dw?oc=5",
+     "fecha": "2026-12-03T19:56-06:00"
+    },
+    {
+     "titulo": "México se reencontrará con el técnico que lo llevó al oro olímpico",
+     "medio": "Flashscore.com.ar",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWxPTGwxT3RGMG5LUlZjRk1YRDhTNlNFYWdrTnR2TmNTM1A2Nk5Hb3MyNWozcUVVNldvTjZmXzQ4T0V1aFB4aEEwbUhsQmZFZGJHR3AwX0ozemN6LVpxUTg0TVJSTDFCUlk3RkZVYmk4dnh6MTR5NWFUUUhIWUxBV3RUZ1cxNnJ6bmlUV0FlWlZLOTZxdFJ2dVVmUXNzeXRpNC1TMFpiZGRseDVtM2J3elF2SU5WZw?oc=5",
+     "fecha": "2026-12-03T17:20-06:00"
+    },
+    {
+     "titulo": "Reapertura del puente Aguilar Batres y Periférico: anuncian fechas y horarios",
+     "medio": "Emisoras Unidas",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGdDQXM4NUprM2ZPRV9mQzh0dV9wVHZnM04xSHliYzJPVFJCNFViMGpCaGh6WmZvcjdWNXA3d0xNUnBZYWREUS1kRmxaUnVKbS1ma0xFd3B5aUhSbGFFaE1ZWkM2bnpwZTY3TVBRQmRBVDVzUzJ1OUxZOTBoV00tODBVY3lkVHpLOXN2cWRROEJFcGdjS1dnNkhjc0xRNC1qOURsdE03UXJFUQ?oc=5",
+     "fecha": "2026-12-03T16:07-06:00"
+    },
+    {
+     "titulo": "Mixco rescata un empate de oro contra San Pedro y toma ventaja de cara a las semifinales",
+     "medio": "Claro Sports",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQblA0ZDNPY3hhMEV3T3JsVENhZFY4S19BVElEamhZSWltU094TmdZbGdEU0hYTElNd1lfalNDcmxYbi12Z0VReGdlaVVnb1d6cFRUV29lRXAwajlIMWhXVDhNT2dJRVJ2UG1NcU8wMzl1QUF5bi1oTTJha0FwVWlIZHU3UG1JeEhQdVp1SEFmUTE1YjR0eGxtalNCX2llTFpNcktjbDItY0R3VGFnTVdKUGpzdE1vUkRfRUZrREN5Z0VnV3RmNzRfbk1sVzJtQXJsYl9QNWpqS0E?oc=5",
+     "fecha": "2026-12-03T14:36-06:00"
+    },
+    {
+     "titulo": "México enfrentará a Guatemala: ¿en qué posición del Ranking FIFA estaban los otros rivales de Márquez?",
+     "medio": "Bolavip México",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEhNcE5XSk5qRjFpWVp0eWJyaHpCR3llUTRHbnluQ3F0SzJtZURidlIxMVBSM0haSTBlel9xX2xwLUFhTmduSDluN3EwR3A1a1pRV0kyYW1YS3haR0xUYVNuTTdDWDZBZHp3MXExcjNKcUZpTmNyRndKRnpYWG41a1dlbXV2dnhJVmlQeDR3emNhMndvNXRacGRzTFMzOGIxV3JqaGxXYkFKQTRxR3N5ZlFQU3pkR3YxblhPSkotd0QzQVBYVFFMS0NldTlrUnJhUzhSdElic9IB3AFBVV95cUxOV3ZzeFBLVnFlM0FITkNwX282WHZwWjF6bFVKaVBnRHk3bTUwRS1FcHhvWGt1Z1ZSbnVQT1c0MGtrWi0ycGlSR0hpZVFqejlPdUtNX0xXQW5jY2xyOVlOa2stT0txT1c0bzNRYjdnNmNnVTdpbHZobURrZGlUcUg1QjNnbF9Jd0lyVXNjZXVrOVRzM1hfTjJWRGw5bmxZU1VJUmllZ3Z5dnE0VktxSzR3Rk5hcngtRUlfM0xQQ185OW81THlJLVU5ekFxZUptMzg3T3k2Sjh1bXZHQXRa?oc=5",
+     "fecha": "2026-12-03T11:40-06:00"
+    }
+   ]
+  },
+  {
+   "id": "combate",
+   "nombre": "Boxeo, UFC y WWE",
+   "notas": [
+    {
+     "titulo": "Israel Adesanya próxima pelea: cinco claves ante Kopylov",
+     "medio": "https://www.mma.es/",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFJMVE9xa3ZUR3VZMExhdTdLeEtQTDltODQ1aDBkbTlPQjlyTFRBZmJOSHREdnlNWlJORkxRUkREWjF4UC1mVlpuMFpyR3piODRZcG1uY2h2MTdUWndYdFRqQmJZczdPQWJuYVpuRllBNk4xSjBsLUFOR2pOa21UcExWVWZvU3BXTjZYXzRIMUdUZUIzX2V5NjlR?oc=5",
+     "fecha": "2026-12-04T13:44-06:00"
+    },
+    {
+     "titulo": "Rey Mysterio: ¿Quién debe ser el rival en su lucha de retiro de la WWE?",
+     "medio": "ESPN Deportes",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkVWeVdtdlBCV25YVUpnXzFKWkQ0bG1HbVhLcm81LU1rLWVldjgySHROS2NSdGFpVEhfSWZ2UzNCQndScS1kRFVuRmNkX0FjNXlLRE5qaXJPVDN1VmJJS0tXRVBIZVNib3dXaGczb3YtYkxWQlhkTVoyS2J2Sk1KZjNrMFFWNEdqQWVHblhFVlVRYS1wZ3Jpbko2M3Y1SGpjdFo3UXEtdDRBVExBaWs4cTNR?oc=5",
+     "fecha": "2026-12-04T13:21-06:00"
+    },
+    {
+     "titulo": "Israel Adesanya revela su mentalidad ante Roman Kopylov",
+     "medio": "AhoraMismo.com",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOGVmU0tOQ2UyR0Jwd2xOZVJ0RFNQelFwM0JrNG4wSWdiOU5EbHFCdmhBMzZWbmozdHpvYzladlE4ZU1TN3J6UGt2MVF5Q25SRGRrU3JBN1UzeFhuSTFpaVdGanUtQTNXTHBQSW5qUkt2TDdQM05zNlRCaE9OSHZuQmhLQjBRbElDR2o0ZWw5MWpxT3RQZERJ?oc=5",
+     "fecha": "2026-12-04T13:05-06:00"
+    },
+    {
+     "titulo": "Israel Adesanya vs. Roman Kopylov, EN VIVO: dónde ver por TV y ONLINE",
+     "medio": "TyC Sports",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT1RfRFJOZFFjVEEzTGhpTVZTTjE2eFJJRENQLTZ0SzV5bWxxdVI4OXVxWHRlcjE2eGlKNkpDeXkya29KNFhDNWhkVGdmY2RKdXpaWG1fY1JkQ1pmZ3pNbUx2WUpyZzVTc2NmanhkZUtFc09Wb3dMbS04UHVWTXc0V0hRM0RWZXktNWU4RGlKaU1aWkMyU2hqTEo0V0k1dlNhTVpNQ005b1VBQUJhZG1qck1YNHpwY1BHQzVEUw?oc=5",
+     "fecha": "2026-12-04T12:42-06:00"
+    },
+    {
+     "titulo": "Adesanya",
+     "medio": "UFCESPANOL.com",
+     "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZZ1hUeVVqUVdxanhtWmpueGVTNTMxOWY1ekl4RFZPUWFaYnRMcURTVUtWTDhnc2IwLWlZcVl5THRrRWo3VVNST0pQd3AtTzJhdUIyRHBvNERyUDg0SF9tTTlYRThGU0F6Z3RuNGJMYjdmNUE?oc=5",
+     "fecha": "2026-12-04T12:02-06:00"
+    },
+    {
+     "titulo": "Daniel Cormier critica el consejo de Bareman a Adesanya",
+     "medio": "AhoraMismo.com",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlRBNlRQZF9Oa3I2XzhXRjBad2UtY1lZMG52VU5Benc1RDAzc1NVRWNwRjk5X2JBNkM3YnJONjJYcTliejVmd2xvYjhQWlFQVlgtZjM2T3lXRUtjMzA1YnF4NDJxY2xmMDF0ZVpXSVUtQzNJcFRyazNXZGVmR0FINlFETERzakNkX2dVeHlCYVBEdGlob3Zv?oc=5",
+     "fecha": "2026-12-04T11:58-06:00"
+    },
+    {
+     "titulo": "UFC Fight Night: Adesanya vs Kopylov: cartelera estelar, preliminares, horario y TV | UFC",
+     "medio": "懂球帝",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWHBxMThuRnJhbmVOOXp5WElRV2FWTk05SjdZY2ZvSV9INklJdkJOc285b0Jnbi1TM3dvRjgzT2N0NHBuV1JQNXNzcXgzbWdZU1N6TENaRFN0bjhBV0dYTGdrTVYxRmJKVXg0SldXb1p6THJhR25QMm82cjE4WDdSeGl4OXpFcExIMFE?oc=5",
+     "fecha": "2026-12-04T11:53-06:00"
+    },
+    {
+     "titulo": "WWE encontró su verdadero mercAAAdo; AEW mantiene sus eventos en suelo americano",
+     "medio": "Récord",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnMwZU5zTVppeVFlSV9kcUNHZllvdGVEcURUMWV0YWQ5ZjZkQWdUOFdDUWMwN2k0STc5TDJZUTVlQ0ZvNE5xZXRwb3NCdTVtNEZRVmZiVk1KUVhvYjJWV0lOMl9Mcnd1NFB1b2ZKTzhyN1pZMW1RTEMxZHZIVmUxejl4QXZ3ZHc3U0RJYVlCTExONkprVnVnTXNFS25HVnhIbV9nUmFpTy1aU0VRNEhNLXVlREtVQmJSUTFLS1lFb0kxZXhtdFI0c0EyeUQ?oc=5",
+     "fecha": "2026-12-04T11:47-06:00"
+    }
+   ]
+  }
+ ]
+}
