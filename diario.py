@@ -1163,7 +1163,13 @@ TEMAS_NOTICIAS = [
 MAX_POR_TEMA = 8
 
 
-def google_noticias(busqueda, horas=48):
+# Pedro no quiere noticias de fútbol femenil
+SIN_FEMENIL = re.compile(r"femenil|femenin[oa]s?|\bjugadoras\b|\blas cremas\b|\bchicas\b|\bmujeres\b|\bwomen|\bnwsl\b|\buwcl\b|\bcapitana\b|\bseleccionadas\b", re.I)
+
+
+def google_noticias(busqueda, horas=48, sin_femenil=True):
+    if sin_femenil:
+        busqueda += " -femenil -femenina -femenino"
     url = ("https://news.google.com/rss/search?q=" + requests.utils.quote(busqueda + " when:2d")
            + "&hl=es-419&gl=GT&ceid=GT:es-419")
     try:
@@ -1187,6 +1193,8 @@ def google_noticias(busqueda, horas=48):
         fecha = dt.datetime.fromtimestamp(calendar.timegm(cuando), dt.timezone.utc).astimezone(TZ) if cuando else None
         if not titulo or (fecha and fecha < limite):
             continue
+        if sin_femenil and SIN_FEMENIL.search(titulo):
+            continue
         notas.append({"titulo": titulo, "medio": medio, "enlace": it.get("link", ""), "fecha": fecha})
     return notas
 
@@ -1198,7 +1206,7 @@ def escribir_noticias():
     for clave, nombre, busquedas in TEMAS_NOTICIAS:
         juntas = []
         for b in busquedas:
-            juntas += google_noticias(b)
+            juntas += google_noticias(b, sin_femenil=(clave != "combate"))
         juntas.sort(key=lambda n: n["fecha"] or AHORA - dt.timedelta(days=3), reverse=True)
         elegidas = []
         for n in juntas:
