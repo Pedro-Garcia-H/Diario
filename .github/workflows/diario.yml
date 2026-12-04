@@ -7,6 +7,9 @@ on:
     # Hora en UTC. Guatemala es UTC-6, así que 11:37 UTC = 5:37 a. m. en Guatemala.
     # GitHub a veces atrasa estas tareas unos minutos.
     - cron: "37 11 * * *"
+    # Durante el día solo se actualizan las noticias deportivas (10:07, 14:07, 18:07 y 22:07 en Guatemala)
+    - cron: "7 16,20 * * *"
+    - cron: "7 0,4 * * *"
   workflow_dispatch:   # botón "Run workflow" para armarlo cuando querás
 
 permissions:
@@ -21,7 +24,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python diario.py
+      - run: python diario.py ${{ (github.event_name == 'schedule' && github.event.schedule != '37 11 * * *') && '--noticias' || '' }}
         env:
           # Llave de TMDB para los estrenos (opcional). Se guarda en Settings > Secrets.
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
