@@ -1,22 +1,29 @@
 {
- "actualizado": "2026-12-06T13:29-06:00",
+ "actualizado": "2026-12-07T18:45-06:00",
  "avisos": [
   {
-   "titulo": "Juntas Electorales Departamentales: expertos cuestionan cambios del TSE y advierten riesgos para los comicios del 2027",
-   "enlace": "https://www.prensalibre.com/guatemala/politica/juntas-electorales-departamentales-expertos-cuestionan-cambios-del-tse-y-advierten-riesgos-para-los-comicios-del-2027/",
+   "titulo": "Juntas electorales, un cargo de honor",
+   "enlace": "https://www.prensalibre.com/opinion/columnasdiarias/juntas-electorales-un-cargo-de-honor/",
    "medio": "Prensa Libre",
-   "resumen": "Analistas cuestionan el nuevo mecanismo del TSE para integrar las juntas electorales y advierten que podría debilitar un sistema de voluntariado que ha funcionado durante cuatro…",
-   "fecha": "2026-12-06T10:00:00-06:00"
-  },
-  {
-   "titulo": "TSE abre convocatoria para integrar juntas electorales de 2027",
-   "enlace": "https://republica.com/actualidad/tse-abre-convocatoria-para-integrar-juntas-electorales-de-2027-20261251460",
-   "medio": "República",
-   "resumen": "Los ciudadanos interesados tienen hasta el 11 de diciembre para postularse y participar en la organización de los próximos comicios.",
-   "fecha": "2026-12-05T14:06:00-06:00"
+   "resumen": "De cómo se integren las juntas departamentales depende buena parte de la organización electoral.",
+   "fecha": "2026-12-07T00:03:00-06:00"
   }
  ],
  "eventos": [
+  {
+   "titulo": "“Mi pobre angelito” llega al Teatro Nacional en pantalla gigante y con orquesta en vivo",
+   "enlace": "https://www.prensalibre.com/vida/escenario/mi-pobre-angelito-llega-al-teatro-nacional-en-pantalla-gigante-y-con-orquesta-en-vivo/",
+   "medio": "Prensa Libre",
+   "resumen": "La Orquesta Sinfónica Nacional de Guatemala musicalizará el clásico navideño en dos funciones especiales.",
+   "fecha": "2026-12-07T17:20:12-06:00"
+  },
+  {
+   "titulo": "Winter Wonderland: conciertos navideños a la luz de las velas en Guatemala y Quetzaltenango",
+   "enlace": "https://www.prensalibre.com/vida/escenario/winter-wonderland-conciertos-navidenos-a-la-luz-de-las-velas-en-guatemala-y-quetzaltenango/",
+   "medio": "Prensa Libre",
+   "resumen": "Cientos de velas ambientarán los dos conciertos navideños que la soprano guatemalteca María José Morales y artistas invitados ofrecerán en la capital y Quetzaltenango.",
+   "fecha": "2026-12-07T14:00:00-06:00"
+  },
   {
    "titulo": "¡Semifinales ardientes en el futbol guatemalteco!",
    "enlace": "https://emisorasunidas.com/deportes/2026/12/06/semifinales-del-torneo-apertura-2026-de-liga-nacional/",
@@ -25,11 +32,11 @@
    "fecha": "2026-12-06T13:14:20-06:00"
   },
   {
-   "titulo": "Guatemala está presente en la FIL Guadalajara 2026",
-   "enlace": "https://www.prensalibre.com/vida/escenario/guatemala-esta-presente-en-la-fil-guadalajara-2026/",
-   "medio": "Prensa Libre",
-   "resumen": "Escritores, libreros y editores participan en la feria del libro más importante en español que celebra su 40a. edición.",
-   "fecha": "2026-12-06T12:01:00-06:00"
+   "titulo": "Edgar Chin proclamado como candidato a diputado por TODOS",
+   "enlace": "https://www.publinews.gt/noticias/2026/12/07/edgar-chin-proclamado-como-candidato-a-diputado-por-todos/",
+   "medio": "Publinews",
+   "resumen": "Este fin de semana el partido proclamó a sus candidatos.",
+   "fecha": "2026-12-07T07:40:24-06:00"
   },
   {
    "titulo": "¡Toma nota! Anuncian cortes de luz en varios sectores de Villa Nueva este fin de semana",
@@ -39,18 +46,11 @@
    "fecha": "2026-12-04T20:45:04-06:00"
   },
   {
-   "titulo": "Conciertos en Guatemala en diciembre 2026: fechas, lugares y precios de las entradas",
-   "enlace": "https://www.prensalibre.com/vida/escenario/conciertos-en-guatemala-en-diciembre-2026-fechas-lugares-y-precios-de-las-entradas/",
+   "titulo": "Guatemala está presente en la FIL Guadalajara 2026",
+   "enlace": "https://www.prensalibre.com/vida/escenario/guatemala-esta-presente-en-la-fil-guadalajara-2026/",
    "medio": "Prensa Libre",
-   "resumen": "Diciembre anuncia la Navidad y el fin de año, pero también es un mes para disfrutar de conciertos para todos los gustos: banda, música romántica, jazz y navideña.",
-   "fecha": "2026-12-05T14:23:46-06:00"
-  },
-  {
-   "titulo": "Una nueva edición del Gran Desfile de Globos Gigantes",
-   "enlace": "https://www.prensalibre.com/economia/vida-empresarial/una-nueva-edicion-del-gran-desfile-de-globos-gigantes/",
-   "medio": "Prensa Libre",
-   "resumen": "Consolidando el desfile como uno de los encuentros familiares de mayor convocatoria de su temporada navideña, el próximo 13 de diciembre, Ciudad Cayalá se convertirá en un…",
-   "fecha": "2026-12-04T23:15:00-06:00"
+   "resumen": "Escritores, libreros y editores participan en la feria del libro más importante en español que celebra su 40a. edición.",
+   "fecha": "2026-12-06T12:01:00-06:00"
   },
   {
    "titulo": "Lluvias en algunos lugares de Guatemala: así estará el clima este fin de semana",
@@ -58,20 +58,6 @@
    "medio": "Publinews",
    "resumen": "El Insivumeh pronostica lluvias dispersas en algunas regiones del país",
    "fecha": "2026-12-04T21:36:23-06:00"
-  },
-  {
-   "titulo": "Cortos Finos: la quinta muestra de cortometrajes en Guatemala reúne a realizadores y espectadores del cine guatemalteco",
-   "enlace": "https://www.prensalibre.com/vida/escenario/cortos-finos-la-quinta-muestra-de-cortometrajes-en-guatemala-reune-a-realizadores-y-espectadores-del-cine-guatemalteco/",
-   "medio": "Prensa Libre",
-   "resumen": "La quinta edición de la muestra presentará nueve cortometrajes guatemaltecos y un concierto de Neurosis de Destino en la capital.",
-   "fecha": "2026-12-05T10:27:00-06:00"
-  },
-  {
-   "titulo": "“Rita” llega a la Sala de Cine del CCEG",
-   "enlace": "https://www.prensalibre.com/vida/escenario/rita-llega-a-la-sala-de-cine-del-cceg/",
-   "medio": "Prensa Libre",
-   "resumen": "La cinta, que fue galardonada en el Fantastic Film Festival en 2024 y ha sido proyectada en diversos encuentros cinematográficos, se proyectará en el centro cultural.",
-   "fecha": "2026-12-04T18:00:00-06:00"
   }
  ],
  "cartelera": {
