@@ -1,57 +1,15 @@
 {
- "actualizado": "2026-12-10T22:42-06:00",
+ "actualizado": "2026-12-11T02:02-06:00",
  "temas": [
   {
    "id": "cremas",
    "nombre": "Comunicaciones",
    "notas": [
     {
-     "titulo": "San Martín se mueve en el mercado: quiénes son los refuerzos que se sumarían a la pretemporada",
-     "medio": "La Gaceta",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjYwMzVKWHFNZ3VtY0tsVGgyRFJKQm80aGVuV29sN2piT1M5WXZqOThoQWhEaWtnRWhKcFJDTHk3cmc2eVBpT2xNNWN6cnZWa3pyd0ZkTFJLTk5mbEdZVFhnUE5SOFpPb1VoY20xT3hQNTVodVllTmp3aDlsSUJCYTRxQU4tT0hnRV9MUGg1c01xY2tSZkNrVDJvTnBjWjNjclVIbE9OTFB4d0V3b3ZaalU2NUJBZFBOOXpMRGRkY3EzeEVrclc3d9IBzgFBVV95cUxOSHFFNFZIZEZVQ1lpaGpyQUcxWVBWc2tzdnFSNGFOMk5PN1ktOGt5b1dSWTdhQmFraGplUk4xVVYwUkc0U25NZE1zMkMxR0dnTDFZeTdFei1ORkJvNkQ1czI2bFpCWWhSaWlrQTZwTUJvYlNwaXdJZ1ZncHNjNUh2OWJGeDFqVkw4T2lCaThpVHRlM0MzMWNKRHlDNjh3MloxMWV4VGhtQkxwZG9TM1Y2amFGZENRZmZtem13MU5CMFBPMkdLVzh2WkJ0T0NkQQ?oc=5",
-     "fecha": "2026-12-10T17:09-06:00"
-    },
-    {
-     "titulo": "Darwin Lom se despide de The Strongest",
-     "medio": "ESPN Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnY2VUF0eGxkV2swbk5TQ2FhdHVQUXVwZkxNWEl4eUhvSXZaVHFxSmNoNDAyNjRmYUNBc1I4a1VOOVdFWkp1c0FsMnhabm5YdUMwVHJocTlmbTdGSnZRVVU3SlZWUTVjYXM2LTdKNXU0blk3cm8zY2paOVNvVXlfUV9ueTJWcWRGX0dzbFpwSUZlQjFvSHVkeVVVdw?oc=5",
-     "fecha": "2026-12-10T12:57-06:00"
-    },
-    {
-     "titulo": "Inician reparaciones en el Libramiento de Chimaltenango",
-     "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQanhTNlFsNDF5bmEyT2xNWU94ZmxsS3NVTUdxQm5FVk9Yd1NpM1lReTVLODdOU0JpZW1DN3FrWDFBdkM2eTNYSDZlWG1uSnVtWWtpSVlsWGdmZW9sYndRajdud2FSNHo4YW0yU2FQbFdMQnVkRWt2eWZtSjg4VWtlS0ZTbjFJLUVnYzBZTGZn?oc=5",
-     "fecha": "2026-12-10T12:47-06:00"
-    },
-    {
-     "titulo": "Boca se interesó en Gonzalo Plata de Flamengo: los detalles de su posible llegada",
-     "medio": "dsports",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUi1uNE9Ud2tVTUdHeUR0OWN0VlFuVnZhenRSbUpxdzBTck9DZ3BPUFlYemF5cE5KQlJmRXoxVkFQaTA4OVgyUWtfUlJzc1pEM1dIWXBfR3VPZWx4ek1nRFg0VTZ5RE5aZXFyLWlDUTZrS2V6ZHhMcjJHODItMmlmX3NoTUVodWRBNVl6eXpjeHRJQ01yWkl0S0x0WjA4MUFtTHNNU193dW5qNHY4UUhqd09LY29RX0RmVTh3LXFhWDhEZUpHV2RBaGs4ZDVESVlFRGfSAdcBQVVfeXFMUEhOZkNCNEhnbVdrRkJ5TU52WkNYNkRFcVIxQWd6RWhZdWNWX3BwbGpUTXVxZl9nLXFSUWFnUVkxVGJQakhoV25NLUlLN2ZTaHEwbnBvc0pYQzBGV1RYNDA4UDdfSVlKZXIyV01Bd18zc0h2UTRhalAwSjI1QnR1NlhWelJHQzlKNnlfeld3MGtOWUZXTXJJNDFJZmZ2aFZxcWdhNWF6VVAxOEhBdkVMUUItUFVzUzNnUzg2VkhxVVhtUWs0VzZtQUJzSmk2eXpWT29sd0FPSWM?oc=5",
-     "fecha": "2026-12-10T08:49-06:00"
-    },
-    {
-     "titulo": "Se confirmó una salida pesada de Nacional para 2027",
-     "medio": "DSports",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS3VOc1dyV3hQa09Eek1VdDJxMVhLQXlyUktnRS1HV09kZHhWQVhpQU82c3pCRjRyRXNuV3pPVWJtMWhkY2RCeWJucTVXeWh5RVl4ZDNnWUFLVEtqbVlhRUxkeGlKelROdF9fNThSNUdEQmZ1bDY5OFlPWDQ2eWJYdUFoRFNpLTlsb0toeDVaUnRvZ1pSeWM2WGZoN3NBOXIxbWNqT2JmVlR6eUFnTXR3ctIBsAFBVV95cUxNS3VOc1dyV3hQa09Eek1VdDJxMVhLQXlyUktnRS1HV09kZHhWQVhpQU82c3pCRjRyRXNuV3pPVWJtMWhkY2RCeWJucTVXeWh5RVl4ZDNnWUFLVEtqbVlhRUxkeGlKelROdF9fNThSNUdEQmZ1bDY5OFlPWDQ2eWJYdUFoRFNpLTlsb0toeDVaUnRvZ1pSeWM2WGZoN3NBOXIxbWNqT2JmVlR6eUFnTXR3cg?oc=5",
-     "fecha": "2026-12-10T07:35-06:00"
-    },
-    {
-     "titulo": "La emotiva carta de Sebastián Coates tras su retiro: \"Siento que no puedo ayudar más a Nacional\"",
-     "medio": "DSports",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdU50VWMxSG14N1N4eUhWNXk5VkMxblB3Q2h4S2dsQnlWZ1BZTUVLak5ELWF2WjZPVUI1UUdncWVpc1F3dlllMW5zRkhSR3VUNkNaWXpESFZCR1g5blp4aGVmYkZxTjlSUFVUOTZobTk4eExTbDBOUkIyVy0xUHliaTNWUFlfVjVMNHNlbkg4Sl9HcXVGNDBBd3pqS2pfRU9MTjVoRkxQQ0hxR2NEdFFybGphZk9MbUVOMkd3OEZZLUxBYnpyeE5vNUxpRXlSLWZDLUFRendBdlhtTGttbTVlMDFlb9IB6AFBVV95cUxNWDQzZkYwc3Y0TnVfUTN4ck85WFdQMzMtNjc0cTlNTGQ5ajg5Mm5Vend3TWNFR0Z0SVBDd0Zxeml4ak1QNlMyZGFJcjBJSGF1N0hXMC0zaVBjaFl4ZnJTN3JCZ0pITi11WW1NSW1PbzAtX21ucXBFUFUyaTVpcjVCaEZCT2tRbTQzZmJEZ0lFMnlwd3Y3Z2NXcFpneF9kMVRKSFFGZWVBRDYwWXI4eDNMNHFSc0Jnd3l1WFB6eGI0SWEzRnMyTlhKZXFEWXc1R0Q2bXh0bXJ3MEVyYWtjX2szdjNCTmxBdU9i?oc=5",
-     "fecha": "2026-12-10T06:04-06:00"
-    },
-    {
-     "titulo": "Alajuelense, Saprissa, Olimpia y Fútbol Centroamericano Hoy: Calendario y Resultados en Vivo | All Football",
-     "medio": "懂球帝",
-     "enlace": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EYVBqcmNfQWEzUkwxR1g1d3NQbVRxbEVtdVFyNzB0bWJ1cTh5clBsZGx4dnpCMnpNU2hWb0JYUnhPRmxxUWoteFBNZ3RXdHhkZzlHdVBHWE9ta01IV3c?oc=5",
-     "fecha": "2026-12-10T04:26-06:00"
-    },
-    {
-     "titulo": "Comunicaciones venció a Mitre y sigue en ganador",
-     "medio": "República de Corrientes",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPREhqTFUzZGxJLUlSc0s2NmVYY3pqamZiQ1lCSTdXLUotUUx1ZTcwcWtvVG9Kc2VodjJWTFlaUXNOemZaSkMtci0yanVJNXZTenVZTW5rOWZ0anUwUUw0M2laWmREaWZ4cDdydHk4bS1HU2t5dlpsZ1Z3c1I4ai04WDZvN2hvRjZfZjY3RnhMMWc2QlhhS0FJ?oc=5",
-     "fecha": "2026-12-09T15:01-06:00"
+     "titulo": "Este sería el primer refuerzo de los Piratas de Veracruz",
+     "medio": "www.xeudeportes.mx",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelNDNkIyaTNRaTIzb2xjcjBhMDdVT29lajVUajd0d1JwajU3UmxtV3gtMVVEaDhPUzVRaFFlX0s1SFUwc1BLdWNIRWx4T25JMHF1azFSY3ZiVHB0YkFlWUloSGxQa1JzLWQwdm9NcHhvLWdqbk9tcjhJUXhoTlZTMDdYRjkxck9CQVM4SUtYai1ZcHFTNzh4QUpFYnVaTnA0S1I0VXFMX09Ldw?oc=5",
+     "fecha": "2026-12-09T09:54-06:00"
     }
    ]
   },
@@ -78,46 +36,22 @@
      "fecha": "2026-12-10T19:31-06:00"
     },
     {
-     "titulo": "¿Se acabó la historia de Vinícius en el Real Madrid? Su futuro en duda",
-     "medio": "UNANIMO Deportes",
-     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qZERHeVFsMWVfRmx3aTRiYV90UmhhUVladUJDN0YxRDhQVE1ONG9tTXV0RmFpWVlPN1JGUDI5UjFvOFI2Y0o1b25vOG1uQk44OWw1c2lWYWFyVkJYMk52bG52ZHBjOTEtZVRXX2hEMWRqRERLeWc?oc=5",
-     "fecha": "2026-12-10T17:26-06:00"
-    },
-    {
-     "titulo": "El dilema de Bills en el partido entre Chiefs y Bengals para la AFC",
-     "medio": "UNANIMO Deportes",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZE5BV0EtcWJPVFd5bnAwWHA0VGI4Q3JXWjhIU3dZXzQ2ampKbWM5XzJXOTUtUjRoSC1qbmxnZWY3UzQ1eFZuRHZSdmR3UFV6UDBjYWxsVnM0d1k1RGFWeDJDU0x2MFFRYWg2NXdvNTNyZTBGTVlCWXJDRmdJZXNxRWJDc2wtWV9wS1JnUzlwT05ndGlpMC1hQWJ4OTVBcjI2QXVxSFhjSDlaQ290b3c?oc=5",
-     "fecha": "2026-12-10T17:06-06:00"
-    },
-    {
-     "titulo": "Brighton se desploma en casa: Diop firma un doblete y salva al Mónaco",
-     "medio": "UNANIMO Deportes",
-     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX0lrM1RzQjdKNWo4OW11ZjM3SG05S0RjaHJOTUtNa3ZERWxNVEdwcDU3akE1aEZmY1RwNHY5dFNuVEJsMlJ6Zi1WUmRyTWFHa3hSY1NOQVJTSmxRcE12OWlxMzZBbzZQeE5mSjFGSUFLZWNfVXlBdFV4Qm13eHZXZk9JU0s?oc=5",
-     "fecha": "2026-12-10T16:56-06:00"
-    },
-    {
-     "titulo": "Por qué los peloteros rechazaron una temporada de 154 juegos en MLB",
-     "medio": "UNANIMO Deportes",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHRKVE9oeDBHWXJubVZLazM0Y1BxTTkyWkctdERhTXNYSFhaVWpfZFVmUUJMUEhxTk05U2dYaTl5cGVZY0lFMzFiaUIxSEtLWVNZZGNuUnYycy1vT0dKV1JmVHBuMm40QTU0ZXRMaTZTV0MzZzFscXlvQjlfTF9rbFFhTzJWRWpPRWVkU3pLamRkYjFVNWxRbkpiMWZUeXAwRlE?oc=5",
-     "fecha": "2026-12-10T16:17-06:00"
-    },
-    {
      "titulo": "Xelajú MC vs. Antigua (11 Dec, 2026) Live Score",
      "medio": "ESPN India",
      "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBudTNoSGJBcm5zMUxCWTVvcW9RWE4waTh4YmhVLUN0YUU4QXViaHhSWHdSaUo1UnpjdHFGbDY0dnJlSHU3WnF2dmJnTTF3ek1zUEotQ2kySF9ublFmV25zeUtIMA?oc=5",
      "fecha": "2026-12-10T15:37-06:00"
-    }
-   ]
-  },
-  {
-   "id": "seleccion",
-   "nombre": "Selección",
-   "notas": [
+    },
     {
-     "titulo": "Darwin Lom no seguirá en The Strongest tras no alcanzar un acuerdo para renovar: “Este año me desafió”",
-     "medio": "Fútbol Centroamérica",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVm1fcEFIRndDdzlaUjRmMUtKMmJnTU1tZm8xcnZxMFgtVXhBa0dKelF0VFJVZzd0TUNPa3pDelRXWXFVTVNhX0YyaXRQUWZVeHZ4eXE5TmEtZWlpTFZ2OFFxQ3FJblJFdUk0WmIzZHBGdDEzUEdRN19sWkRJMGJCUE1haUtZM25xRzQ0dDhhbkpLVVlBVEE3QTE1cTlMQUFZMEZrRHFSUFhIQmdhc1NfWmxQOGtaajBuNlpNUDV2Qk1MU3pwMV9Yai1LWjdjNUZxUExibXRKZjdiZ3FXVmFFdjBpZXZFb1JU?oc=5",
-     "fecha": "2026-12-10T16:14-06:00"
+     "titulo": "Xelajú MC vs. Antigua (10 de Dic., 2026) Resultados en Vivo",
+     "medio": "ESPN Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6Z2pCRmdIUUlSeXhoU2pGcmxQR1FLWWZacWV0U0NYeHVwcnJHUVpqRDdLVWJaUmUwRUp1d1F0OFE4LWlKeDZnRklubGJONmktZVVCZ2F4TW5hOVRUbnJwZThUUDE?oc=5",
+     "fecha": "2026-12-10T15:27-06:00"
+    },
+    {
+     "titulo": "Guatemala — Liga Nacional",
+     "medio": "Apuestas Ganadas",
+     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUbUZpbzhBLURlaTNfSlg1VWlfRGNhMGRTWmxDdUdxVWlVckdKNWQzYVRJZjlUcm5TVElVRTlBalJOWWNDWU9qY1ZUU2NtQklTWHRRMlRYT25HYjI0VlFqS21PQzRzYkVISjlTOGFuVFV5VURt?oc=5",
+     "fecha": "2026-12-10T14:01-06:00"
     },
     {
      "titulo": "Xelajú MC vs. Antigua GFC EN VIVO: siga el minuto a minuto de la semifinal de ida del Apertura 2026",
@@ -130,66 +64,29 @@
      "medio": "Emisoras Unidas",
      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1JRamswdHBTcXJRRmM3bVd6WlgyckJtbV9UekliX2poUWt0UDcwRDN5OVVRbkV6dTdKZkktR3BZNlN3czBHbi14TWE0UkZrdHNVRGwzbmFpUGRYQk9SblpNbmV3Y0gtc0tFaFZ4aTF4bkt6dF9aMVNUZ2JjTDVmVVZfX2JiNkRwQ1pwRXk3UndpaHcxbEs5atIBoAFBVV95cUxNSjIzQm9yZU5fZG1fMGtaelRja1VQVnlSWGE2OTktTEd4UWk5S1lqWnNtT0R0dG9KT210ME5FNmVmb1BvX1A2WnNvTTg5YXloalRVTnNoMzZUcUtsZWlodEpCMmIzWWFHMUdsREFyUmNGSjE3OVgzN0tvOEVLLWhPcEFaczBlazM2ZTVXc2xUWnFrVUlFT3VRaEFPWnZTWDhO?oc=5",
      "fecha": "2026-12-10T13:46-06:00"
-    },
-    {
-     "titulo": "Apertura 2026: ¿qué necesita Municipal para clasificarse a su cuarta final consecutiva?",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcXRpZXM3YmpSc211Rm1LWm1OT2R5Z3FHejg2dXhrZGVtYTlYRnNqWWpFNjR6RjFlNVA2eEpoSC1KaUt1SHo5Q2ZUdGIyNTNLa3A0YWlRUnFrazd2OTBPSGtaS09OaE42TWxIY09qTk9vbDZEZ1BNU243OU53ZHozdkg2a1FVakpOVVpERW5wbVlxbGEwak1MR1NSUU1SSWtSOE9EWDZvWFRQb1FOWXFBeXd5V3l1WmhzNjBXVnMwdTJlUFMwaENYaklVNzlyc3dXbDJRVg?oc=5",
-     "fecha": "2026-12-10T11:54-06:00"
-    },
-    {
-     "titulo": "Darwin Lom se despide de The Strongest: estos fueron sus números en el futbol boliviano",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWUzUzl4NV9TQkcwQkIyQ0pWY2ViS1Y3TGpXMkxseU5fczJZbDlZRlA1VE1UaHRkZHFWcTNtQlVIbDUydE41NmZGOUxVNUw5dzV1M3RNM1huNTMtc3JEUklSd1ZwVUlwWElPX3Bkc0NRUktJN2lRejI0WGt1UVRmOWw0XzVtbTZQLXRoUllmSUp5a0pZRVBvb18xSU9FakZ2MXYyYWp5dXNadm94aER4UG9LdGhTLTFFWXhoNXNwdFhabnZCNkt3Z3g2VmhEeGpvSVRCa3hpcw?oc=5",
-     "fecha": "2026-12-10T10:18-06:00"
-    },
-    {
-     "titulo": "Braulio Linares asume su error ante Mixco y defiende el estilo de juego de Municipal: \"Hay que seguir intentándolo\"",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSC0xVlBBVzhWbHc4cDVnTzFTQmJZTFdHN3ZwYU9tZEdqN205MUd1VG01ajFJSmdZWHpLSHhsVmlTSW5HaHVCcUx4eEU3MFMza3RscFpDMEFxS0xMVWFRbzR5WmdQRG13ekZnd0xvcHlUd3FCWURtLU5ZOUM4XzRzZ0lwM3NIZFhvZ0xVaFF2R2k5QmNiZWxjMzlYbU1kVWluRElFR3VyOE10eC1OaGg1TUVidXM0a3h4S0VaM2otRWgtdklvSlZ2U2VDRXdTLVp0cl9vVEtpQ1M2Y0duQ25MSXZDMjRXQ3ZZM0d4Yzdma3VWclNPaVA2U3Rn?oc=5",
-     "fecha": "2026-12-10T09:59-06:00"
-    },
-    {
-     "titulo": "Dani Alves celebra que se haya hecho “justicia”",
-     "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2JUUk9VNTJiUVptSDZIUHkyWW1OdmJFSnFUdjUyeFI4d0VOQVJTM1NmZ1FKai1HMThNbkhKZ2dGNndTMzVCV1c1ZGNIUkZ3WmxxNW5zTDhONnpMNUdKMXRTbjBaM25kVkFHY281dnRhdG4tRGNxUVY2U3FPYlNZT1RUNldEekZqVlRkRUtBYkpZVWhVWGo4WtIBoAFBVV95cUxNYjhxUXpPNTBZREtSQkxGb0hkS1QtdFhIQnpkWkNXdFptaC04cHAxQnZ5X2ctZHZRTjg5SVlhX0pmcWtzMUI0Rk5DcEJudzVTQ1lNU0Y3YW9sN1NaMlRodlB6UFVYV1pzTWFNcWdwZGJyMGN2SlZJZ2cyTlU3b080SkkzY0h4bXo1UktRQ0pjZ3pvR1h4U0NFU25WN3EwZDVU?oc=5",
-     "fecha": "2026-12-10T09:32-06:00"
-    },
-    {
-     "titulo": "Laporta al Madrid: “El ataque y la difamación es la manera que tiene de explicarse”",
-     "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWNVSVBaMEVZNWgzbklxcm91dVFsbjZNVVRtcGpHQ0dTWTViNUkwQTNBOXFOdjlUT1NfN2FfTi1hc1BNSUxpNnlmamJpNWZtVkpSNU5DUnJPelh6Zm82MzJBYk9TVUFJS1lxVjMyaWVlU3ROT2FLTkdVUlVzTG5zR0dNOWt2S0tmVzUyakZhTUIwZEVNVmRkUTI5TUdVLWpZbmU5cld5eGVsRDjSAbMBQVVfeXFMTXZfLUY0UXZua3B0czY1SkJxWkNCQkhfQUdZSTZhNVQwaXQxRXhra1BnT1p0Sk1PQzZHMEVFaXBTNHJlcV9JUEdwUzNoaGxiSEwycnFfZkRQOFNERUtSQVo0OGxQc2drQTRMTldyamN5SlA2dzB5clpIUHRVdTdmWkFYX08zazdSR2tKeDQtaWI1Sl80LXVCbjlqUzZoQXBmMFIyRFR4WWpDbWltaDRFbnRmX1U?oc=5",
-     "fecha": "2026-12-10T09:13-06:00"
     }
    ]
+  },
+  {
+   "id": "seleccion",
+   "nombre": "Selección",
+   "notas": []
   },
   {
    "id": "concacaf",
    "nombre": "Concacaf",
    "notas": [
     {
-     "titulo": "Noticias Mundo",
-     "medio": "laradiodelmercosur.com.ar",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHl0TnRMQVhpZFVqTGZaN1dZcHdmbjdXa3hybVJ6ZmRmYmZwbW1KakxDczQwbVFsdDZ1eVFSRWZiOUhRWUltMEs3bEx3cE9oVHhOb1hyYnRHY1Nqc2JpMTNIYy1FUEU0bk01bDBkQkxJMTZKaHU0MHVhNTNmNTRjODNBMkdEQzFQSnNLNDlQSmFGVzAtSW5EcVFBaTVSWUtDdy1BSjF6Ry1ZdmR4WHFUVGp0TmpzcHRrbDVSc05n?oc=5",
-     "fecha": "2026-12-10T22:07-06:00"
-    },
-    {
-     "titulo": "Concacaf anuncia sedes de la Copa Oro 2027; falta estadio para la final",
-     "medio": "Medios OBSON",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGd2dWxNNXdDZ0QxUVRScnlIYTBKN2xzM09aLTNwN2JqVlNUVk8wMzBEQS1wTlNDcGp1Tk1Remt1SjNIeW5USHVQdHRpb05ObURtV1dSNENCUUljaVJ3RXFadk1ZTjdLb3JXZGdxdkl3REpSN01md01yeWpVbUl1Ym9Kck03SnoxU1lxYWItZXRRZWdVU1FTM3BtTlA1U1hPNGxZZ3RtYW1sdw?oc=5",
-     "fecha": "2026-12-10T21:48-06:00"
-    },
-    {
-     "titulo": "México queda borrado como sede de la Copa Oro 2027",
-     "medio": "La Opinión",
-     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzlmTHJhV2dmQzE3ZFMyVndrdEVwSWowU0RFbVBhRVFZaVFxRk1QNHNya2d5WmliSGhtRTItNm9jZzdCYVhmanRzQU9vS0FVNnpuTmE4UHBsZU5DNEFnYmxkWXNyeXBjeVhvUXh0RFBYaWJ6cmlvN3loLUVWMGthSmhBNDFhdDhGVDRfbw?oc=5",
-     "fecha": "2026-12-10T20:08-06:00"
-    },
-    {
      "titulo": "Chivas: Cuántos títulos de Liga MX y otros torneos tiene en su historia y a cuántos está de América, Toluca y Cruz Azul",
      "medio": "Olympics",
      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OYm1NbDRHcXBZeE9LUkdVUUE2Xy0xZFM2ZWEyOUNmUnRSblBDX0ZpNnZlQnBCcWgyOUQ1aE04OFZ0Y01nOHM3d3h4d2Z4SVlkTzZYUjY2eF9WSVZWV3NyeVZaQTY1SWhaeUtib3pqN0w5eDVEZ1ZUSzdjczhMOTQ?oc=5",
-     "fecha": "2026-12-10T19:49-06:00"
+     "fecha": "2026-12-11T01:52-06:00"
+    },
+    {
+     "titulo": "Presidente de Saprissa emite declaración mezquina sobre el Tetracampeonato de Alajuelense",
+     "medio": "El Mundo CR",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWV0cTJtZHFScEdvTHYxblU3V25ZTUNnbHY4YzFNR0tBWmw3bTFqaUhLZFJHQ2lQUmpZNzExQzJGam9Nc3ZZeXlwMTRtaFB0dmt5QnEtdms2bS1yS20xWXFRcEEwYng5dkp6NDgyNk5pdHBCclhTdVVBVWJMSzZOcWF5YWxyN1p0VXNJVW1QRHd4Skd4TzE3cjA4Z1ZmczdvN1ZaYVpBMFJCdDd0Rm1BZDF3Z3hoRjhMWnc?oc=5",
+     "fecha": "2026-12-10T20:14-06:00"
     },
     {
      "titulo": "Cruz Azul vs Chivas Apertura 2026 final: winner earns about $4.1m of $6.5m pot",
@@ -198,29 +95,48 @@
      "fecha": "2026-12-10T19:47-06:00"
     },
     {
-     "titulo": "Concacaf anuncia estadios para la Copa Oro 2027 y confirma nuevo formato para la competición",
-     "medio": "Deportes TVC",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemMzeTh4MXhqZmdTZnhrandPUDZ1dTg3NUVBd1k3VzByRDRzTWh6bXlHQ2tmRVVKeUNKZGJZZXVSdGJTUHcxWG9aOXMyVHBXQWpyQzcwU2d3S3lEX3NZX2NJR3g1NkpKd01taU1UWmRSM0ljNWs2emJVQ2QzbkJkRVBfUzJZZzNFLUtWQzBPeEZ2anhZNUtWU3VCWWhxWm9nWXNKU05xV25rNU1Wb2JtNnR5em0yX09zcUpXc2Z5OGpxcTA?oc=5",
-     "fecha": "2026-12-10T19:42-06:00"
+     "titulo": "Alajuelense y Cartaginés dominan el once ideal de la Copa Centroamericana",
+     "medio": "Everardo Herrera",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORzRPOWIwNHlialZ2UDBZYkZ0N2czUlRCTkJQcTFvQUJvRndMTWFGbkI1d1A1a3NWOVpCVy1USzNkdTBHdnJ2QkFOenBBWTNqSlFmN0FVVGJXQ29XYnJMWWNpbEF0RU9aaFhXS1poXzNBckpFV08tSDJtNGoybnNMbEd1ZmVLZUp1al8zeVh5c1Zpd0wxaGJNV1M4a19rSl9OVDJoUEw5QUV6Q3RUdE4zME0xNk9JT0dmbHdVbGd5UThNczg1akN0Z0E3OUo5NWZnRmsyRk5BY2JRYVVh?oc=5",
+     "fecha": "2026-12-10T17:51-06:00"
     },
     {
-     "titulo": "Concacaf limpia el camino a la Selección Mexicana para clasificar a la Copa América 2028",
-     "medio": "La Opinión",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcURtcFZLckxsekxCV2NPSnRla2FiQVpldVhnTEpxYms1dWkweTVBUmwtNHlQNmtmblRYOGVtSF9VWFBvTkNrSUNYOGRaWkszS0wwSkVtb1JiaFYxNGM3UnF6V252SmNCZ0R3aWhYc1F5R1hzY3JTNzNlcW5qYzgtMlpTQ1hQeXVqV2daOFlmY2xsaDItUGw5Y2dFaUQ5dk9vTUhtT0lTY0JLdzh1N1RCb2tsT1o1THlLSEZvcHFuYw?oc=5",
-     "fecha": "2026-12-10T19:36-06:00"
+     "titulo": "Inversión más gestión, el engrane perfecto de Cruz Azul",
+     "medio": "El Economista",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeXAzSUdRTXEwamR0WFFyeE5MdVNxMVdMQVNyU1dGYkE0aENZS19KdHZqX3RvNHlQMUNJU1dLRHFaejV3RUstWS1UUW1OdjI1TU5hR0ZzNkNBVEp5Wl9WYXA0RzBmc3JPTE8tZzhDdnQ5NFVFb1phemxQWnpnWXg1SXhyVlV6ekwyWUs2VTNsNkR4cG5lR0g4QzV5M3lnMGRPS2l1aUZiVFdRd9IBrwFBVV95cUxOeXNPTVpkem5NM0VPM010YmNCX2N6ckhHU3JXU3A3ellaOEs0a0JCQlhEbWgxQnU2bVVHbnQ1M2EyYmNUV3c0X05wM2N5UElWdlVpdVQ2cS1mUFNRTlVKOTByX1VQclNJWUwyUEYyM0ZoVjRySFh0UV9JQ0JLaXJEYzRSbm1xOEZoS0k2WkhlZElwV3hjQmdoZ3FMSlo0bGdDMDNmanVyUFVjd1BRRXp3?oc=5",
+     "fecha": "2026-12-10T16:29-06:00"
     },
     {
-     "titulo": "La Concacaf anuncia el sistema de clasificación para la Copa América 2028 y deja a México con el pase prácticamente asegurado",
-     "medio": "Tribuna.com",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLTdLM0J1d0VoZ3g3ekJXU2ZWMWY0cW9PUlgwVkJ6QktWNG1fUnNmTVJuc1dzcjFWOGVJLWo1VWgzSW50bWlONFRKUDVTOWF2WXdmVVlmdXlDa2VzZmpUdTZlNFQ0QWZNeXpNSW1CNEtEVEEzXzlGOWxfbTdpc3FjbUd0OVpnbk9uZFoxc2Q2Z01LMVhEb3lmNXFtTnZRZ1JhN1NwYXE2WmNLb2R2TUQ4T2JqNmtzYUU1RnhLTzVzVEtVc3ZLZ25vZdIBzgFBVV95cUxQX044aDZ6STZCM25MMjZFVVVhbld5SFFkUnE3TVBEeGJuOUs2X2EzR1dPVHB1MVhvOTlfUENWOGVKZzRvd2FjRk9ReUlaOTlLMWVMeFhlN3hpZnRSYkYxS091VzNfUENFQUlVSjZmc1YyYUhnVkNyQ21mbXJRdGtIT2tfa005VDExR1pBRldiZ3pPOFNmWEZ3QkhKVE5tYVl6NHowd1RycUY3cVlHTElfa2wtUFYzajEwOWFidVZtTEdMdHFOSXNEYmk3S3NtQQ?oc=5",
-     "fecha": "2026-12-10T19:02-06:00"
+     "titulo": "Watch Toluca vs Austin FC",
+     "medio": "Fubo",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMGNDVk9lem9ySlFZNWpnZnl5clJOQTZzY1ZtbF9iaHZ4TjBraG81eFJIeXloQVNxY3NVSlR6TlFTZzc4d1JfeHMtQkI0d1dDYk5mN3IzRzNqRjBFZUdjLV9YSkZyZC1lOFRWX2tJWExFbW5SbXU3N3RBUk5xUTZwdUN6YTlONXM3TVNJUWN1UC0zSWtaMFBpNA?oc=5",
+     "fecha": "2026-12-10T16:28-06:00"
+    },
+    {
+     "titulo": "Un jugador de Saprissa vivió algo especial en el clásico en Alajuela y él mismo cuenta por qué",
+     "medio": "La Nación Costa Rica",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWG00ZW1PRHRqNEpJY3d3RUE5ZEdGYVRXWnktX090cVdINW05LTN4Z2FLOW9PbXBKRzlGQUt4Ukx0MWQxRG01RWpScTFCaldQUlU3SkRqS0pCendQVGk0SlJBUTZfYVNOd1prd0MxM0ZXRzRQYmhVeTlnSC1kNWUxaHE0UjRYTUZmZTFQTUZVanBQME9RcHkyaXpXQjRJcEZpRTJYVDJ1a3l5NVlENm43VjVpYVlJUWREUVE?oc=5",
+     "fecha": "2026-12-10T15:34-06:00"
+    },
+    {
+     "titulo": "Lionel Messi tendrá tres rivales inéditos en 2027: el calendario de Inter Miami en la Leagues Cup",
+     "medio": "La Gaceta",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUXo2TDdIdG9kWlJQTUlkM3M0a2FmNmVUQXFpOFVlRkt6djFYLVFTZl9vOC1aQ28zNXVFVXlPWVlSZE5RUl9GakFHNEhMZG9CQnl3SXF2aW9EY2F2Nm0xS3Z4RTVTZ05sdlJveHVpRVctVGtYYkNGQW5xRHpWSGktQjRndlRyd3FlNDFmS2diWkIzUVhfZW9ka0lYOHVTWVJGVE1NUUlIcURzQzBqaHRjQ09oZW5LRjhicGlKWE80ZGo0b3pnbS1hMnZHSkkya3prZVHSAdcBQVVfeXFMTWhpYXNuOFlYZ2Z4U1YxVWZnX0EtSUhDTnhTOTA3VlZpQUZVSVhHOG45aDJYOHc4Sl9iZUJWSDNiUmJtcTJqY2FqcHRnaHBGYmdDSTBtUW9HRWx4S2NXMVI2V0NpZjAyeXVpNkp4SElfYjlWYThBUVhwRGVLMXJqYURwaFFTM3E5a0JRckN3SDZjZmlua0wxZnVyNTBmMlkyaE00dEU1VF9icG5HeEVaNDRFdlZGLWVnSVpwSjA5dlhtNWJYWnF4cGpsb1BIQnRjbmcwcjItWlE?oc=5",
+     "fecha": "2026-12-10T15:34-06:00"
     }
    ]
   },
   {
    "id": "estadios",
    "nombre": "Estadios",
-   "notas": []
+   "notas": [
+    {
+     "titulo": "El saqueo del deporte nacional",
+     "medio": "Prensa Libre",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZU1qX3JlQjBYdkFYRHlSLU9aM29UYXRyZ2lsLWQwenF0UEZ0MTVwb1ZmaXRsUlR3eHIyOVptcWFTUGxlSjZnRzdPSHhTZGpIYndSdnZVdDBxVl81djROa1Y4bFJIaEVpNlYyYWw3ekJyc1l4N3UtQlVYQXhWY01yYWFFNjIwcFdqYnRJ?oc=5",
+     "fecha": "2026-12-11T00:02-06:00"
+    }
+   ]
   },
   {
    "id": "legion",
@@ -250,12 +166,6 @@
      "fecha": "2026-12-09T15:20-06:00"
     },
     {
-     "titulo": "Atlético FC ficha a Alejandro Cabeza, delantero con pasado en Emelec y Liga de Quito",
-     "medio": "Diario Extra",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbU9TcHpvNHBPMXpMeWlVQTJKbUpmSHhqY2lKTUVnVHJnN1UwZ3lYVjE4Qm10T1RFdFpNZWhOMExwYnhhR2lkbDRXSC0tRVhPSFBiNFpESUdaaU1fMXJqWFM0RE9tUkthTWdTa2FGX0V5bXRjWVVLZWlERXJkVGJlMklOQnZRcEx6QkdpWHVGOGtRT1RGdDNuX0NSbWswZk9lTW9hSEtUc0tsTFBtS1pGSDVsY0IycnRXLWNV0gHAAUFVX3lxTE12UlFVTFpfblpEcjB5T2xVWTBwX3E2eGFHRkxXb0JCVVVhWWhjaG1uUmt4ZExpd2VGc1hsMEJZaUJoUmJGYU5VSTlQZERSN3F5NWt2US1KdVFncE0tcTV4X2l4cEFGU3Fjc1o2bHVILTduN1hJSkRNQ1Zlbk1tOHYyZi1fRHVjOUZ6NFM2dUkxRDF6bjFFSGVLXzlzSFpOSlJHVDA4RVVxNk5KNWIyU3BFU2N0LXZHR3ZORHBFc0Rfaw?oc=5",
-     "fecha": "2026-12-09T15:16-06:00"
-    },
-    {
      "titulo": "Nueva carta de gol en filas Rojiblancas Alejandro Cabeza se enlisto en los refuerzos del Atletico FC",
      "medio": "futbolecuador.com",
      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQTF5WmYtRkp0cUdUcTJaLWcwRWdWZENHbUJIR1d1Rl9uLS1EakpPQUtmOG1jUTIyZnUtQkhYcW9FWDZrX1hnVFlyMWRwcTd4Y3Y3S3ZNbVB3UzNGdnVRZkppSUdyOGpHUlBBeHpoaHh6RWlyYldpZ2MwSE1xYlR4bExJZHVidzRBbzJMNi1qYWNXZXI1M3pmZzNRLWdoa1IzNXJuanFYckJwbjEtNzFBeWNUZ2VPdldIRC15OXY2bV9MZExmUWw0Sm1KRUNWeG9mc0d6bFBWc09zRkVFMk83LUY5Uld4Tk81Nkp6X3J3YndfbWc?oc=5",
@@ -272,12 +182,6 @@
      "medio": "Afición Central",
      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUpGLThKLVAySGJDekZtRkx0aUd3UnJJLVEtOWNSNVNnakZpNFJ1UXlwb25Bd29hYzJPZmYyTDM1Zk5LNzVBLVBlbkRoMGsxbVZyWVFvR3NiRm93NV9BQ2dBY19YQjFzV3M1ZW41Tk14dk9fZEd4YkJESDVwdFpMa2hWZkVNeWJ4RmNDMXN3?oc=5",
      "fecha": "2026-12-09T12:20-06:00"
-    },
-    {
-     "titulo": "Este sería el primer refuerzo de los Piratas de Veracruz",
-     "medio": "www.xeudeportes.mx",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelNDNkIyaTNRaTIzb2xjcjBhMDdVT29lajVUajd0d1JwajU3UmxtV3gtMVVEaDhPUzVRaFFlX0s1SFUwc1BLdWNIRWx4T25JMHF1azFSY3ZiVHB0YkFlWUloSGxQa1JzLWQwdm9NcHhvLWdqbk9tcjhJUXhoTlZTMDdYRjkxck9CQVM4SUtYai1ZcHFTNzh4QUpFYnVaTnA0S1I0VXFMX09Ldw?oc=5",
-     "fecha": "2026-12-09T09:54-06:00"
     }
    ]
   },
@@ -286,52 +190,52 @@
    "nombre": "Boxeo, UFC y WWE",
    "notas": [
     {
-     "titulo": "Revelan la causa oficial de la muerte de Bronson Reed, estrella de WWE",
-     "medio": "El Telégrafo (por eliminar)",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUmw1SDhFY2Yxa1cySTNiR1AyZGlVMG51RnBCdkpYV1J2akJPU1VtakFvRTZkc2lJMjdQYUFQOEJLOTdzTmdnR0QtOW4yYUlzTGJpaG9hWm81Yi1IMmF0VnZoUUZRUWRWOGJaeEpsNWFJMWZMbU9TV3A2SmIyRmZFSk9XdjRUbnA5Mlo0eElsMEltdWVZTUxaa3hMNzM1aXdadFNRMmFvVWpicG1jeVczdVVRa252cmYwZjdCTmUzTQ?oc=5",
-     "fecha": "2026-12-10T22:19-06:00"
+     "titulo": "Agenda UFC 335: Oliveira vs Lopes, por el título BMF, y la vuelta de Pereira ante Pavlovich",
+     "medio": "Eurosport",
+     "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUHhTNHNNZnJIUGFSaUxfSFAzeExwbEJxcGQ4aXpXTlc2LUQteFk5RUxXeklqUXZfSmxxX0hia013dExyLUtobk5TT05SY3EtLU9BUnBvV2MyVlhUTk9lU3lQdTVzS19jV19kRU5HZnFka19mOHZ2S2ZLendpdldCclB4Z3NoMXEzU1NGWml6Zjd6VG1oXzV2S21lQ2E5T0d3SmZRaUlCY0FpVmRVSEhualcwaVUydlV4U25BQ0ROcF9uaWNiU0VmZFRtem5VZzA1VTA1Z0dYZzRFa0g5V0pYUjNYc1E5M3BTMkc2YXpjVVNTQ0w5eVJkNE5OY0cxczBTcFJKU3FkSVUtNG9rdjJtYWhsNA?oc=5",
+     "fecha": "2026-12-11T01:45-06:00"
     },
     {
-     "titulo": "Canelo Álvarez podría aspirar a un título de la FIB: presidente de la federación hace invitación al tapatío",
-     "medio": "Infobae",
-     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ2lRbE82N095WjdNUXVvRm90WEEweW4tMXVXQjc3RzY0ZmVPbHM3SmJ0bVJ4RXd5dVVlRkRjazFvU3k4eEx3amVqeTloTG5OSVpSX2k2cWoxSElTa2JqeDZad2JlcTNMMmVyTHVIOTdCcU9MMURqN3U4T3NaQThwZGJ2d3VQMDVkZThZUTBiUzBQbnpqbHVkMzk1TUs5UGVxaC1nb2E4NWZMVlprMS1odzA2cUk3RE0talN4dTY5VlJBakZwYXpVMVpIWnhDVEFNTG5xN215dHRINzAtU0tJdktGNzVaUjJMSGhXX1puSdIBigJBVV95cUxNTDZFNkVEVFczell0RThjMU9FYlRFQ21MUWJtckFDc1R3cTQ5QVZqd1cxUlNIb0dlQktOX1lHMGswQmlJU3ItbTktUTJnb0xBa1lBNUJncVFHU0ZrMnYtek1oZ3AxWnB4enByNGxmMEc1dVhTaFBYVkoxNHlsRlc4WElpV2NKby1ocFJ0ZUd2OG5lQ3BKak5sdjg0VjlfMGpuMFB5Njd0Uk5jX3BsREd5NzNQbWk1UGlIU3RraU9YelYyakpnY2tuUzlZU3NmUDZFbXUyUTNFeFhZTC1zaGEwSkFVMWVkMzJsU2Q2WXFhNnBrZS15VTcyMFpLTHdxNUgwUU1obmw0Uk1wZw?oc=5",
-     "fecha": "2026-12-10T22:15-06:00"
+     "titulo": "Acusan a James Krause y a otros cuatro de intentar amañar peleas de UFC",
+     "medio": "fomoera.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPN3ZLR2Zva0pIejl1dTlfRlltcUMxNlNVTVkwMmFwWnJSSDl5SFAwMzBJU1gwdVJxRXNOSlRXRWR0WFhzQTUyR1BYeXJNZmxXc0FWNGNLUmRQWlNBekY4?oc=5",
+     "fecha": "2026-12-11T00:55-06:00"
     },
     {
-     "titulo": "7 papeles del UCM para Drew McIntyre tras pista de Marvel",
-     "medio": "AhoraMismo.com",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzRhM2ZzdjdITGRkNWUzM1NjMVQxd1NVaG5aV2RSQTB0b2k4N2daMTFTV3FKNXBQblZtdkE4OTZFdVBraVVXRERRbzk1cl9LYWlPYXV2R3FKN0dUOU9hTjhqQ09adVJsbW1EM3ZBWFhiNjRBcWFkVS14Ujgyd0d6SzI4eGJTTmEwZXpsSkdIdVQxNlJ0MXNkWVNjbnZSeVlyMkNZa21QMA?oc=5",
-     "fecha": "2026-12-10T22:10-06:00"
+     "titulo": "Charles Oliveira, el niño al que los médicos dijeron que quizá nunca volvería a caminar y que terminó conquistando la UFC",
+     "medio": "DAZN",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHRxOC1aSHN1TDc4a2QzaG9NVzFmUGd4TmdWdnlzdC14cDVLZVJTUzJrcXgzMnV5T0FNMzZEVGp2SkQ2UDYzUUNKbzg3WkJHNU1fR2xYU041NWdjOW9xQ25ENFNFMVBCeDB6aU1rSHZVcGlGQ3VxODdhZnpoOHNQeFFBa2VHX2dDWmttQmo1bDBFRm1pTXNr?oc=5",
+     "fecha": "2026-12-11T00:43-06:00"
     },
     {
-     "titulo": "UFC 335: Oliveira vs. Lopes · cartelera · 12 dic 2026",
-     "medio": "Momento Deportivo RD",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcUtOOWZJWmpjOTEzRTduLW4wa0xPQk5KcWFEVEs1WTJFbnF5VnhrcExfS2hYcHVUVnlGWnBjRF9sZDVEUWctcUxOczJBRVN4SVhUMlFDTjdxdXVHTEpZNDliVUd1NEdPLUJmdEJ0TXZUVDJkejZLdkt6Q0Z6VkJjVFJBa1NGaUhMZE15QWpGcEFFdw?oc=5",
-     "fecha": "2026-12-10T22:08-06:00"
+     "titulo": "Charles Oliveira defenderá el cinturón BMF en el último evento de la UFC en 2026 tras su polémica victoria ante Max Holloway",
+     "medio": "20 Minutos",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTXJDOG03MGZTV1NGbC1vSTRPQVpuN0t2dE9KaGx0QXJ0bTZNNzRuVUJ5ekNWbGlaLWpCWmxpdV9iWmV5b0x3UVFkeWpvWHNsMU16VUpwR2dpX0tSUjZUZUh1aXlVOGo1bzQ4WmNEbHg5X0tPQVlnWkdaeWJtSDJjVlN2LTNsLUdHaFZSc1pJc3ZNbXU1cmJXcGZFVHM1ZzB6S2hIYzlaX0hUTERRUl9Jbzg2elRUSE10ODBVU1BNZ1pSOHdZR2FDeWlZa2NBUzlTOXFqS0tQTllidUZuQTg0NDdwTFlTVDdldnJ3?oc=5",
+     "fecha": "2026-12-11T00:25-06:00"
     },
     {
-     "titulo": "Brandon Moreno ve a Charles Johnson como un rival impredecible en UFC 335",
-     "medio": "El Imparcial",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWk4wMXRYZjg5RmZvdERhX3ZYUkF3Vm4zUElmbXBfdnRjVmthcmFzMHlmMWdqYzF1cmY0MWVsVll5NWhqWk5mSWVPeGVYeGN2T3hMZHdxYzlFLXlMdU4xSFdhSU9tUHhzR1ZCQUNBZnI0c0ZfcWgzT0JCV1RRbEhkclVNUGxQWHVBdDBIejlIbHYzZm4xbGEyRkZ0QS1ETHo4MkEwQV9FdmdVMkRrSU5vM1hINldULVdQbTVqdi1R0gHYAUFVX3lxTE5DWVNVS2w0MHc5dDZFUEdfcDJHNTNJeFJwOTBYSUNJWUthSDRBQUJMT3QydmZiU2pGcDNIREszeFQzeHI2Yi1TMWgzVDBTU2FLZmdmUm1vazVyXzVyY3NtWmFORGFPZ24tMnl4dnBpTWo4NWlvTFU3Sm9QYnl6YUxEV1RSS3FDMWY0OHhaaGdodDhBSzU2aldVU1hXdDZZeEpSZ2gxUzVVX0xTd3BPOUxIS18xWkpYeVpTbmoyVXNfN01GSTZJQ21zNmVvRkZBVGtxSl85a3d0RA?oc=5",
-     "fecha": "2026-12-10T22:05-06:00"
+     "titulo": "Alek Topuria, sobre el próximo combate de Ilia: \"Le dije que Pimblett sería el siguiente, sabía que Gaethje no aceptaría la revancha\"",
+     "medio": "20 Minutos",
+     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS3d4M0xwUThveWtqZzdFTVphYVFKZm55UlRoZzl5Tkx3NVBwSDhvdG9hNFo3WndyUF9OM3VaaE1rOVhFb3pQcEd1UHYyeVc4aVV2YWMtSC1wS3Vqejljck9CYzgtbWM2VklNRUNnc0dlOVRkdldUcEIwdWpRcm5teU9MelNHOFRvbldyVmN3T1BidjBvNjFIUk9KWFJod3BVVU9WMFo4aFZfM2d5cTh0TjZOVkk3NS1nMDNDb19TcUp0MzBOb3BKTE1GblpzRS13YTlYSzl3RFN2d1VQcC1BeE1DX3RFYnpYM2poUW4wT1M4R0xZVGVWdw?oc=5",
+     "fecha": "2026-12-11T00:25-06:00"
     },
     {
-     "titulo": "Fury vs Joshua, pelea fuera de tiempo, pero aún atractiva…",
-     "medio": "Cartel Deportivo",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYk5FODdJNmlXM1ZES1pvenpnbDJLRUdmOUdzc2JLckplNlVxOEM2MjRGSzMyZ0NNcEZKOWxROTBnalI0djlkUGV6MjNmcGVQaDlLTVlfRFkyTm9zd0pEZWFyUlVPQU1RV2lyLS10TGtwQVdmeWRLV29fYlRmTENvNEo2VXlRNC00QXFJam9KWW9MQQ?oc=5",
-     "fecha": "2026-12-10T21:54-06:00"
+     "titulo": "Jarrell Miller presume de su preparación con Fury y lanza una advertencia a Tony Yoka: \"Si puedo alcanzar a Tyson, puedo con cualquiera\"",
+     "medio": "DAZN",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMnJYSWdSclhpWVhCWG5XeXREa2NtY3FlTmVnOVZOajFvbWRvTi1UMnBTSzQtelh6dkVWbzdteHR2QWU4djdocUtvV0lsZlRlbzFhNl9sNWdTRXNYQjhPb2tzSTk1a2JIOXRZZDkzLTZvcThDNjJ0cHVBQ2kyU1NmU3NXdkNQdFNUMW5QSEdkYWtjYUtTRmhDVjlrRnNXXzY2eUhDRTRTTG9tNWZwUUJBLVQxaDd2amlBTjhyOGZDcmU0aVdXY2ttbXNuOEcydnVTTGh4cWpmclV4eVphb1MxQ1A1R0s?oc=5",
+     "fecha": "2026-12-11T00:15-06:00"
     },
     {
-     "titulo": "The Miz y Johnny Gargano recuerdan a Bronson Reed",
-     "medio": "Superluchas",
-     "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2bW5PSW4ydGdOby1STllwcmlLUnN2TWdnOGxSeW96MTFUbDVlNVZCQUFNTDFTcFhrV2kwem1YeHlxMWJlZ3A4VmRvS0tyT1p2YS15a3hsVGtxek5VU0x1Z2k3aGFNbXJtMGJ0blo4eTVrbWt1dHowcGRUcS1vVjjSAYQBQVVfeXFMUEFtSlhvMWRLVVExQWRzdU9yNkhRRkJienh6ZURZOVZHLTBzSTg3UHQxa3VYbl9xZzlON1MxcHd3cDFzRkE2alk1aXlweG5fZThzRjR3SHlTYi1TRkZsbHFMN1d1TWpkckhXeU9yU0Y2QmJCeDlLLTRrc3A5aWVWMmwxc1FK?oc=5",
-     "fecha": "2026-12-10T21:44-06:00"
+     "titulo": "Alex Pereira confirma que será el retador al título si vence a Pavlovich en UFC 335: \"Ya tenemos un plan\"",
+     "medio": "Mundo Deportivo",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHlrdjlGQXYtaG1mY29JTDhuWFV6ZGRMVURuYW1wcjJ3bjlheHZLeWRLdnZDckpxMFlxUkc1c1k0NTF4Q1BBU2xVN2NUbW90UENHaWR1RGVzN3Q1b3BZeVcxX3EtT3dFb2JqM1drckZCelFVMFg3SXhteWYzMG9OYVAwOUY5ODB1dFFOTmkwTjFQQkFiVVpLNTZlMWhCRFJDN3ZIdC0zNzVOMjJhb294YkNJMGlpZ0M0YW9xNWZ4Nzg5YUd5b2JUN01PRWJZZEhpSUdtdVlkSdIB1wFBVV95cUxPaHlrdjlGQXYtaG1mY29JTDhuWFV6ZGRMVURuYW1wcjJ3bjlheHZLeWRLdnZDckpxMFlxUkc1c1k0NTF4Q1BBU2xVN2NUbW90UENHaWR1RGVzN3Q1b3BZeVcxX3EtT3dFb2JqM1drckZCelFVMFg3SXhteWYzMG9OYVAwOUY5ODB1dFFOTmkwTjFQQkFiVVpLNTZlMWhCRFJDN3ZIdC0zNzVOMjJhb294YkNJMGlpZ0M0YW9xNWZ4Nzg5YUd5b2JUN01PRWJZZEhpSUdtdVlkSQ?oc=5",
+     "fecha": "2026-12-11T00:00-06:00"
     },
     {
-     "titulo": "¡Alianza tricolor! Rey Mysterio y Dragon Lee harán equipo en la última lucha del Amo del 619 en MSG",
-     "medio": "Mediotiempo",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTlVnajg3QmxqSHA2SkVsdlhNd3R6NjlZMGtFOEZubFhJZ2pidzhrUFE2aWlDUFhFRWYxdWZINk51UVV6NE5fYkhSSllKbjZMbWRWMzg1M3N4ZlZhY2Jnbjh3RlBoR3pqVGdUM3Yta3I0Q3hLNHdTMFhicU01MXVua1VaZ2VCZk9jYkJzU2VKcUdLVVdnNkNWSWFXTUh6d082VDdnVjY2ZmZFZ9IBqgFBVV95cUxQdndkNjViZzBPNkRteGZKTXVkUS1Oa2QxQmlXYjlrWjJLdXZRRmxjdDkyRlR4TGNWTUdLaEhpczYyem40NlpKZG9xZDduLU9QQ1MtQ2RwYWRDbUoyZ3VWbVA1RDZxR2RuZFp5ckc1aFlncFBOUTRSSk5JdmJ4ckdSZC1LNFlZVTBHWGZiSjRnZTc4RHQzLXhsU2U5cjdlTkVJUDVSR1hCT2FxUQ?oc=5",
-     "fecha": "2026-12-10T21:31-06:00"
+     "titulo": "Canelo Álvarez contempla pelear en Japón durante 2027",
+     "medio": "Medios OBSON",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHRXYTVBNFBCVWt1SGZxcTJsQ3VPMXRXWGt1OVhHejJncEVWSDFhN2NmQzZDYlJ0QVJLYWZZY0JhelUzU3dXRjREQzhsWnRUTHppTnl1b0piTUFReWVubW96N2U2YS1QZkNuaXJlaVNTbldyMVY1VkY2UGFBUW02MXp5MG5VaE1WeWxHVG52S0hqRTQ?oc=5",
+     "fecha": "2026-12-10T23:22-06:00"
     }
    ]
   }
