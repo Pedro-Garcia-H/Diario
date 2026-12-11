@@ -1,28 +1,49 @@
 {
- "actualizado": "2026-12-09T19:43-06:00",
+ "actualizado": "2026-12-10T22:42-06:00",
  "avisos": [
   {
-   "titulo": "Decisión Libre 2027: TSE suma 3 mil 74 postulantes a JED en un proceso cuestionado por expertos",
-   "enlace": "https://www.prensalibre.com/guatemala/politica/decision-libre-2027-tse-suma-3-mil-74-postulantes-a-jed-en-un-proceso-cuestionado-por-expertos/",
-   "medio": "Prensa Libre",
-   "resumen": "El TSE registra 3 mil 74 postulantes para integrar las juntas electorales departamentales, en medio de cuestionamientos de expertos al nuevo proceso de selección.",
-   "fecha": "2026-12-08T18:07:53-06:00"
+   "titulo": "Ingreso de frente frío podría provocar lluvias y fuertes vientos durante la noche de este jueves",
+   "enlace": "https://lahora.gt/nacionales/ypena/2026/12/10/ingreso-de-frente-frio-podria-provocar-lluvias-y-fuertes-vientos-durante-la-noche-de-este-jueves-now/",
+   "medio": "La Hora",
+   "resumen": "La presencia de un frente frío al norte de la península de Yucatán, México, y la influencia de un sistema de alta presión favorecerán condiciones de viento, lluvias y bajas…",
+   "fecha": "2026-12-10T18:12:13-06:00"
   }
  ],
  "eventos": [
+  {
+   "titulo": "Municipalidad de Fraijanes emite comunicado tras atropello de personas por motobomba",
+   "enlace": "https://www.publinews.gt/noticias/2026/12/10/municipalidad-de-fraijanes-emite-comunicado-tras-atropello-de-personas-por-motobomba/",
+   "medio": "Publinews",
+   "resumen": "Tres vecinos resultaron heridos mientras los socorristas atendían un incendio durante la feria patronal",
+   "fecha": "2026-12-10T11:39:10-06:00"
+  },
+  {
+   "titulo": "Pastorela de la Paz: la historia del nacimiento de Jesús contada por niños",
+   "enlace": "https://www.prensalibre.com/vida/escenario/pastorela-de-la-paz-la-historia-del-nacimiento-de-jesus-contada-por-ninos/",
+   "medio": "Prensa Libre",
+   "resumen": "La tradicional Pastorela de la Paz ofrecerá sus últimas presentaciones en la Capilla Santa Delfina De Signé, con entrada libre y gratuita. Conozca los detalles.",
+   "fecha": "2026-12-10T11:33:39-06:00"
+  },
+  {
+   "titulo": "Conciertos de 2027 en Guatemala: fechas y artistas que visitarán el país, entre ellos Shakira, Fuerza Regida y Carlos Rivera",
+   "enlace": "https://www.prensalibre.com/vida/escenario/conciertos-de-2027-en-guatemala-fechas-y-artistas-que-visitaran-el-pais-entre-ellos-shakira-fuerza-regida-y-carlos-rivera/",
+   "medio": "Prensa Libre",
+   "resumen": "Guatemala disfrutará de una variada agenda de conciertos de distintos géneros musicales durante 2027. Estos son los espectáculos confirmados y los artistas que se espera que…",
+   "fecha": "2026-12-10T04:00:00-06:00"
+  },
+  {
+   "titulo": "Bomberos Voluntarios anuncian el desfile navideño “Guardianes de la Navidad 2026″",
+   "enlace": "https://www.publinews.gt/espectaculos/2026/12/10/bomberos-voluntarios-anuncian-el-desfile-navideno-guardianes-de-la-navidad-2026/",
+   "medio": "Publinews",
+   "resumen": "La caravana recorrerá el Anillo Periférico de sur a norte el próximo sábado 19 de diciembre, llevando música y espíritu festivo a las familias de la capita",
+   "fecha": "2026-12-10T06:28:07-06:00"
+  },
   {
    "titulo": "El coro Jeremy Winston ofrece concierto góspel en Guatemala por los 250 años de independencia de EE. UU.",
    "enlace": "https://www.publinews.gt/noticias/2026/12/09/el-coro-jeremy-winston-ofrece-concierto-gospel-en-guatemala-por-los-250-anos-de-independencia-de-ee-uu/",
    "medio": "Publinews",
    "resumen": "Fundado en 2012, el Coro Jeremy Winston ha dejado una huella imborrable en la comunidad musical.",
    "fecha": "2026-12-09T13:31:08-06:00"
-  },
-  {
-   "titulo": "Nochebuena en la zona 7 de la capital: concierto de Navidad a capela",
-   "enlace": "https://www.prensalibre.com/vida/escenario/nochebuena-en-la-zona-7-de-la-capital-concierto-de-navidad-a-capela/",
-   "medio": "Prensa Libre",
-   "resumen": "La agrupación guatemalteca Cafella ofrecerá una tarde de villancicos tradicionales y arreglos corales navideños, interpretados solo con voces.",
-   "fecha": "2026-12-08T15:28:50-06:00"
   },
   {
    "titulo": "Prevén complicaciones viales en zona 16 este domingo por esta razón",
@@ -53,24 +74,24 @@
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/noche-sin-paz-2/"
    },
    {
-    "titulo": "LA NUEVA FOCKER",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/la-nueva-focker/"
-   },
-   {
-    "titulo": "ONE PIECE: DOBLE AVENTURA",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/one-piece-la-pelicula/"
-   },
-   {
     "titulo": "Spider-man: Un Nuevo Día",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/spider-man-un-nuevo-da-2/"
    },
    {
-    "titulo": "RATONCITOS EN APUROS",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/ratoncitos-en-apuros/"
-   },
-   {
     "titulo": "DUNA PARTE UNO",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/duna-parte-uno/"
+   },
+   {
+    "titulo": "El Ángel Guardián",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/el-ngel-guardin/"
+   },
+   {
+    "titulo": "Godzilla Minus Zero / Minus Color",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/godzilla-minus-zero-minus-color/"
+   },
+   {
+    "titulo": "Atrápelo Quien Pueda",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/atrpelo-quien-pueda/"
    },
    {
     "titulo": "Avengers: Doomsday",
