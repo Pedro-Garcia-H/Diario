@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T22:29-06:00",
+ "actualizado": "2026-12-12T21:15-06:00",
  "avisos": [
   {
    "titulo": "Observadores piden al TSE escuchar a las comunidades antes de nombrar a los integrantes de las juntas electorales",
@@ -9,18 +9,18 @@
    "fecha": "2026-12-11T12:39:36-06:00"
   },
   {
-   "titulo": "Frente frío se acercaría a Yucatán entre el 14 y 15 de diciembre: qué efectos podría tener en Guatemala",
-   "enlace": "https://www.prensalibre.com/guatemala/comunitario/frente-frio-se-acercaria-a-yucatan-entre-el-14-y-15-de-diciembre-que-efectos-podria-tener-en-guatemala-breaking/",
-   "medio": "Prensa Libre",
-   "resumen": "Días cálidos, madrugadas frías y lluvias dispersas marcarán el clima en Guatemala este fin de semana. Las condiciones podrían cambiar a partir del lunes 14 de diciembre.",
-   "fecha": "2026-12-11T07:43:41-06:00"
+   "titulo": "TSE recibe más de 6 mil postulaciones para las Juntas Electorales rumbo a las elecciones de 2027",
+   "enlace": "https://lahora.gt/nacionales/ralvarado/2026/12/12/tse-recibe-mas-de-6-mil-postulaciones-para-las-juntas-electorales-rumbo-a-las-elecciones-de-2027/",
+   "medio": "La Hora",
+   "resumen": "El Tribunal Supremo Electoral (TSE) recibió 6 mil 731 postulaciones de ciudadanos interesados en integrar las Juntas Electorales Departamentales (JED), como parte de los…",
+   "fecha": "2026-12-12T18:20:12-06:00"
   },
   {
-   "titulo": "TSE cierra hoy la postulación para las Juntas Electorales Departamentales y lleva más de 5 mil inscritos",
-   "enlace": "https://www.prensalibre.com/guatemala/politica/tse-cierra-hoy-la-postulacion-para-las-juntas-electorales-departamentales-y-lleva-mas-de-4-mil-inscritos/",
-   "medio": "Prensa Libre",
-   "resumen": "Observadores esperan que el proceso de depuración sea transparente y que los magistrados valoren la experiencia para blindar las elecciones del 2027.",
-   "fecha": "2026-12-11T04:00:00-06:00"
+   "titulo": "Más de seis mil guatemaltecos buscan integrar las juntas electorales de 2027",
+   "enlace": "https://republica.com/actualidad/mas-de-seis-mil-guatemaltecos-buscan-integrar-las-juntas-electorales-de-2027-2026121216190",
+   "medio": "República",
+   "resumen": "El TSE recibió 6,731 solicitudes para integrar las juntas electorales y hoy revisará los perfiles de los aspirantes a esos cargos",
+   "fecha": "2026-12-12T16:19:00-06:00"
   }
  ],
  "eventos": [
@@ -32,6 +32,13 @@
    "fecha": "2026-12-11T17:25:50-06:00"
   },
   {
+   "titulo": "Municipalidad de Fraijanes emite comunicado tras atropello de personas por motobomba",
+   "enlace": "https://www.publinews.gt/noticias/2026/12/10/municipalidad-de-fraijanes-emite-comunicado-tras-atropello-de-personas-por-motobomba/",
+   "medio": "Publinews",
+   "resumen": "Tres vecinos resultaron heridos mientras los socorristas atendían un incendio durante la feria patronal",
+   "fecha": "2026-12-10T11:39:10-06:00"
+  },
+  {
    "titulo": "Apertura 2026: fechas, horarios y dónde ver las semifinales de vuelta de la Liga Nacional",
    "enlace": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-fechas-horarios-y-donde-ver-las-semifinales-de-vuelta-de-la-liga-nacional/",
    "medio": "Prensa Libre",
@@ -39,11 +46,18 @@
    "fecha": "2026-12-11T09:26:40-06:00"
   },
   {
-   "titulo": "Municipalidad de Fraijanes emite comunicado tras atropello de personas por motobomba",
-   "enlace": "https://www.publinews.gt/noticias/2026/12/10/municipalidad-de-fraijanes-emite-comunicado-tras-atropello-de-personas-por-motobomba/",
+   "titulo": "Frente frío se acercaría a Yucatán entre el 14 y 15 de diciembre: qué efectos podría tener en Guatemala",
+   "enlace": "https://www.prensalibre.com/guatemala/comunitario/frente-frio-se-acercaria-a-yucatan-entre-el-14-y-15-de-diciembre-que-efectos-podria-tener-en-guatemala-breaking/",
+   "medio": "Prensa Libre",
+   "resumen": "Días cálidos, madrugadas frías y lluvias dispersas marcarán el clima en Guatemala este fin de semana. Las condiciones podrían cambiar a partir del lunes 14 de diciembre.",
+   "fecha": "2026-12-11T07:43:41-06:00"
+  },
+  {
+   "titulo": "PMT alerta por actividades que complicarán el tránsito este fin de semana",
+   "enlace": "https://www.publinews.gt/noticias/2026/12/12/pmt-alerta-por-actividades-que-complicaran-el-transito-este-fin-de-semana/",
    "medio": "Publinews",
-   "resumen": "Tres vecinos resultaron heridos mientras los socorristas atendían un incendio durante la feria patronal",
-   "fecha": "2026-12-10T11:39:10-06:00"
+   "resumen": "La PMT prevé mayor carga vehicular este 12 y 13 de diciembre por actividades religiosas, culturales y recreativas en distintas zonas de la capital.",
+   "fecha": "2026-12-12T07:39:47-06:00"
   },
   {
    "titulo": "Shakira en Guatemala 2027: confirman segundo concierto en el país",
@@ -65,20 +79,6 @@
    "medio": "Prensa Libre",
    "resumen": "Las actividades navideñas, el pago del aguinaldo, los conciertos y otros eventos incrementarán el tránsito vehicular en la capital este 12 y 13 de diciembre.",
    "fecha": "2026-12-11T10:34:38-06:00"
-  },
-  {
-   "titulo": "Qué hacer este fin de semana en Guatemala: luces, ballet y eventos gratis",
-   "enlace": "https://www.publinews.gt/turismo/2026/12/11/que-hacer-este-fin-de-semana-en-guatemala-luces-ballet-y-eventos-gratis/",
-   "medio": "Publinews",
-   "resumen": "Del 12 al 13 de diciembre de 2026, la Ciudad de Guatemala ofrece opciones culturales, artísticas y navideñas para todo público",
-   "fecha": "2026-12-11T13:52:57-06:00"
-  },
-  {
-   "titulo": "Aguinaldo y más de 20 eventos provocarán caos en la capital",
-   "enlace": "https://www.publinews.gt/noticias/2026/12/11/aguinaldo-y-mas-de-20-eventos-provocaran-caos-en-la-capital/",
-   "medio": "Publinews",
-   "resumen": "Este fin de semana también se desarrollan convivios.",
-   "fecha": "2026-12-11T12:48:00-06:00"
   }
  ],
  "cartelera": {
@@ -104,10 +104,6 @@
    {
     "titulo": "Titere Siniestro",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/titere-siniestro/"
-   },
-   {
-    "titulo": "El Ángel Guardián",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/el-ngel-guardin/"
    },
    {
     "titulo": "Duna: Parte Dos",
@@ -164,6 +160,10 @@
    {
     "titulo": "The Rescue",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/the-rescue/"
+   },
+   {
+    "titulo": "The Chosen: La Crucifixión",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/the-chosen-la-crucifixin/"
    }
   ]
  }
