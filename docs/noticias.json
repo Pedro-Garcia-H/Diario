@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-14T00:22-06:00",
+ "actualizado": "2026-12-14T07:50-06:00",
  "temas": [
   {
    "id": "cremas",
    "nombre": "Comunicaciones",
    "notas": [
+    {
+     "titulo": "Silvio Rudman tras clasificar a Marathón a la final: “En el segundo tiempo hubo un solo equipo”",
+     "medio": "Howl.Link",
+     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NdkFNQkNlaFBlcm9tcXduSmhaOUtRS1hQU3RJbmZ1b3k1MFJYbV9ycENqS0tMNGVqaGpj?oc=5",
+     "fecha": "2026-12-14T01:03-06:00"
+    },
+    {
+     "titulo": "Municipal defenderá título ante Xelajú MC en fútbol de Guatemala",
+     "medio": "Prensa Latina",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjZXSTNNMlNNUlVQWDhJQlkyMHlQRzl5NXJIV0pVdkdzXzRkTHZzX1lMZWZodzZiYzdtdXpLUGRQUkZtWlV4WlZwYzlBVUZLXzV3MFdNNzdyQ3hqd1FIT2ZLckJSSzZaSFp5cHpvNFUySHlpbU9HT1FvR1BrQ3lGbEwtSHhaa0VVc1hOSXBXclZiTWhGV2dXbjBTcVNSVHlZMWllb0p5a18?oc=5",
+     "fecha": "2026-12-14T00:25-06:00"
+    },
     {
      "titulo": "Antigua vs Xelajú EN VIVO: resultado y clasificación",
      "medio": "365Scores",
@@ -30,12 +42,6 @@
      "fecha": "2026-12-13T13:24-06:00"
     },
     {
-     "titulo": "Argentina — Primera B Metropolitana",
-     "medio": "Apuestas Ganadas",
-     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS3ZrMW1TdEs3eVlSQ01pVENWaU1JU2FJdnVXX0U5NWJzcDRmRUJCQUh0bmhTUlk2X2prbHpLOXo3bExneEtJclRRaWdBaXJIcjRfQnBfTEx0a0NXUzcyMk9IU0JlbEEtZzFfa3NYYm95eV8xZFZwajRzMWxRRkMxTUlR?oc=5",
-     "fecha": "2026-12-13T08:03-06:00"
-    },
-    {
      "titulo": "Municipal Impone Racha De Finales Consecutivas",
      "medio": "La Red 106.1 FM",
      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTWRtOEJaemhKYlVRZHpnRXBhQnhvT3d0ajdNQ0RfRF8xOWFMVld4bi1YS0NucmRjNjdhZ0M0OVBEb2ZfbkdXUnVDRHpzZ2QtY1ZfWWZjdlVSVUZHT0dPWjNyQ3E1S3BnbVF0YTZFTm1rVkZFUFB6ZndFSENfN0JwRDNPbXo?oc=5",
@@ -46,12 +52,6 @@
      "medio": "ESPN México",
      "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12b3hhdUMzSk4wV2lKd3c0OFg2bnZOUS0wc3FWOFZjWTNYc1FRcGh1ald3ZndOZUFhZTdCMTBDcmlkR0Y3NUlhczAzUVBnVlc2TFVLU1lMZWN4NE9yWEh4TDM5Y2czeW1HV3c?oc=5",
      "fecha": "2026-12-12T18:21-06:00"
-    },
-    {
-     "titulo": "Aaron Mancilla, de los campos de Chinautla a cumplir su sueño con Comunicaciones",
-     "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNDhXTzNINHZFd0htaEItRVluSlpQd096bWRqQmhnSW9GX0JuMVlMbUM2dDFURmRwb2ItRTZrWGsxMnZUT0RtM1lqNFZESHNkbUIwX2ZQNG0wSjdfZFdDTU14QUdrTkN4VHNHbC0tN1FXLV96bkkwWXRZX2hRODJZVlVWNFlwRTNiV1d5NzcteXBuWGRHLTdxZ3JWZ21tNEFoY1lKWUEtd3ktd3lEek5VbUJDLTkyNDRHNTRzSzliaXNwMklhU3B2Y1p2MGdITjMwZ3ZN?oc=5",
-     "fecha": "2026-12-12T07:22-06:00"
     }
    ]
   },
@@ -59,6 +59,24 @@
    "id": "liga",
    "nombre": "Liga Nacional",
    "notas": [
+    {
+     "titulo": "¡Cruz Azul conquista la Liga MX! Derrota a Chivas en una final de infarto",
+     "medio": "Tv Azteca Guatemala",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmJnSXZQa2xwUG1RcFhGRnFWY09pRmtZaXhTRlQ5cnBiam9JSC04RlZpM05kVng4czVOdlVhWGpnVHhFLUtVbmhzc2lDMWl6MFhvamtKWldtUWVaN2JBaFBHbmEwT1lpZTVuXzhvdDUyQzJmeGxPY0JZTEtpX2l2dWZ4NTFMTkVYcUxzZjhac2Nndm9pdFlWWnRUR3hKQ19KOUQweTRDTW1jYTh4SXNROUVGQkgzRDR5SFE?oc=5",
+     "fecha": "2026-12-14T04:51-06:00"
+    },
+    {
+     "titulo": "Horarios confirmados para la final del Torneo Apertura 2026",
+     "medio": "ESPN República Dominicana",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZTBlQllUU2hFRnIyUFF6U0UwajNJb1U5OWtaajNUNURBNWRyRWlVVkhPdnp4UGV6SWJNNVVXRnZQMHNXQm1Lbk8zSzJRWkpfZTEtbVZ4VVhiT3QzVWFpZDZYaEVYTU1LMVZsQnJwV3dYT294a0dOaVVDOVF2eXR3bFliWHZQLTYzM0h4RE5UaklRN2E4LWxuczZVaVFFaHBmVDlnLXZDWVYxQTNhWVJmT3B3?oc=5",
+     "fecha": "2026-12-14T00:53-06:00"
+    },
+    {
+     "titulo": "Chivas vs. Cruz Azul, ¿quién ganó la final del Apertura 2026 de la Liga MX?",
+     "medio": "Agencia Guatemalteca de Noticias | AGN",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2p6NFNUZkcxRVp3eTBVbGVHd29WVFJxdXdJUmZCSmpZZHRlTGVycmhxS0tQOTJ5V2lEckU5RHJTWG5lblMzd3NYTllDMWR2ZE5udEMzTFFYaE9QSkJHTU9Dci0yYm10aFlWNHpwTlptRWZqXzRMSnFQaXN6YWE4RHlNT1l5NzdHN1lyV09MVQ?oc=5",
+     "fecha": "2026-12-14T00:21-06:00"
+    },
     {
      "titulo": "Balacera entre presuntos barristas empaña la final del fútbol peruano",
      "medio": "Tv Azteca Guatemala",
@@ -70,12 +88,6 @@
      "medio": "Agencia Guatemalteca de Noticias | AGN",
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVm9BWUNzaGdRUjlMY1lZSGRval8teXVjRndmaWtXZnlRaWc1TWxsT09NdGxYVTZGQm5kdDYwWTNEbVJpN3AzVllqQlBoenJUNzNXNnRHOHAzOVNoaDBOZ050SzkyU1Y0VHRyc2ZldkN1azdVemJzcGRnVzhZQXJSVHpIV3dsVDJYMDVycGFmTnFLSllrOExTV2duRm9vTUwtbFMyN20yMVo?oc=5",
      "fecha": "2026-12-13T23:11-06:00"
-    },
-    {
-     "titulo": "Horarios confirmados para la final del Torneo Apertura 2026",
-     "medio": "ESPN Panamá",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2FYUmZuMkFoeVF3Qk1hV1pOYTBBUVFteFJ6YXZsUE9WQXpkdnN6YzJvVk53YUduUGpHU3d4YWVMMUNIM1NRWnJSa0JWMnoxWkMxREdla2liT0FDZXlHbzhsZWNwTEExYXVpeHNXZWdOSDNBSkc4dHk5RFdya3Vvc05VQU51V2FCYmFnbVhfemZLQUdXNnJyWDYwcnVtczVEVmxnY0F0WEF4SWhNei10MUNR?oc=5",
-     "fecha": "2026-12-13T22:10-06:00"
     },
     {
      "titulo": "Confirmadas las fechas y horarios de la final del Apertura 2026",
@@ -90,22 +102,10 @@
      "fecha": "2026-12-13T21:22-06:00"
     },
     {
-     "titulo": "Chivas vs. Cruz Azul, ¿quién ganó la final del Apertura 2026 de la Liga MX?",
-     "medio": "Agencia Guatemalteca de Noticias | AGN",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2p6NFNUZkcxRVp3eTBVbGVHd29WVFJxdXdJUmZCSmpZZHRlTGVycmhxS0tQOTJ5V2lEckU5RHJTWG5lblMzd3NYTllDMWR2ZE5udEMzTFFYaE9QSkJHTU9Dci0yYm10aFlWNHpwTlptRWZqXzRMSnFQaXN6YWE4RHlNT1l5NzdHN1lyV09MVQ?oc=5",
-     "fecha": "2026-12-13T21:06-06:00"
-    },
-    {
      "titulo": "Guatemala: finalistas y fechas tentativas de la final del Apertura 2026",
      "medio": "365Scores",
      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BSTBKRERXbXV1MXlRTG96Q0Q5LVk3OU1ZYWg5cUlWb0VmWEZpR2ZtRzdMWlJ3eHlPU1ItYzVPM1V1WjlicVpwekRRV21tQ3dGV0hBcm5kNTdhMG5zQXFjQlQ4cTFUMEh6d0hqUEJJM3pmUzVHV05sa1lR?oc=5",
      "fecha": "2026-12-13T20:54-06:00"
-    },
-    {
-     "titulo": "Final Liga MX: Chivas sin capitán y atajadón de Gudiño en 40 minutos",
-     "medio": "UNANIMO Deportes",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFZLT3ZqMzJ5NV9YeG1BQlR5dkVtSzR2OVlNbF9JekJSanJiR0UwdkgwVUdWQUFFYzM1cF9PTVBic0NWVWlvQ0JXY0hOTXQ0Qk16MVRkS29ZMXZ1d2g5WURka3RqUWpNT1NsbnFweGxpVktFUnAzYkpOZXV2dEpieDVkZ1UwMHhQSjR6dkI4YXlkazNka0dfTDJVcGk2UmFoeDdzRktB?oc=5",
-     "fecha": "2026-12-13T20:52-06:00"
     }
    ]
   },
@@ -113,6 +113,12 @@
    "id": "seleccion",
    "nombre": "Selección",
    "notas": [
+    {
+     "titulo": "Xelajú y Municipal definen el título del Apertura 2026: fechas, horarios y estadios de la final",
+     "medio": "Prensa Libre",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORUc1OVNDbF9KMkhrZTlpMmE0SHR2eHo4LTVCdTRBRmIyTHVHZVRIdG9jX09lNTVaYTduTDdweFFWVEJhLXhrOE5YWWwxeUxDTWRuc2NvT2NpTk0zajNOcjFxd0FWTFR6V1EtUFhVbUlMbDVTWGkxdzJlYk9fNzBYV09oMHZSOHJtamN5QXBwMy1KN3NSd1ZPV21iYVprUGQyMXd2dnBkRlFEcVptWnpmeFlUc0RwTkRDX3pWX0Y2akowV2pvaVBVT2xfZVJ6ZTBxanUyNTlnaGg0VW1iNVJYOXAtaXctc1NsNDZwMw?oc=5",
+     "fecha": "2026-12-13T21:20-06:00"
+    },
     {
      "titulo": "¡La final está servida! Xelajú y Municipal disputarán el título del Apertura 2026",
      "medio": "Prensa Libre",
@@ -130,12 +136,6 @@
      "medio": "CRN Noticias",
      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWg5dUJ3MGhfbVN2aUdaWl9FdFdFdW5Db3JTVG85UEhlMnlway1xaFMzVHRMN3lyTjJNZW5lQXhMa3dCLUFLTkhrZmk5SGtrYXR5MTU5NDk4VmZRT2pNVFFweWpFamY0SDZuX2dQXzBYYXE0QUNhQkcwOUk4U2RlRG1Waw?oc=5",
      "fecha": "2026-12-13T11:43-06:00"
-    },
-    {
-     "titulo": "River Plate conquista el Torneo Clausura y suma otro título a su historia",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUEdZcU1MUjdKSHJ1RjhZVmFnUEpyUmdDUFNFcm03eXhsQUs1R3N5ZjBjUDAzY3hwSG92WmpPalVIMXppZWgyWTV2NG1fR3dzYTdmQURhbTdtNGdXT3o2NDc2b2E1bGRneE9qMVBVQm9tYzlmZU1jakhtQnFPdFZ2Q18yekJCNk1YUTY4aUc5US1ZcHhhOUtiLTQzeC1ESFRIdVBJUDdCRjk1NHVTZzkxWHZXSEhtUzZ3NTJDQ3lVRjZqMnJ2SVBFWW52NXhjZUhic3c?oc=5",
-     "fecha": "2026-12-13T07:49-06:00"
     },
     {
      "titulo": "Antigua GFC y Xelajú definen al segundo finalista del Apertura 2026",
@@ -156,10 +156,40 @@
    "nombre": "Concacaf",
    "notas": [
     {
+     "titulo": "¿Cuántos títulos oficiales tiene Cruz Azul? La Máquina llega a 29 campeonatos",
+     "medio": "شبكة تواصل الإخبارية",
+     "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kYkl3Zm1kZ2hhTVc4eG0wbEk4b2dLblNuMDY2MUR2U1R3ZGIyZkRXMllGenAxeEZxWFI4dGx5SE8xUjRqUWk5aU5IcjJqd1Jxazlj?oc=5",
+     "fecha": "2026-12-14T01:19-06:00"
+    },
+    {
+     "titulo": "Mexicanos clasificados a Concacaf: Liga MX tendrá nueve representantes en la Champions Cup 2027",
+     "medio": "365Scores",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NMDIyRHR0bm52NU1KNHZmMXQ5QUhjWF9GdUI5T3htQ1o3RUVwbjdmc3pUeGVHbUVLZUhaYm5QQ3hXazhDM1lFaFJfNmtpR3lpcVJybVpDcjZVZF9MeTlSWGNVV1ExcjZzWnpSS0F2anFjUmc4Ri1HODdXeXpHQQ?oc=5",
+     "fecha": "2026-12-14T00:43-06:00"
+    },
+    {
+     "titulo": "Chivas: Cuántos títulos de Liga MX y otros torneos tiene en su historia y a cuántos está de América, Toluca y Cruz Azul",
+     "medio": "Olympics",
+     "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OYm1NbDRHcXBZeE9LUkdVUUE2Xy0xZFM2ZWEyOUNmUnRSblBDX0ZpNnZlQnBCcWgyOUQ1aE04OFZ0Y01nOHM3d3h4d2Z4SVlkTzZYUjY2eF9WSVZWV3NyeVZaQTY1SWhaeUtib3pqN0w5eDVEZ1ZUSzdjczhMOTQ?oc=5",
+     "fecha": "2026-12-13T23:19-06:00"
+    },
+    {
+     "titulo": "América, Chivas, Cruz Azul, Pumas y Clubes Mexicanos Hoy en Vivo: Liga MX y Concacaf | All Football",
+     "medio": "懂球帝",
+     "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fY3pPdUp4Q012ZE04anlCS3lJbnFvZ1phYWliWWNrUHNxdC1BRnk3a3d2SkpQMzF2ZWRsOXpwcWhMR0VDSW8zQUxJNnBEMnBZNTZ0YkJFWnpVeld0eXRJSnBuZWQ5Nm9Rclln?oc=5",
+     "fecha": "2026-12-13T23:10-06:00"
+    },
+    {
      "titulo": "Concacaf Champions Cup 2027 ya tiene a sus 27 equipos clasificados",
      "medio": "El Heraldo de San Luis Potosí.",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzlyTERzWm9xUlEzblFmZXZXYnF0SkZENUJwdV83b1RDUWIwNXRLbTZsQlB5V1lob2VDVXhmQjBoaG4weWp0dWdJNHFtQkN1Z2dHUlV2OHJmdjZXM05zQ0w3LVlPY3VWZ0hNRjFPMEpGSGlCc0lpT2pQakZkQUFRZEtuXzZjMG4ya3otbE93MHh1NndyYkc3WG5qbU1Bb2o3UFgtSk00eEJQNEtXYVRj?oc=5",
      "fecha": "2026-12-13T22:11-06:00"
+    },
+    {
+     "titulo": "¿Cuántos títulos tiene el América? El palmarés completo en la historia de las Águilas",
+     "medio": "Sporting News",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHgxQkVBSGxMaDJPMVc5Wk9GRjFKLU5XeG9oWXRMZnJ2OHlrNDh2OURUblVRUzhoYjBIT1pxZEhZbG5HaExEdmttaW1sVEpTRGRPWmxqOTAtcWZQdTlVUnQ0enN6aFdhRFo4eTVTdnhQRDV0VUluaGtEMUlQNDdEbVVaRTlUcExUeHRmb3JPWDd4cjgySW5kVmlBcFhyZmJrelpOVXFlNlV4WWI5S1hlLU5NOHpaeEU?oc=5",
+     "fecha": "2026-12-13T21:55-06:00"
     },
     {
      "titulo": "Liga MX revela el calendario oficial del Clausura 2027: fechas clave, clásicos y Liguilla",
@@ -172,36 +202,6 @@
      "medio": "El Heraldo de San Luis Potosí.",
      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQW9OS09wUUdfdWM3ZUVHMzJINEtWRlBUeVVXVUllMDJNU2pfNDg5OXhJV1B0NVIyOGNTMGJBb05CT0Q1TzZQdy1ERklHLWdSVFhTdk8zZTBDMUdrT3dyTFhyMGlzWm1fNWJBbTZOVkF6ZllJSEhVMVBaQWV4MENzdHl0QnB2T05wRHlwT1JLUkQ?oc=5",
      "fecha": "2026-12-13T20:00-06:00"
-    },
-    {
-     "titulo": "Manuel Morán y el Cartaginés a la Final del Fútbol de Costa Rica",
-     "medio": "CRÍTICA",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzlpZWZNLXN2clZjS0M4Q3UtZ01aUHRpdXVlZFBqZkpmR0x2RDlMMDc1V21xc1JidHlpTkVwQ05VcGc3aXJYMFhYX3J5SXozWXNJWVl1YWktQnZFcUNVMGdVX0U2UFZIREFlX2JUakwxeklzaFZ1R0VkclVyQlRZZnh6OHl1OUwydGNGVXd6YzV5MndhN0hLODhzazlSWmVHb0s0QXhYSWHSAa4BQVVfeXFMTmRpMV9JVjREcHFMMElheVdOTUNLQW1zcVZzN01scm5Kb2EwemZSWFpFWVRpQ2lBU3dqMXMzVnIySFVxTFhIUHNGbDQ2VjY0dFZmUkFDMnV4eEVVb1AyTWZjVEJyaXN4ZXpWRm96LVdLR2VkemF4bThOYWRzcGJfWDJJWnBoRGFFUjZSbHNKQ3BvWE5SLXpVUk1ESHBRZkhRNU1EbjhuNEZSdmpqM0J3?oc=5",
-     "fecha": "2026-12-13T19:45-06:00"
-    },
-    {
-     "titulo": "Xolos vs Chivas abren en Tijuana Torneo Clausura 2027",
-     "medio": "PSN Noticias",
-     "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXa1psanZqVDZFZDE4RU1mVFF1Tm0wWElPVXk0czVBdEZwdUVQSWZwN2pqaV9SeDV3TlRSQkpDTkoyWGZFUGtKaURmclZJdzhBQ0ZzVVFJSlFreDQyMmNr?oc=5",
-     "fecha": "2026-12-13T19:13-06:00"
-    },
-    {
-     "titulo": "El Torneo Clausura 2027 De La Liga MX Inicia El 8 De Enero",
-     "medio": "La Capital",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlJqOVlNMjJBam42Y0M2ZzFmXzJvb3JXT181MExVTFRGNm1wVFQ2bEZodl9oQmxITlZBaDM5V2ZienNISDBVdjRmNXFXUVdmNDQ0dGRxNDlDdFg5N2ZFVDlYcW5fSTI2dXE2dVZuQjlIUDhXa2xIUmpnMlZTaXJ1b2twd0R0cFBTbFlDSDg2UTJydmRYdEpLa1dNb21wblVUZXY3Wg?oc=5",
-     "fecha": "2026-12-13T18:20-06:00"
-    },
-    {
-     "titulo": "La Liga MX revela el calendario completo del Torneo Clausura 2027",
-     "medio": "XEVT",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDNHTFp4UXloaThtZGJLT3l5aEtUZ2FNblAtN0d3alpUM3NRNWFzbDExNGhZbjkwVnc5a0ppRmNVckQ3Mng5UkFkTXBOSmloaTJjZlBIYnJjV3VKTjRpcTBJdllBRlI5WERQeGlHQlRRMHBReFZUc0R0UTIyQ0dqU0xUcmdGYS1jbmVRVkFHSUFlVG5ZdnZNOEEtX0VkYUVKTnV1Vg?oc=5",
-     "fecha": "2026-12-13T18:17-06:00"
-    },
-    {
-     "titulo": "Liga MX presenta el calendario del Clausura 2027: arranca el 8 de enero sin jornadas dobles",
-     "medio": "eltiempomx.com",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcHVEQkZvNjRnby1rcW5fTDNnOVRuVHRMNnpnOTJhWlZ1X0ViM05vdkxVME9aTzJHaEhEYXRzUXdIMC01cXdad1VkNC1adk9FNHpPXy1PeE5TQTR6SFMzaHNZY3M0VHdLUXR0NUFVQXBhdkxWRjg0TVdOX1NDbTZpOFRJNktVc1ZtNFJMRmZzek1pVmZWa2pYeWVhR1JCUW8tUlJVMHg5YjlZWHZLNHVxZzAta0JSQnpWaW43NE5BS3JFcm13ZnFEZ1pvZ9IBvwFBVV95cUxOZWJQRHhsVm8xZnVzbEdvZC1MYTFkQnpUeFg1S1Y4bUoxQVRXbGQyYVJrbER0cEczZzhkcEV1VEpvT080emlkY3FyOXFDRTdhZ3hSVUk4N2dNNDFIeml2cnFIN3dGQ3lOSE9TQ1JQS3R1ZjhjcGlXTG85ZWVCakR4a0JPSXVVMUNtM2JxSWRaMHhvcXhSbjlBOElKWWc1dVI0NEY3RW5TcEU4ZENjTzBLNThEcG1VbzQ0Q2ZwajlUOA?oc=5",
-     "fecha": "2026-12-13T18:10-06:00"
     }
    ]
   },
@@ -214,12 +214,6 @@
      "medio": "Emisoras Unidas",
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzlDcVRSbjY0bGNKUWV0WDVzNGVrMGVmbnk0ZlEwZmZuLVliaHZXNk56Sm16WUJNOEF2UlJESE1qMVJtcnBpaG5OdFI2RnE2UHlvWkgwNnRua1hxMmw5WExGT3piNVdMZWpmaEFYZWo0RHlweU14Y2tUcGJOVnNsMk14X2Y2X3RwekQ2YXZZeVZKaUJuTllwWmdrZE1NdDQwYTNDUWVDWC3SAbABQVVfeXFMT2RKY1F2LVQwV3JSYmR0WjdUeDVFVTdaUHhWRExQNnBqVG04a0pjekFPQXpOcE56Q3p1czU4LU5hR1pHaWhSS0p6WGoxeWhuMmQ2d3d1Q1R3a1NEYmdXNzhrb1hOOTRoQ3pvMmNXN1dzSllNY2wzQUIwZWY5RWdnemdhTUw1TENWNkNtQm1lbUd6OGhjeUsyTkEtdDZoc2xDMlNGLVVpMkt6SzRramE2Yk4?oc=5",
      "fecha": "2026-12-13T10:15-06:00"
-    },
-    {
-     "titulo": "Cruz Azul tendrá estadio propio: Víctor Velázquez, presidente de la Máquina adelanta dónde podría construirse",
-     "medio": "Infobae",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVUZ4QzR2ZUdCNGFfMS1kT2lCMTZiV3FQcVEtd2d2enJSaEc0WUlSbnY4YjlqZExuM2ZqOVgzaVFWS21MZkVzcXNxUmVJWFJzM0dsMjBsd3ZzcUNxV1dtbkxjdmpvelVkckFteVBYN3RMWWwtaHNneGRGQVdLWTNObllsTnZkcE5yMi1ZUU4tenh2QkNsVzRsTnBtaUNBZThXR0FqcjV2WkF3QUNMM1BtMXVQNDRFZDJTX3dGOWtZcGt2d0VfNDR2dU0yZlNEcTVnMkF0MkVTSUtsQzRDOUl5c1FBbXJSd1B0MXh5eERsTk7SAYsCQVVfeXFMTWN0S0JRZzc3NmhXT1pjQUtyZzV0YUoxMHVucjUwUUJaMzdIUFIwcTBwR0ZvM1dwb1BDSWI3ZExmc0tPTTFjYU5oc1JOWVRadXNuZ1NMWk9hLXNSbmlRNFZDRlU5VW1HUG96ZjdCbnZobi1xM3ZDbE1zOC1BWUZrTnIxV2N5MFluNlQzVzZHZjRVamZkM3hJYnM3aEw0T19CUHprWDN2Qms5WXNDMlRJdlJFc2hZSENBalBXOHZtbXBfT25vTUZmdWZPNXMyUXV3R3BHdnkxblNjZ0l0SWtjSU5feHE5VmRwU0otMHhEaDQ0a1VJaG9kWTVtWENPRHBONjZOR29JeE1mdmlZ?oc=5",
-     "fecha": "2026-12-12T07:03-06:00"
     }
    ]
   },
@@ -232,6 +226,12 @@
    "id": "rumores",
    "nombre": "Rumores y polémicas",
    "notas": [
+    {
+     "titulo": "Fichajes de Alianza Lima: Altas, bajas, rumores y renovaciones de cara a la Liga 1 2027",
+     "medio": "Diario Libero",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUFsaDE0VWpHMEVlV2Q4LXBlYlVMYzROSlgtcktXdXNXWTY2bXZGUWZBclpKcTRtR1ZEQmRnaGdTbVpkVjhUOWloSlNEaXpVWGdfVFh4eFZxMDlaWG85OE95MHVlS3ZtRHpNdFVWUjF4OFNobVZJS1VZbVlHLWlGQTVmVHF0eDMwWlpRd1BBSGUxbHVHX0RiX2MyaHp4cjkyM283NVRuQTZ1WmtHdUhYTnpGNkhzSHJha3MtYTNrVU5sRFJwV21ObmFkblpRVFhHOTQ1RHU1VWHSAd4BQVVfeXFMUE5SX3o5cE5KSDN2enF5YU90RE5LRWxCN3habFNXUXo5ZGh6WXNnQTBfUFFnWDdQZEtCOElDYXVhS0h0LTBvNkNnYU5sVDZiNGM0Smh2cFZ2V1U3VklUSV83WnAyMXdIMzFBU2d2NTFKTDFVSXdLMFhGYnF0RGw0MkgwR0xDV0dLT1dwTld4UC0zQWJXNjI4R2ltX3MzVEVMaGxrTFVEUU1NWjc0SklvdWJXaE1OVnA1OEZJYzgxbG9sc2UtUGljY0NIc0l1Q3NCQmQ2LWpTZDR3MWJKOHRB?oc=5",
+     "fecha": "2026-12-14T06:12-06:00"
+    },
     {
      "titulo": "México enfrentará a Uruguay en Querétaro: Amistoso sin figuras europeas por no ser Fecha FIFA",
      "medio": "Soy Futbol",
@@ -257,52 +257,52 @@
    "nombre": "Boxeo, UFC y WWE",
    "notas": [
     {
-     "titulo": "Alex Pereira, desatado con sus críticos tras noquear a Pavlovich en UFC 335: \"Hay muchos cobardes, les debería dar vergüenza\"",
-     "medio": "Mundo Deportivo",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMXE5azk2UDJUUVh4bjJsUE5sWlZocm1pcDRlWFl2TGNQdEpjUDZGN1JvZUJFMUt6UjRKclZmVkFQSUJfWC1LbkhfUV9VdndyRDZSRGZ2b2JwMmt2bUlWbHpRWC1KVm8xYm9XaC1qLW5FVUl2QWNqLU44VjNXaVNYYmhjNkwydVFFRW9UMU92MFRsVmw2SGJwSnpnVFlxUlQ5dGNDR1hic3JEQ2RHQ0gzRjRRcC10bjhtUnE4RnNnTl83aUFsM2FFcXk5QnQ2VnI1blhyYnJkZWkyN3pIMmNBeFBLSm04VmNYNmJRUtIB-gFBVV95cUxOazFFbU9YMUtvNUp6cEowLUVEYUlfU2hRLV9ZUk9QUXhtZ2Rib0gwMTdrNXRDcVk3TTd4a29zZW05V0hfa29DdUJURXAzR0hHejFBczN0c2ZqLWhsdE12RW9hWDlVdVV3Znk4YlZWZkZVcmVDTll4Q3MyekstTmZzdkk1b3Z2bzRGRDFSMmdzOGNCa19aS2RlYWh5eWhEb3drV25fRFp2d1NuNUdJRllPTEJvWjVUSndGcGFiYlMtbGZZTEVOazFEdzRHU3FlcUNCTlpwSjVDZXhFdXF5a2hTTTd6ZDVKTTNYSk52OFBFZ2p5bHdITS1fX25B?oc=5",
-     "fecha": "2026-12-14T00:00-06:00"
+     "titulo": "Resumen UFC 335 | Poatan y Diego Lopes dan un golpe sobre la mesa con TREMENDOS KOS en sus peleas",
+     "medio": "Howl.Link",
+     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZRUZHSHdGLWptOUxCWnYwczJZOGpEX1RjNkJSWWxpeUQ1WjVPVmYtaGVYSWt4Nm96Z2Vr?oc=5",
+     "fecha": "2026-12-14T07:43-06:00"
     },
     {
-     "titulo": "CMLL Domingo Familiar Results (12/13/2026): Templario vs. Difunto, Galeón Fantasma, Kira, More",
-     "medio": "Fightful",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTVZnUE5PMExqMUlKTERUajVkQWR6bGFCYmg3cElrNFR2MTdERFNWMnlsN0pweTh1VEIxOURtX25IaU9qSWxtLWVuSUY4MzVoM0ZUQzQ2clAzeFNDcGlXby02YnpBbFlnbDVuU001NUZkT3V5bWZSLWVwRjRudjN3WTgyUDlJRmZPdTVfd25LUXlieGhhNzc0Qnh1OVNCVy1ZbkNGQ2ZfRVlVWS14cTZTRUUxQl9DYmthVDdUTkFaOWhGR0ljSnc?oc=5",
-     "fecha": "2026-12-13T23:46-06:00"
+     "titulo": "WWE Raw: The Bloodline rescató a Seth Rollins de 946",
+     "medio": "Superluchas",
+     "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uWlVEUmRZTlZpSjRjbFlfdmlpUklhWk55QkpVVkdrQWFyX1VHRE5fYndhUEhXUENieEd3SkhmUmVWYVJmODVIUzRkT3FTOHpiZzRna2xyMGM5VDZDcnpQTk02UDhyNGJtMFJUcGw2bzPSAXZBVV95cUxNZWRxZVRadXlfanVmcDNmWVdIbFZad1JWYU50aExObmUtSUNFdlNKNHVydjlCM3FzR2I0UE9sYk1FSG5sRHlNM0trd2g1bVZOTjhLcUR6Vl9EX2hQbzdpRENsLXZFSTJyRHRsVGtJTW1ncHN1VEtB?oc=5",
+     "fecha": "2026-12-14T07:36-06:00"
     },
     {
-     "titulo": "Gunther se burla de John Cena a 1 año de retirarlo de la WWE",
-     "medio": "AhoraMismo.com",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVprd21UdzFtdHdOSDltMVYwaUNQS1lRSHlEMFROX1hmcU9pMlNIaVhOVlExWktKZEEzT0Y3aTBNMXVWaFh1VnpXUVo5aHAyN1lNYU9kd3h3M2M1MFlOYWhIcVpfUDV6Ylh2TkhIUUFzTkhQT09TbGFHRDVfRjhQSllDUTZ6dVNOZDNGajNSRTNwcTVRN2ZsU3E4OWd1UG5xMVEyWGNKSjF3Vm8?oc=5",
-     "fecha": "2026-12-13T22:07-06:00"
+     "titulo": "Resultados WWE Raw 12/14 desde Australia: Seth Rollins se mide a Royce Keys",
+     "medio": "PRWrestling",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZWxNOExyd3dQbTdVYnRSQTZsaUd5ZVAwWDlDWlRVSjJPelpmSUZmeU9WQmxXRDRxQ2hLS1VXWVFMYlRwaWJuSm5ZblpLeHFvNVB0dzFwSXFpRmZFOWtLdWZKWkZIWXdnMWx5S2hhbmh3WHpmdWttN1RhTUlYY3g1U3JFbE9SS3lMRlJsNGQ3cWtudm5uNHdpUGpJSlIwTWlZdkVab250ekx6UQ?oc=5",
+     "fecha": "2026-12-14T07:35-06:00"
     },
     {
-     "titulo": "El mexicano Brandon Moreno venció a Charles Johnson en UFC 335",
-     "medio": "El Heraldo de San Luis Potosí.",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcEZ0TFRZd0N2TkR4bXpJemc3UjZfUVJENFh6ZWZzMFkxdmxaX2oyZmxMVVJ4dDk0aXpndzB1UnR4OE15OEU2TWRpckVQMTZyYU16dW1lZVdZbWhfajhhNnVpTGhjUE1ldGl1YW9EWk12ejR0ODg5dmhsZ2pDdjRXaEpOaWdXbVJtakZrVnp0TUs5RUd6WUJ2Z2R5UHNMMGNESTJQdGhZbUdRdw?oc=5",
-     "fecha": "2026-12-13T21:59-06:00"
+     "titulo": "Diego Lopes ganó título BMF en UFC 335",
+     "medio": "El Periodiquito",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOajVyRU5YSmkwaXZjUU9uWEhOT2tiSjU2LWpndGxlTWZRVmh4RkEtRzZpVU43RlgyeTZJSm4tQzVBTzhCdFVsRV9aSW96aTdPajI3dFJhRjlhWW5ZdnhuLTlWemRNcGNGNXRzb1JLOHAzcE5WZ19vZE4tRWlEd09EM2Q1Z1A2YXBSckE?oc=5",
+     "fecha": "2026-12-14T07:29-06:00"
     },
     {
-     "titulo": "Michelle Montague fractura el brazo de Jacqueline Cavalcanti con una kimura en UFC 335",
-     "medio": "懂球帝",
-     "enlace": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LYTk2c05vZkpmT3dVdmFFQTl6VVFzV25qR3FOcUkzRkp6cFB5S1BHeHBQbXNMeTNIQWpleFVXOWxhSENoaHV6RWZKSFhkZVE?oc=5",
-     "fecha": "2026-12-13T21:43-06:00"
+     "titulo": "El peso pesado abre espacios a la nueva generación",
+     "medio": "El Periodiquito",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczdMOTVuVkNmUnZOdDhxaUlUajlNd2ppUC1sWWh0VloxaU5TWV9MT005MHJuYkJKS0JGSVFaZUtIcXN4S1JFakp4aElMbGVqUVZUMHgta2RoVWdWOGZUaVc3Q1FDT1ZfalBsVnFLazZ3Sld2OGdqUWFiUXlkRDFEVmdIZlRwQUVhX3hVNVd1WFdtOW5JdDJ6SVFn?oc=5",
+     "fecha": "2026-12-14T07:17-06:00"
     },
     {
-     "titulo": "UFC: qué sigue para Diego Lopes tras noquear a Charles Oliveira",
-     "medio": "365Scores",
-     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrOFhDM3RCOF9ZOThCbmlsMEZBYXNiOWJGVkNfZ3lGWDNuNHktWFRIR0FWRy13QUFOUFRiUnRBbFcwcnlXSGU5WUI2TWQ2VHdXTTNIcHQxdHlFbjFGVFJ1TTVTcllBOTJ6NDhlRFlURnB2dVNlNkdYdTVGRWhYZw?oc=5",
-     "fecha": "2026-12-13T21:29-06:00"
+     "titulo": "WWE Raw: LA Knight venció a JD McDonagh en Australia",
+     "medio": "Superluchas",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb3lWTjJrV2FyUnJpM3VQbzlnazdPek85eU1ZX1c2bW1xVkJDYjVzQ2xlOXZ6OFRubnJIc0ZkblRWSmFJV2YyZ3B0ZUpZcExMdTNvc19nczNtWEZzSlp6M3prc18yMHRmNnBrM3QzejFXc1hiZ25uOEVMb2R0XzBfOUFn0gGHAUFVX3lxTE9QN3hlbzZjYXhVd1ZpaHJsUkVaNFhzYUdTbzJiNW4wSFlUS3EtVUY4R3ZKUXU5V3VhYm5mRm9wLUtGcW8ya05HbjZSMFVNVzVHd3FHb3BRZ1gxaGh1Sm5OcjVybjYtLWIxbUhnRlg1T0VUbnBwLWlNdzk2Qy1xSGVmZDBSTzFrWQ?oc=5",
+     "fecha": "2026-12-14T07:13-06:00"
     },
     {
-     "titulo": "Diego Lopes derrota a Oliveira en UFC 335 y se corona campeón BMF",
-     "medio": "재경일보",
-     "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mWFRpUmhqanFVb25mbTk4VmM0bTNVSDhBNzZ5UnhBS3gtYkd4Q0lCZGUzUWk1TGhLZ2xWblAtTmdKQUJwZkdDanVKdUJWY0RiR0pILTRIc2lCVW9DWDhlZVdB?oc=5",
-     "fecha": "2026-12-13T21:26-06:00"
+     "titulo": "Chad Gable se estrena como Campeón Intercontinental y es atacado por Ethan Page",
+     "medio": "Superluchas",
+     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56ZFRHQ1UwaWNmTmJ0cDNtem5jSXhlc0wwdDBrY09oUnRoZjRSRnNZakN6N0xtV1d6YWlSalJfQWxxY1otOUJYbV9mMEN5cV9qUnJPRkt2aE85SF9TdUgyWXV4VVNiSG9KS2k5Ym1VYmdHa2taLU1FNWVIWdIBgAFBVV95cUxPeTloSVYtUS1XZGxaTkhGNEVTanZPS1hfdVg4OTJueXRyVkczQlhrWFlxNUx4V1d0S2gxSHF0V2l3Y0VEa2JldW9WcUFlWndyM2VfOTZ3d2xocVZvVXV3WmRCNGRidEV2eVpzalA2ejVqVmxMLXh0WFpRYzZyMVZiMQ?oc=5",
+     "fecha": "2026-12-14T07:13-06:00"
     },
     {
-     "titulo": "Diego Lopes conquista el título BMF de UFC y recuerda que México lo formó como peleador",
-     "medio": "El Imparcial",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbzZuMzhTNGtGeFEzdlR3V3FjTzJOM2hlSzZGcE9jMmkzalcxVWhvS3l2dWFmWUhjYVpqVktXcWNRbDFENGx0QzBRaFNKbFBjT3h5VTNIWEMtWHdJV3pId3gyeFZ6RzRLOENYUkFVS3YyNDBFTXQxSGZLOTZKZzlUVzl1dzdQSlJITGtDLWdKNlAyNGN6bFVvcHJlWkpnZkpTMGlMMWRITHRwbW5vV2JMeFBoMkY0a3VuNmE0VGRBM1JiMHVPenFTVkEwWnplM2xz0gHrAUFVX3lxTFB1Rm5RR0RzTkFQS1Jzcm5sNm1HVTFkZFpSWFhtdkVMdE9aSWZmaUx6bnVqalJiOG80ZVE0d0tYdlNacVhkTW9wVGN2LWtsYV94b0E0Uy03LUJ4VGVkbHZPYnh5YWk1Z0h4TDFiSTFsSHJadHROeW5rNVNGUHpER201VG9nQ3JnOHZYckdCbWpSdU1oQ2gxRlVydFlGN3EwSS05Y3VuN0psYUtqMUV4UXppQndldG1rWXFMQ0dZa2pGUnVhUDNPQWIybVliVDY1Y1RFUVdxZklWVGNWbjdFSnFQNnJnc01wWGFTbkE?oc=5",
-     "fecha": "2026-12-13T21:26-06:00"
+     "titulo": "Diego Lopes venció a Charles Oliveira y se quedó con el cinturón BMF en UFC 335",
+     "medio": "Opanoticias",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2J1NTZYalUxRkNaSmtuRHlTU1ZjM3VCRkdqVXRDdEg5X0FPdzZkSmlqX2ZMT2JXamlIN2VMVXNhRm90Z1p3bXJQZ21vR3pIMnNBU2F2aG1hSTJSUFVuSnU3eTlOZlgyNkZ2SlNSWWV6OE1QU1QySWJHejZidHcxMFotcVRRRlAwaWZnQ3ZJR1hlczcxWF8tTTBoUTFFR205TGppM0taMFBWeklNUy0w?oc=5",
+     "fecha": "2026-12-14T07:10-06:00"
     }
    ]
   }
