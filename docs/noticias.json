@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T02:54-06:00",
+ "actualizado": "2026-12-15T06:37-06:00",
  "temas": [
   {
    "id": "cremas",
@@ -24,6 +24,12 @@
      "fecha": "2026-12-14T14:36-06:00"
     },
     {
+     "titulo": "Alianza FC",
+     "medio": "Transfermarkt",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUNhZDdsRzgtcVZwdk0tRFMzOTgtRFZma0Y2NmIyQlRtNGQwR1BoRFZjRlFwSWZnYWNoSHcyNDlpMERuMVlnbXU2Z1JqTjlxTGttVzJ6MWVuWmw3bDU0b0VxeXZHRF96akxaSndVdzZ6d0F0SGpQdVBndEZtT1RIQXYzVWE4TE1IOTJ4UDRySXJSTmRHekQ0YTFBem1OU0pkbmJ5X0c1OWt5bWg0cnp0LTdvVVdtNDdBdktrLUc1MXJEdE96YkhubHRoTlZsbDVHdlZaeDVQcEFvTlZwNG5jaV9CRGtZeERzaEVQT200WHY5dVgzNkZF?oc=5",
+     "fecha": "2026-12-14T12:06-06:00"
+    },
+    {
      "titulo": "Verdes FC",
      "medio": "Transfermarkt",
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaU9PZ180WS1qaE1WRksxRTdBdjh1dEx0dzJHMklsZ1E5Nk1OaGRFSXVNYWFkdG8wdnUzaUVIWmVzSUdBb3ozY1F2cTlobFVTamJwY3V5TDJERmJwVURMS0JraE9Ha2JyT2tTUDFKR3hDakNxV2lYYUhLeDBmWkVnbmx3V0pCOE02cUFYRDlkcjMtbm1FWDc3TFZSLXlycnhwT204enRSUEJpeE9MSzdjSFM5bmtzZmZZM1lKN1R0MTFZU2xyc0hPVjZFSWFELXVfNnI0WThRczNLcnV1OHNlTnFab3FCang2Rmg2blRn?oc=5",
@@ -46,12 +52,6 @@
      "medio": "Guatefutbol.com",
      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lN3FfSC1aMjBmM2pSVDZlYnhSZlBfM0hMbVJ6NTNCOEVidFdFUVRvdDBoT3lYUG1uVGdsS2c2SjBISHpYSXZ3cEZVRF9JLTJLZXNyUldXWGpXcXlzTlgzenFncTk4VWFtOHAxUndn?oc=5",
      "fecha": "2026-12-13T18:07-06:00"
-    },
-    {
-     "titulo": "🔴🔵 #ENVIVO| ¡ARRANCA EL SEGUNDO TIEMPO! Cremas y blanquiazules vuelven a la cancha sin cambios ⚽🚨⬇",
-     "medio": "Facebook",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmJvNU1HWHl4YXc5S01jLW1DMGZ6dEFWMC04S2oxcjNvZDJIUG9PX21nTmFGSHNTWE1DV0F6eU80cVJuSk15N1NQQ0xndTBqMGtSX05QUEptSm16MTRhWjIwWWxiUWktSnJnUjFCcUFsanBURjJQWTBZMExrckhwM3U2ZDFUS0hJZjhoYUFhUkVDeXVxVUFrQTZoNzFIcWh4YUEwVi1YamhuMzVpZzcxbUlHYVRjWU1pSjlxck5GeXZuc2tQZjZqS2N0VDAzTnVheHo0b2xzQ0U5TU92?oc=5",
-     "fecha": "2026-12-13T17:18-06:00"
     }
    ]
   },
@@ -156,10 +156,10 @@
      "fecha": "2026-12-13T13:23-06:00"
     },
     {
-     "titulo": "Partido Firmes proclama a Nery Ramos y Patricia Gámez como binomio presidencial",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeDVPZWhzMEdYamUtcGZra3ZIZ243dUlFQ3NhR00zajY4aDZjQ25ZRWR1Q1BQbXNxNllMbVJoRl9oVlBPeFdUVUxBNFNNSDhzVkVtdVpDMlNJOGoxV2FnLXROSHFLMkpSWGlZeFRsNWMxR1RCTXZyRjUyN1hqRWdBS09uUUtIRzBwOFNHb1J5Sm52Vkg3SnVVWUZUdkR1eHFGSHVLNTFNRGkwcC1oMmZaQ3U5YWFTMjhwZjVnRzdVajBJeDRYYWRkZncwR0VURjloLWc?oc=5",
-     "fecha": "2026-12-13T12:54-06:00"
+     "titulo": "Municipal elimina a Mixco con dos goles en seis minutos y va por su título 34 |",
+     "medio": "CRN Noticias",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWg5dUJ3MGhfbVN2aUdaWl9FdFdFdW5Db3JTVG85UEhlMnlway1xaFMzVHRMN3lyTjJNZW5lQXhMa3dCLUFLTkhrZmk5SGtrYXR5MTU5NDk4VmZRT2pNVFFweWpFamY0SDZuX2dQXzBYYXE0QUNhQkcwOUk4U2RlRG1Waw?oc=5",
+     "fecha": "2026-12-13T11:43-06:00"
     }
    ]
   },
@@ -189,7 +189,7 @@
      "titulo": "Nueve equipos mexicanos participarán en la Copa de Campeones de Concacaf 2027",
      "medio": "XEVT",
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYk9XNmFjWlJ5b0FkOTZCR2FSdVhqTlpGY19WOXRBQW1mbWpYZWhRenJJVWJGbFFUZ2ZqQnlhWGJKZmhoU0ZWeURTQ0dfSkQxTlc1d0NlcTdTUjl4VUNUaVROV2l3bEtLTGd6UER5Z3lrd2ZmajYzMXZoR2R0Mk1VZlV5MGh6d1lISTdIOXpZME1PbUlGS2tJMkVtMVAwenEwVkRUc0Fhb0lrVWs1d3ZqM1JrSE0?oc=5",
-     "fecha": "2026-12-14T20:11-06:00"
+     "fecha": "2026-12-14T20:24-06:00"
     },
     {
      "titulo": "¿Cuándo debuta Cruz Azul, bicampeón de la Liga MX, en el Clausura 2027?",
@@ -239,10 +239,28 @@
    "nombre": "Rumores y polémicas",
    "notas": [
     {
+     "titulo": "Migrantes guatemaltecos en EE. UU. enfrentan refuerzo de control de domicilio y advertencias de sanciones",
+     "medio": "Prensa Libre",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOTVQOFVpNVIyX0VVX2h2Q1B2OTdwZWRtRDY4ejVFb25KdGY3WlY2NERlSG1LWS1waHdTek9SZVBvU1laaGdoT3dYVU56czZKM1BmNDlPRjEzRlA3UnJKa2pjVzhFVXlUZHd5UmZqd0JJcEhKUDMxMlAxRE9GREwxUEQzV3pFQk1YTDJoM21SZ0NGV2k5ZWhvTDdjMWI2YWpYd29FaVNvNDVFMzZvRnNBaExTNzl1cXlXOGR4SUJwTnpGMWpmT1pUeE1tZjA3TnZ2aWJtV1VaQmNuNUhBVXh4WGlXUS1jWVk?oc=5",
+     "fecha": "2026-12-15T04:00-06:00"
+    },
+    {
      "titulo": "Fichajes de Alianza Lima: Altas, bajas, rumores y renovaciones de cara a la Liga 1 2027",
      "medio": "Diario Libero",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUFsaDE0VWpHMEVlV2Q4LXBlYlVMYzROSlgtcktXdXNXWTY2bXZGUWZBclpKcTRtR1ZEQmRnaGdTbVpkVjhUOWloSlNEaXpVWGdfVFh4eFZxMDlaWG85OE95MHVlS3ZtRHpNdFVWUjF4OFNobVZJS1VZbVlHLWlGQTVmVHF0eDMwWlpRd1BBSGUxbHVHX0RiX2MyaHp4cjkyM283NVRuQTZ1WmtHdUhYTnpGNkhzSHJha3MtYTNrVU5sRFJwV21ObmFkblpRVFhHOTQ1RHU1VWHSAd4BQVVfeXFMUE5SX3o5cE5KSDN2enF5YU90RE5LRWxCN3habFNXUXo5ZGh6WXNnQTBfUFFnWDdQZEtCOElDYXVhS0h0LTBvNkNnYU5sVDZiNGM0Smh2cFZ2V1U3VklUSV83WnAyMXdIMzFBU2d2NTFKTDFVSXdLMFhGYnF0RGw0MkgwR0xDV0dLT1dwTld4UC0zQWJXNjI4R2ltX3MzVEVMaGxrTFVEUU1NWjc0SklvdWJXaE1OVnA1OEZJYzgxbG9sc2UtUGljY0NIc0l1Q3NCQmQ2LWpTZDR3MWJKOHRB?oc=5",
      "fecha": "2026-12-14T21:41-06:00"
+    },
+    {
+     "titulo": "Independiente del Valle quiere repatriar a Ángelo Preciado: la millonaria cifra que habría frenado a Liga de Quito",
+     "medio": "Metro Ecuador",
+     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTlV1Z0V5WDl6NHlZR2ZuWU5yc3F0VnF6Zjh5cm1MLWoxeFlQVVJidFFqbFl0WVZyNnhneEthQ3BZQldrdE9NZDdMTlF2UE1fUWFzemJXdnBzbnRzVWpYWDh4RjFvMHFPQzBja1JLaGFYeWsySnpZb3E0bDI5UkJQV3lRLTU0VE9iNHB2NUVoN0NNUHpBUVdUc3AwWmNCSVlwaUttdHBmSGtQVzdsdkZnWlpfb1RoWTlralhEaVVXM2NwenhQY0JmaHdSVzdkNUh1MDdmSGJEcnRUc3BGd1hTdXBUVGtRT0hwM01fQzNOVFBvTmg5MTJxSzRB?oc=5",
+     "fecha": "2026-12-14T14:31-06:00"
+    },
+    {
+     "titulo": "La Federación Italiana de Futbol tiene nuevo presidente",
+     "medio": "Emisoras Unidas",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1FtR051SkIyQWdUSFByemJDMjJqQVNDSXJoMTNVaVY2Zzd3RExmcnAzVEtuM1NXem9hWXVmVU5SS0M4VUQyTjNmcjg5NU9CaFI5WW9EZzY5czVTd1NKZXg5OWZuSllDdWJtczRCSWl4emM2bWJnUHZ4RkVDOERJNDBCQWtkdnp1MnhqcjNhV1JRYVBpT0o2bktDUmVCbC1YN3owRmdB0gGuAUFVX3lxTFBIODd5bndMdzFJWlo2VFViN080Z2JNR1MtOFZtUTFqUXI2Qk13VE5tTGZvRnFnSlNTS3g5QUJKNXJmd3dKX1hTVmxCc0hxcl9vU05nYlhLZ2UwVVFsTVdqd1VNQTctVXNDbzdaTDE5Mmw4RDBod1VxSjA5b3RLc2tPTm9hMW1Lb1pLVkhzZWRHdXZjUmhZbUtYdDVnYVo4MDFfbWpSLXRLMFFCV092QQ?oc=5",
+     "fecha": "2026-12-14T08:17-06:00"
     }
    ]
   },
@@ -251,52 +269,52 @@
    "nombre": "Boxeo, UFC y WWE",
    "notas": [
     {
-     "titulo": "WWE John Cena Classic 2026: cobertura y resultados",
-     "medio": "Solowrestling",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT29uVERpOXd2WUJza05XUTg1QjB5c2h6RGxiMVlsUWExOS0xSnFoODhwWUYzaHJTS3RxQkRTR1RBN0tDMjVUbkxTdk9tNzI0cjRyT0hKMlY5SEY2Q0hpTEN1UkEtUndiTVdaUzNpaEk5Qm5NQk1Cd0kwVk1keVI5QlNNYnhZV05LSWR0OERyZ9IBlAFBVV95cUxOSE5JSlpaVWJGR1VOZzBpclZsNEFYbTVtcU9YYk9SOXVyZHdxODUwRHBabllxVklTRDV0WVF4aUlRZkFWaGMtY0NfU3htRzhtTUhZeGltSlg4X2ptSksxZ1duTTFZYVhXYmJyNE1pTHl6UWhESU93ZklhT1RqNFJ3TUpqYmo1RUs3YXdUZHZmVmEwbEJH?oc=5",
-     "fecha": "2026-12-15T02:13-06:00"
+     "titulo": "Drew McIntyre rompe el silencio sobre su regreso a WWE y asegura que la compañía lo necesita",
+     "medio": "PRWrestling",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZFpXN2JWZ3ViQ3ZEMV9ob3I4T0dhMnl1R2pER1JxZkJ2NkJLLXJ2SUF4dUpqVGRKckZKUU5fanI3X1Jlbl9PQmIzRndKazhmVTRrNzNOS0s3V3ptaGxGaGVWMkwxOEZ5NkdIQ1JJdWVxZVJjTWJ0aks2bmxad2xuOFUyMTNrMlZZTHF4UWVUbnBlQWU5dVZ2cDBKMDlqM29jVmhkT2RQMVlCTEgzMk1GOFBLZFZKMF9BbUtDRzNfNzJmUQ?oc=5",
+     "fecha": "2026-12-15T06:28-06:00"
     },
     {
-     "titulo": "¡John Cena anuncia a Kelani Jordan como campeona!: John Cena Classic highlights",
-     "medio": "WWE",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQUkxQ1N6UWM5enJ0b0E2SlFacV9YcXdkRUNqQjV5aWpUdWU0ZGstY0ZMbVZtUmMxcFZfS1dmNEZodXE5SEgyUzZROVcyVzhJSmxBdUVlNkYzNVFubTd1dzlBcDFIbUlWYS04am81b3I4SGk5SExNZmVIMlBVOU5fRkREYkdpMm1ia0ZLMC1oVVBhbzRvZHNWMHlwb2MyblFOeE9HYVBn?oc=5",
-     "fecha": "2026-12-15T01:52-06:00"
+     "titulo": "Campeón de WWE arremete contra los ganadores del John Cena Classic y los llama \"perdedores\"",
+     "medio": "PRWrestling",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ29sWXRNMVZaSWJQVTBEQ3FmZ3dXNkdHdDhpRTFuX3o0ckVWWkZYYm5JOVRNMldDNGM3OS1XXy1BRWFvZWpHQmdtLUJ2dXNRSHgwaEtjWnJOaEsxVU5rTW0wQnBQamktcmtJMFNjZzM4UFB2eVdDZFI2RWE4Y2hTQjVLQjFCMzNrSXI0cm1sVllNUDFTSlBSR1A3S1NyTk81NzVvdXJhbWxwbi1aaE1lVFdCa2RCLXRDUUJOTjdn?oc=5",
+     "fecha": "2026-12-15T06:27-06:00"
     },
     {
-     "titulo": "Topuria mete miedo: Gaethje, una sorprendente máscara y una fecha en rojo",
-     "medio": "La Razón",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTUFHaUQ2a2hqS2dTT2ozVWx2ZmlUcFBuS0F3WUJ3Wm1RRHk5WDdRb1ZUMnExZDh0ek92SlVuOWpvanVhTWNZcmZoYUF3emN2WTE1ZVY1bTZ4bUZVWTJGUE81Ylhlc3BicGxPVm9jRHYwa0VtT0pTUzVHb3dtNFoyaXpMejdRTnNsQ01leHhocjk0MkpJWHBsekt5Y2cxaGtkY3EyNkZncjMzeWczeHI3d21tNWtaWVFfWXdoUVNHQnhIWXByWlNJ0gHbAUFVX3lxTE9ybHdxX0RwLThJSXBVcmxxeVZlRE5wdVR1QjVSWkVadDU2dTVBbl9VdmJ2aXAtTFF6VWF2NGVBUEtqYkFreFZlb24wdjJjdVpUX3ktQ2RjcWZWb2Eza2kxT1ptZmF0MDQyOXdiejM0UW8xYmMtdTJkbHJVZFpRcmk2VmoxalhqU1NCYUx5eTVDUldYQmNrZEVtWWF5RHJ2UVhiVnV3QUcwNHpaT3l4cjhGRDh5WDkzdWJ2NDJfaWs0bUM0WDNwbUZ4UHJ6N1otTFFRVkllUFhOSW9Ocw?oc=5",
-     "fecha": "2026-12-15T01:47-06:00"
+     "titulo": "12/14 Australia WWE RAW Rundown And Spoilers",
+     "medio": "Fightful",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRjJwRHphdHYzcTR4dTIzWVI4cGFWM1M5N1psRTNPV2xfVW13YzE5ay0wb1JKcEF0bll6UHU4eG1iYzBKRzF2N29hSmt4dkxPOG1hOFktVUl6WVgtcG1YbkxsYUZLWUoxYlRhRU4xWmtKWHVLSGpLano5SFJsdUJBOUxEYVY?oc=5",
+     "fecha": "2026-12-15T05:34-06:00"
     },
     {
-     "titulo": "Lo bueno y lo malo de WWE RAW JOHN CENA CLASSIC 2026",
+     "titulo": "La posición de Oliveira ha disminuido tras la derrota ante Lopes.",
+     "medio": "Vietnam.vn",
+     "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3UHN2eng0SDRUMFBEVzRacERpN3lvWjhJVVVNWHVuY08tYVRycDFWcFQ3dTNpX3YwYzJIX09aYjRtQ0FPeDc1b3pWSUNKRmZWUHZjNENUQm9EVkpkc1lYRlpnY1hYY3l4ajdsemsySC04MU1NSTFqVXowQ3Y?oc=5",
+     "fecha": "2026-12-15T05:26-06:00"
+    },
+    {
+     "titulo": "Drew McIntyre estuvo presente en el estreno de Avengers: Doomsday",
      "medio": "Superluchas",
-     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUV2RWpHNndtajUyMktkSERDaVhtUko5MGY0djA1X3NwWFVuTUFyQ2hGSjBnSm1weTY2WDhhY0labi1QSlpBYlBnUURCSGxZbVJHNk54WHBsc3l3eVZvOF9vOGhIR0x6Y0ZkUjYxR0pvWWRmMXNyaVU0ZS1nN3NYNkJ3UdIBiAFBVV95cUxOeldQX1BJTUFDS1dpdk92OTZGcklzMGp2ZzFzNGhTU09Pa1FNc2dkdVNyVE1kWk82ckZzMnY2UUdlZ1RYSXYzakZER2FraFFfM1Z3QVRCTW1nSXU1QnZvY19kMzlmeEFlTDk1RGFLOV80LVMtd0pkWXQ3UFlkNFRUYWRENDMwTlY2?oc=5",
-     "fecha": "2026-12-15T01:38-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTRHYUdIX2w3czNuaGthLUthUEFTUmNWNEstVGN1cjhnQ1JLT2p4MWlkZWxXYmctVEx4dmM5bFB2UE1YeXlkbGtNNUtfWFE4QjFwRGJrVkpZNDg2REp6Sm0wSms2aExSVzBmZUIyZEMtWkUxcUt2SWpadjVnd3BkMVlfMGswTFlQLVNueDFjcDFnRzDSAZgBQVVfeXFMTVFiNl9qdVY2RzFUMTRuZWhpX1pTYTNOemhVUmNSdnE3SUx6akI1dWhQTHVUbklLSVR3c2E2dnlTaVpzOXRWZE9CMHp0dEFCLWtNWTIzblQ1LVBTdEVVNldkUFIwT1RwZGgteGo3d1pGU0ptZ2F4c2RlZnIydDU2YzVUUGRCZzQxSDk1RlB1NW9lYmlXbWZORDU?oc=5",
+     "fecha": "2026-12-15T05:20-06:00"
     },
     {
-     "titulo": "Liv Morgan derrota a Kelani Jordan: John Cena Classic highlights",
-     "medio": "WWE",
-     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOTZ6UFFTVUQza1BtNUtXaEhYZS00S0VhTmZ6aVFmYUNPeF9uSl9mbWtHZjllUnVDOXV0bHRTb1AxLWxBUklmc3laNEVleV9qQmVIREVBSDJKNU1NMHN6RFVWU2V5ZVdvZmxwQm53SFhVeWpETXBZUWF3Q0lKd2h6Y2ZXZVRubVpUN0pWZEZKamxMNjRu?oc=5",
-     "fecha": "2026-12-15T01:12-06:00"
+     "titulo": "Zilla Fatu y Kelani Jordan ganaron el John Cena Classic",
+     "medio": "DosDosSoloDos",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmdqUDdtVldCQWc4SFhGWG1oT3NHTG0xcTd5RWNRb3Y5d1VaWHZXR1VWbWQ2S3BtNmFtbzZrRFIxa05DdTAxcC1GRUJZalpGdThYNDNnVmVCX1FaU2NjMnQzRUZyMnZMblowNU9xUXQ0YS1FRktlR1pVcTYxRTRicVF4WmRjR2J3dERyd3FGXzByalNfRHhBUQ?oc=5",
+     "fecha": "2026-12-15T05:11-06:00"
     },
     {
-     "titulo": "Un millón para Jake Paul; derrota para Drake: la maldición continúa",
-     "medio": "UNANIMO Deportes",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3hkaEIzeC1xMGxEeWQwMXJwaXh6bS15UzFraS1VNjBwQ19jYmExNldZaVhtbDdqU0QyOXBrdDRNZTItT0lnV01pOW14V0dVVkt5aTE3djZ6cTFlTTFuMmlfd3VmeW9ReGRPSGFnb25sWDYtcHI3cFJFQk5QSnVib01XQ0tuTjQ?oc=5",
-     "fecha": "2026-12-15T01:04-06:00"
+     "titulo": "Charles Oliveira y su primer comunicado tras caer ante Diego Lopes en UFC 335: \"Pido perdón, no fue un buen día\"",
+     "medio": "Mundo Deportivo",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV094UFNTNWVOTlFDOUpDUFVqYUZQQ2E2aGlHUjdIMVhDU0MydDZJSlBBTHdUN2FVT3FhQ2JyN2NRYWYxNENBbkUwQWVYVEJfOTNaZ2paM0l0S2VFRnduQUhia0UyNGJONGQ1VjUzeHBRZVJTTlNpZS1Dd29KZVpMNkMwVWluLXhmamR0UzFaaGRDQ05SMTdqQUN6RVBpQkF6emVMSC11WGhaQ2Y1bkNBeXFCOE9ZWmVaSUx4dkJFZ0x6RnBTelN2b0Z5Z2ZDeWQzam5GbHhnY3ZHa0HSAegBQVVfeXFMTnZNRzBweUhnZTNGaGJoVVBaY2tUS1Z0dEF5R0tMd3FEZnFfVEVySlNNUmltR1JkbG5PbWdIalRaeG9MaGY3YXNQZ01WVWV4S3NJaEs1Nm5oc1RpLXdJSDZFMVRYVnJoclZaZmZwM0hzT0FEekV4eGpxRGd4WThEbXRONWdpblFwaFQzLXdEOTg0a3ZDcHpVNVFXdHdUZVVrNVVxcTE3SlJjOXBkazVFSUFuYVk5cV9aSDhFT3diclZWS04xQkkwWlZSNDJnSTNtRUszdVZkR0ttYV9ZNmhDdmd1el96SDlaZw?oc=5",
+     "fecha": "2026-12-15T05:00-06:00"
     },
     {
-     "titulo": "Alex Pereira rechaza a Josh Hokit y transmite a Dana White su nueva petición tras el UFC 335: “Mi objetivo es otro”",
-     "medio": "DAZN",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVjZmR05BbUxLMUxIb3hjM0l5MGRCTzdHMDM3WXJ1d182MU8yejdHWU90WktRR21mQnhuSWRqbVdLZ1pqY3l1M0Q5Mko2eVhiZkJBUVpHZnVtVEpLajhoMEVRaW5UNFM5c19PX3V2cDZqSzM4NllOb3NJdWE1ZjhUUk9JUDFSUHk2aWd5QVlPWEpVSjVPRWQzVEZGU0pLYVVNcXZQWWxKY1lSSHVISXM1dm90UFdyMk9icmpTcWp0UWlWZWhJc0RJREVWS3RhTXRYUGRRSGhxaVFoMnZ0RGloZTdjeEhMR3lCclJR?oc=5",
-     "fecha": "2026-12-15T00:55-06:00"
-    },
-    {
-     "titulo": "WWE anuncia las primeras 26 ciudades de la gira de despedida de Rey Mysterio",
-     "medio": "Solowrestling",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2lDVVJaSDItUEh4N1ZGam9GV3Q1ZkR3bmFlTlJra0FZTWdiUk5aSThwbmVpWk11cXhVc1l3ZWJ3QU9KMmtMT1NOMEF3dDVKeGhUNW1LXzdteC1rWkNMSFF1YTNBTHhhWi1vUzBEclRibDhLLUlPY1I3TmJXYVFPUWNGZmtxbWpnREMyUVZJWHU5dmpSeGZfb2hxa9IBoAFBVV95cUxPMF9xZ3I2Ykh6MDctdGxkYWd6cjBJdXpsR0RzTi1tZ19IbWNFS3ZnRTBQNnpUcUhJdlV5WC1vS1czTjVyWFJKS1QtMDdLTWkwYWFRM0pnQTZwTDFQSlNCOXdjWFVURVZYZVhtY19iQXJyZHN4eDF2MVgtaUdRVXI0TGRpdVE3U0djVDh1OWlnRm9RclIxR0t1Qy1wV1p1TDVn?oc=5",
-     "fecha": "2026-12-15T00:23-06:00"
+     "titulo": "Dana White confirma el gran combate por el título del peso ligero: Tsarukyan reta a Justin Gaethje",
+     "medio": "marca usa",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmxiUDhYLURKQlFZakNxX0ZCSDVGM1otbTlnNUZodDB4b3dsTlZsVEpyLThSTS1XOEFhSGJDLTdMWkczN2lpeXNpa2Myd3VJMWk5a24yb1RmMzFSRm82MnpkVUF3djc2U3h3ZEp6UW5pejdxYWRZM3dUck5Sbkd3cl9KaExxSFJKZ2xIR1llajNJSE9iOFZaekVIRUNsRWlnNE1kajdHT19pakVoaWJiY3JpM19hbS15cXZ2MlAyVVBKLXVKZEQ5SW9zcTJVMDNQMUozSNIB2gFBVV95cUxOTTk2UUJLRGc4aDdnS0tSaTBORTFObGl1VEkwWUpSVlpZY25vc0RiOWFqVnA2NzQwNjZudHp5MURTWkFoZUpvY0pqS0hOZUNYOW5peG1Fbjc4MDE4dk1aQ0Zfb0dwVXlVSGhzQ0VtZUNYeXRTRmpjdERXX0hDRTV5V0FOVjViRW1tRzMwd1hVc3ZEZDNtN1FZRURhekY5RHhDMmo1d1NZcXN6UE9XZ0l5WDFzSEJuLWNsMUU5MUJVd3FaeDVya2lvTGQ0SEh4NG1tQlFEYzgtRDFXZw?oc=5",
+     "fecha": "2026-12-15T04:58-06:00"
     }
    ]
   }
