@@ -1,41 +1,35 @@
 {
- "actualizado": "2026-12-15T23:12-06:00",
- "avisos": [],
+ "actualizado": "2026-12-16T14:24-06:00",
+ "avisos": [
+  {
+   "titulo": "Elecciones 2027: Observadores piden al TSE detallar los criterios de selección para las JED",
+   "enlace": "https://www.prensalibre.com/guatemala/politica/elecciones-2027-observadores-piden-al-tse-detallar-los-criterios-de-seleccion-para-las-jed/",
+   "medio": "Prensa Libre",
+   "resumen": "El TSE debe elegir a 120 personas de 6 mil 731 inscritos para las 22 Juntas Electorales Departamentales, del Distrito Central, y de Voto en el Extranjero.",
+   "fecha": "2026-12-16T04:00:00-06:00"
+  },
+  {
+   "titulo": "Llevo 27 años pensando que en Silent Hill llovía ceniza, y la culpa de haber vivido engañado la tiene una película",
+   "enlace": "https://www.3djuegos.com/juegos/silent-hill/noticias/llevo-27-anos-pensando-que-silent-hill-llovia-ceniza-culpa-haber-vivido-enganado-tiene-pelicula",
+   "medio": "3DJuegos",
+   "resumen": "Cuando sales del coche tras el accidente con el que empieza el primer Silent Hill lo último que te preocupa es qué ha dicho el hombre del tiempo.",
+   "fecha": "2026-12-16T05:01:58-06:00"
+  }
+ ],
  "eventos": [
+  {
+   "titulo": "Festival Arte, Café y Cacao llega a la zona 4 de la capital",
+   "enlace": "https://www.prensalibre.com/vida/escenario/festival-arte-cafe-y-cacao-llega-a-la-zona-4-de-la-capital/",
+   "medio": "Prensa Libre",
+   "resumen": "Será una oportunidad de disfrutar y explorar en familia a través de los sentidos.",
+   "fecha": "2026-12-16T07:44:35-06:00"
+  },
   {
    "titulo": "Ricardo Arjona anuncia nuevas fechas en Europa tras agotar las entradas en Madrid",
    "enlace": "https://www.prensalibre.com/vida/escenario/ricardo-arjona-anuncia-nuevas-fechas-en-europa-tras-agotar-las-entradas-en-madrid/",
    "medio": "Prensa Libre",
    "resumen": "El artista guatemalteco amplía su gira “Lo que el Seco no dijo” por Europa, donde ofrecerá nueve conciertos entre mayo y junio del 2027.",
    "fecha": "2026-12-15T09:54:38-06:00"
-  },
-  {
-   "titulo": "“Guardianes de la Navidad”: hora, recorrido y recomendaciones para asistir al cuarto desfile navideño de los Bomberos Voluntarios",
-   "enlace": "https://www.prensalibre.com/vida/escenario/guardianes-de-la-navidad-hora-recorrido-y-recomendaciones-para-asistir-al-cuarto-desfile-navideno-de-los-bomberos-voluntarios/",
-   "medio": "Prensa Libre",
-   "resumen": "Los Bomberos Voluntarios de Guatemala llenarán las calles de la ciudad con el espíritu de la Navidad durante la cuarta edición de su desfile “Guardianes de la Navidad”.",
-   "fecha": "2026-12-15T14:12:14-06:00"
-  },
-  {
-   "titulo": "Joey Montana ofrecerá concierto de fin de año en Amatitlán a beneficio de los Bomberos Voluntarios",
-   "enlace": "https://www.publinews.gt/espectaculos/2026/12/15/joey-montana-ofrecera-concierto-de-fin-de-ano-en-amatitlan-a-beneficio-de-los-bomberos-voluntarios/",
-   "medio": "Publinews",
-   "resumen": "El evento busca reunir a los amantes de la música para despedir el año con un espectáculo en vivo.",
-   "fecha": "2026-12-15T16:29:04-06:00"
-  },
-  {
-   "titulo": "Música, vino, chocolate y galletas: así será el concierto gratuito “Navidad sin etiqueta”",
-   "enlace": "https://www.prensalibre.com/vida/escenario/musica-vino-chocolate-y-galletas-asi-sera-el-concierto-gratuito-navidad-sin-etiqueta/",
-   "medio": "Prensa Libre",
-   "resumen": "Siete músicos compartirán el escenario del Club Alemán en una velada que celebrará la Navidad con un repertorio de música de cámara.",
-   "fecha": "2026-12-15T07:51:08-06:00"
-  },
-  {
-   "titulo": "Sophos celebra sus 28 años con una velada",
-   "enlace": "https://www.prensalibre.com/vida/escenario/sophos-celebra-sus-28-anos-con-una-velada/",
-   "medio": "Prensa Libre",
-   "resumen": "Lecturas en voz alta, conciertos, un documental y actividades navideñas marcarán el aniversario de Sophos, librería que promueve el encuentro en torno a los libros.",
-   "fecha": "2026-12-15T04:00:00-06:00"
   },
   {
    "titulo": "Maluma regresará a Guatemala con su gira LOCO X VOLVER WORLD TOUR 2027",
@@ -45,11 +39,25 @@
    "fecha": "2026-12-14T14:43:58-06:00"
   },
   {
+   "titulo": "“Guardianes de la Navidad”: hora, recorrido y recomendaciones para asistir al cuarto desfile navideño de los Bomberos Voluntarios",
+   "enlace": "https://www.prensalibre.com/vida/escenario/guardianes-de-la-navidad-hora-recorrido-y-recomendaciones-para-asistir-al-cuarto-desfile-navideno-de-los-bomberos-voluntarios/",
+   "medio": "Prensa Libre",
+   "resumen": "Los Bomberos Voluntarios de Guatemala llenarán las calles de la ciudad con el espíritu de la Navidad durante la cuarta edición de su desfile “Guardianes de la Navidad”.",
+   "fecha": "2026-12-15T14:12:14-06:00"
+  },
+  {
    "titulo": "PMT anuncia cierres temporales en el Anillo Periférico por desfile navideño",
    "enlace": "https://www.publinews.gt/noticias/2026/12/14/pmt-anuncia-cierres-temporales-en-el-anillo-periferico-por-desfile-navideno/",
    "medio": "Publinews",
    "resumen": "El desfile navideño de los Bomberos Voluntarios recorrerá el Periférico este 19 de diciembre. La PMT anuncia cierres temporales.",
    "fecha": "2026-12-14T16:46:53-06:00"
+  },
+  {
+   "titulo": "Joey Montana ofrecerá concierto de fin de año en Amatitlán a beneficio de los Bomberos Voluntarios",
+   "enlace": "https://www.publinews.gt/espectaculos/2026/12/15/joey-montana-ofrecera-concierto-de-fin-de-ano-en-amatitlan-a-beneficio-de-los-bomberos-voluntarios/",
+   "medio": "Publinews",
+   "resumen": "El evento busca reunir a los amantes de la música para despedir el año con un espectáculo en vivo.",
+   "fecha": "2026-12-15T16:29:04-06:00"
   },
   {
    "titulo": "Hoy comienza la preventa de entradas para la segunda fecha de Shakira en Guatemala",
@@ -63,6 +71,10 @@
   "cine": "Cinestar Pradera Vistares",
   "url": "https://www.cinestar.com.gt/pradera-vistares/home/",
   "items": [
+   {
+    "titulo": "Avengers: Doomsday",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/avengers-doomsday/"
+   },
    {
     "titulo": "Los juegos del hambre: amanecer en la cosecha",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/los-juegos-del-hambre-amanecer-en-la-cosecha/"
@@ -88,24 +100,8 @@
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/titere-siniestro/"
    },
    {
-    "titulo": "El Ángel Guardián",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/el-ngel-guardin/"
-   },
-   {
-    "titulo": "Duna: Parte Dos",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/duna-parte-dos/"
-   },
-   {
     "titulo": "Godzilla Minus Zero / Minus Color",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/godzilla-minus-zero-minus-color/"
-   },
-   {
-    "titulo": "Atrápelo Quien Pueda",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/atrpelo-quien-pueda/"
-   },
-   {
-    "titulo": "Avengers: Doomsday",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/avengers-doomsday/"
    },
    {
     "titulo": "Angry Birds 3: La película",
@@ -142,6 +138,18 @@
    {
     "titulo": "The Rescue",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/the-rescue/"
+   },
+   {
+    "titulo": "The Chosen: La Crucifixión",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/the-chosen-la-crucifixin/"
+   },
+   {
+    "titulo": "Sonic 4",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/sonic-4/"
+   },
+   {
+    "titulo": "SpiderMan: Más Allá del Spider-Verso",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/spiderman-ms-all-del-spider-verso/"
    }
   ]
  }
