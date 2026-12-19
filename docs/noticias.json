@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:54-06:00",
+ "actualizado": "2026-12-19T10:01-06:00",
  "temas": [
   {
    "id": "cremas",
@@ -24,6 +24,12 @@
      "fecha": "2026-12-18T11:56-06:00"
     },
     {
+     "titulo": "Alianza FC",
+     "medio": "Transfermarkt",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajV0eDJRTmpqTDdmUXEybHY3dkI0bl9EMnFBNTI0VExSdjJoRXk1S091Um9QYUJIanFhakRERG1BUThLWi1MRklNRmVKZ1NYYzB2SW04Vk1FeE93ZDNleWZWTUtEZTlJT1R1YktxaW52enAwalZjTHE5Nnpwc1pKenAteDZYUVMwb3c?oc=5",
+     "fecha": "2026-12-17T22:08-06:00"
+    },
+    {
      "titulo": "Xelajú MC salió delante en final del fútbol mayor de Guatemala",
      "medio": "Prensa Latina",
      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZEtId3JZN09VWkl4TUxxTzVKMnNsOHAxMExWNU1GZFlWTlljcTJaaDlIX2I3QTFDbWxwbFRnTGhOU3AzQm41SVJpOTBacUs3dFhram1zYVY3R2ZDa2p1U29Gaklkby1XTDQ0WlRtOUsyZ1JJTllLMnp4dlR5STFaM2w3QXFfV04wQS1DNzM2ZjEwc2V6b0tLWXBmeHlMVFk2ODFHSFl3?oc=5",
@@ -46,12 +52,6 @@
      "medio": "Emisoras Unidas",
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0tscWtKTlBJV2VTbGlaLXlEUWpIWFNNaGgtam1ENzZWQXMyX0RLYll3Y2lWQllxbldad0lScDlBS3BkblkzVm5mYmlqVDJxYk96dEEzUUJxRUcyajdFUHdQT2xKQTkxLVJmZDBpN0FKaGpDaHNnbFBHNk5BcEVzWUpvZlNnZXREQnVCT29YUHZ4UEdoTDVXVGJMTlgtSGIt0gGoAUFVX3lxTFBTeThLM3k5b0hGN3hobkhjLXFDS1lPMkJTdUVYaTAyWEtWYUs2cTJUc3JtLTFfb3ZaajV0WkRzZWJvZmlPaW1oOWFrWkd4Nm1XZXkwb0RmYXl3X3NWakZsTEdXSTUxN01VZkx0TDJXcVdSNzZ3c1RIZ2NPRXVHMGdHejdGdkhYQ1RpLW0xY2psYXlLYTQ1d25hUFlHWmw4RTJySHdRTGV5SQ?oc=5",
      "fecha": "2026-12-17T13:38-06:00"
-    },
-    {
-     "titulo": "Dónde ver Club Xelaju vs CSD Municipal: canales de TV y streaming por la final de Guatemala",
-     "medio": "365Scores",
-     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uMmRuNFNERklMY2pGMWNQb0pTRGdVNlRnNEZyemw4SDJZVUZtUU9ZTDNhNjJFOGRfRkY3YkF6VmEwNUp2djg4MGplQk1sVV9qbnQ4NlBYWHoyNDlKekp6cVZTRFNZTjZZYmsxd3dkNjM2Qy1YR2NVVTFOdUpZZw?oc=5",
-     "fecha": "2026-12-17T13:00-06:00"
     }
    ]
   },
@@ -60,10 +60,28 @@
    "nombre": "Liga Nacional",
    "notas": [
     {
+     "titulo": "Municipal vs. Xelajú MC: Fecha, hora y dónde ver la final de vuelta del Torneo Apertura 2026",
+     "medio": "La Hora",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaUtQSF80Ql9JVjEwMkdzNHpQeHFhcUhXekNRSGJ3d0pkSjZiY3Jmek0wZ0pkdXpXM0JteEVOUFJhUzAyYVNpbGhaaUc5U3p3enRWY092TmZwX09WWWFrSjhoX3dJS3o0Q183dnNNS1lXZ0NvX1RIaXJXaFRKQlQtdzRYMTE5dEY5N1FRTmh0Zll3UzB0WThXWHhRNXpUWk05Q1J4LVN3QVM5TzJ3MlpLZXZHMkZ1dHIxMXlEMnRhNkZobmkxR000SFVGa29PSmNBMl9Jc1BGQlZhdEluNWhZQ2VsVkhMcnBjS3FDTVJURnI?oc=5",
+     "fecha": "2026-12-19T09:00-06:00"
+    },
+    {
+     "titulo": "⚽️📺 Partidos de hoy, sábado 19 de diciembre: horarios, canales de TV y plataformas para ver EN VIVO",
+     "medio": "Facebook",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU1hiR2llVmRVUUtzNm1kRGZ2VktpQ1ZsMVRXSTJ1Wi1KQ1ZTUjV2VTN5UlJkV3pFYkZJOXZMMlpnVy1fbHJ1Rk5QZEZPU0pHYlNKWHJPMTNfN3V6aWNsLWMwUl9FMk45eUhySzlaNUFia3FEemVhZ1gxalZHNE1qSFVZbS03MHM4R2J4MlF0bzJaMnE0V05rcnFWOE1HQV9LeVdBTkNjSm0yNFJmSGUxck91ZlJ5VkpqLVk1eDhiUjRCRTdxSGVCQktTUEhCVWhwQUY2RUh3QlRyODlhLXlzbUdDTQ?oc=5",
+     "fecha": "2026-12-19T05:38-06:00"
+    },
+    {
      "titulo": "Árbitro quetzalteco Julio Luna dirigirá la gran final del Apertura 2026 entre Municipal y Xelajú",
      "medio": "La Hora",
      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZGlmZlBLTXY4OVQ0cWN1UkcwbFVCUXgxcTNGYXhiMHdrZFpFUW5FZVlaRm5UanJHRl9kQXN5VWE0UzNCbE9LcGl2b25fYXNheS0zZzNTWEdvS2NnZmpQN2k5bTdkcGVrTmF1Ui15Z1ZLMjk0ZTNldE85Y2pZLWljbldENDdkTk4zeGVOYjNKZ255NHB0ajRVMUlNY1Uzd3ZETWJVazhFV0ZmVlFMdzYxS0puR25qS2R0Yzg3bXZGcjdjZDM2di1pUllFMEZnQjJvOVNxM25ZVHc3RFZOdDc2SGFocUY1X1R1SEt1bERhMXFxbnBxOUpfUWc5VQ?oc=5",
      "fecha": "2026-12-18T21:39-06:00"
+    },
+    {
+     "titulo": "espn.com",
+     "medio": "espn.com.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4ZEFjQU5tck9PQ3Z3aHNZWU9LQ2QzNXNGQlNteF9IRUVRZ1lEdkNOd3p3dEtKVkxSMDQ1aWRpQ1hQY1dmOGJwV2Z5bTdoNFZiLUVGd3E2bGktN3ZFUHFZRXVqRQ?oc=5",
+     "fecha": "2026-12-18T18:50-06:00"
     },
     {
      "titulo": "Municipal vs. Xelajú MC (20 de Dic., 2026) Resultados en Vivo",
@@ -88,24 +106,6 @@
      "medio": "CRN Noticias",
      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00cVB0SGl0b2pfQWFNdkZ6WEN2Qk16aXNOZGgtS3Y2WXJvY05RT2VWZVNtbjdET2ZNNjBCakdJdnNtSVB0bTdBWVdnZFMzUVFJdElxVWRzcmhJVjZsSGtOS2JvdWNXNllqLWJxbVdPTUVxM0M1ekVCWnpBaw?oc=5",
      "fecha": "2026-12-18T17:39-06:00"
-    },
-    {
-     "titulo": "Luigi Mangione fue sentenciado a 35 años de prisión por el crimen contra CEO de UnitedHealthcare",
-     "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUFrQWw1TXF6cElCR1BzWTNkQWRMSkpJNFVTOWYzaWF1ajRia3A4R2NJT2FuN2ZnblpRa3I4djEwSzFhcWdWQXE0X295QnJ5Ylp0R0ZBQi1JVnhJZEZjSEtEX3VWSWRuU21aY2FmVDI3aXRMMDJwTHhTNThWQWhPQjRBNm1hX0wwaVJuQV9kUGtMTHpPY1B6VEZpVVlhUmZUY2hHQXZYVXRSVFpMQktFM0Zjc0FNOTcwaDBFOWlTbjVGaUZkSm9qQkc1X0t5amFKUjRGTHE4bzA4VTJKcW5tMjd1RjlsQQ?oc=5",
-     "fecha": "2026-12-18T17:38-06:00"
-    },
-    {
-     "titulo": "México abrirá 2027 con Uruguay y Guatemala sin europeos: ¿qué probará Rafa Márquez?",
-     "medio": "Soy Futbol",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWU3dVhHNTF3SUptWUpBRWRoVkdOYnJDaUszTTIzeXF3eTVpTEp3cWpQcW4yOU80QmN5UEZ2enpNamljVFpoVVRMRlVQNGNua0V0b2FBa1dUUkY1b004TlNBOERzb0hiYnBjOUxSRzJsMGtRVkVEcldhenE0NzZqV2steHFwNzRpVWNCNGZoVlVlXzhDejlGbHlBdi1JUTctci1pLUxNMk9XSjJLOWxNTG9JR0I0THU1aVJHMUUxR19xakl6bXZ4MTEwdw?oc=5",
-     "fecha": "2026-12-18T17:02-06:00"
-    },
-    {
-     "titulo": "Cómo ver en vivo el Municipal vs. Xelajú MC en la final de vuelta del Apertura 2026",
-     "medio": "Agencia Guatemalteca de Noticias | AGN",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3g1M0xKV0tFc2pJYXlDb0U5Z1gwVEVRUXdOUlRYdjJFemV0TC1zci1CLWFmbklQUzZiRHVqVHhiUDh6ZXdLaUV0OHBGQXdqVjI2cW5sdWVYTDJUeUNCYlNNTklxZkw3ZldwaVZIZmpaZWZibkdlLXZZVXF2OGM0THFDc3J4TGFNeW9XdUoyaUllZGJodUpGcFNPbWNUUQ?oc=5",
-     "fecha": "2026-12-18T16:52-06:00"
     }
    ]
   },
@@ -120,22 +120,16 @@
      "fecha": "2026-12-18T21:45-06:00"
     },
     {
-     "titulo": "Mundial 2030: FIFA confirma cuándo se jugará la gran final",
-     "medio": "Tv Azteca Guatemala",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVdvY0VjRUFiUUFMNmZhcmhwWFBYbFJkWE8xUDd4YnFKYmNKV1RMMjZjMF9mT0dOa3oyVlROUE9JSURkam04UTZCTVlrZUdfaTFVSW15MHFscXNIM2JhMGtodUVvLTNMZ3ZCM2k2WExCQzdoMmkxbGVVVWNSTE5KSVB1aXFKNFJpeEh5aXlIVXN0QmJxQ1FXRXl5OEZ0d29wRWpZQUg5TQ?oc=5",
-     "fecha": "2026-12-18T17:06-06:00"
+     "titulo": "Roberto Martínez podría convertirse en el nuevo seleccionador de Estados Unidos: lo que se sabe de la negociación",
+     "medio": "Prensa Libre",
+     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdHdlYXZiZ1h4NmlNY2E2R0Q0MV9XZ25qRmk3OC16WWk3RWVGTmJ1LU51NUREbUE2dFZBM3dwckxQTDNTRG1JcHdrT2ZkVGQyQW1aWVRhVFRqRTBuTUNLR21ENTQ5UTFOYjVlUnU2cUwwZmZhQ3VKRXpHWlhlakktS2l1YTRQU1ZMNU4weEdBMUJPbXVsd0VLQWpCN3l1MDNDV1daeEtyMnZRVU1qRGx0V09yaThxTVJta3hpSUZFVWRrSk1PZHNOSDVOelhoNTkxemNNUzZtZXhyWGR6TWJqNnFmYVJfcWUzZDNTZGhwLVI0SkV3SVFROEZ6WjBRc1UyUHc?oc=5",
+     "fecha": "2026-12-18T18:59-06:00"
     },
     {
      "titulo": "Barcelona vs. Real Sociedad: fecha, hora y dónde ver el partido de LaLiga en Guatemala",
      "medio": "Prensa Libre",
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU0taWVg4dGItWWp5TXZWTC1uN0hhS1pHRXY1T3VDY21jaHNoeGplOWFhYnBFdEVvSW5wa3M3RUNEN0NqUV9fbE1JSWY0dUZZT2dDc1lSU0tZVHk3Vmt4czRaeDRHOVlkVTV5X1pxZkRHalNKaVBGYUVYakU4alhCSWtUNUxWblNkd2ZRZjBtTUJacGIyVk9zTktXV002MGVpNzFQMElkY1FpOXBBdkNMZG9aZjhiYjhWZFZQMGcxTjhVWUJnVXRoN0l6cEhVQVFnMlVEdWFpZWhGQQ?oc=5",
      "fecha": "2026-12-18T10:57-06:00"
-    },
-    {
-     "titulo": "Cartaginés de Amarini Villatoro prepara ofensiva legal contra final del futbol de Costa Rica",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc0Y3MmVFcGlGWFdRanNDUjN0MmdZM2FJeWdXU3JMUzZxZnR4aEpqWG9ET1poUThyMUJUZFZEQTdIUjNncUNSanNzYlVCcmMzd2JKTkNyUjBEbkxtT3o1WGI3YzJ2NHNWMmdicnNqMW96bWtpdktLV2tSSHdyV0FlSlI3dmlNYmt1S0FNdzZCU2JudDlSd2xnNFFJNWlJQURReXRKamExeGFHOHctQ0doTUVSZVFWaEQwYjl1MUV3eUswaTZZSnRtUVp3ZjczcTZkSllXc3dWTUVXemlsSTNiLWUzcC0wTWN5YUIw?oc=5",
-     "fecha": "2026-12-18T04:20-06:00"
     },
     {
      "titulo": "Xelajú remonta ante Municipal y toma ventaja en la final del Apertura 2026",
@@ -160,6 +154,12 @@
      "medio": "Tv Azteca Guatemala",
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDBZeGVOWVE3RWY4X05QUTh0RVduWDZvX1NsYW5oZjczWG1TS20weWNUbklhMTNWdGZzUkhzVkVkdHJSc0g2bUw4aG1EMlpOZGN4TkVtTGJZcGlWWU1mRzdfOTY3a0ZUMW90Sm9UbVM4ZGRHdVFkck1ibHBNX2JGUmhuRUdvbnc5RlFlUU1uY3VLUnVmU29fblBEM1F2Y2ZRWlBr?oc=5",
      "fecha": "2026-12-17T21:05-06:00"
+    },
+    {
+     "titulo": "Xelajú remonta ante Municipal en cuatro minutos: así fueron los goles del triunfo superchivo en la final de ida",
+     "medio": "Prensa Libre",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOc1FaZnI3NkdhTnBsWG1aWnZjZFpVWmwtMENSb0d0NFlfcHR4ZUl6ZGhtYWlpRUdCdS1yNUJ2eG1OcUhNaTRnYTJfZ2lzY2FGbDExYXJSUHZDSWhRNDF3aEtmX1BlMWNNMUpNNkozRnpNRjh5VjJuYVoxVE1LVjRSZlZCVEl0SDJwNFk1Zm85b1VmbUJZNUFGQlhOemJ5QkE3NlREV0VpUDliRlBUODh5U2J3M2NOaHBua1dhay11OEpKdk51QkY5LWRXa1VTekdwN0Rac0NlWmoyTE53dGQxaWtKWTRlMThMeFloOWRrU2djanU4eEhz?oc=5",
+     "fecha": "2026-12-17T17:18-06:00"
     }
    ]
   },
@@ -168,16 +168,40 @@
    "nombre": "Concacaf",
    "notas": [
     {
-     "titulo": "Rayados está a punto de sumar a un exjugador del Barcelona ¿De quién se trata?",
-     "medio": "Récord",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0huNndxMXJJTDk1bDRvOE1VYnl6NV9lbmVBNmtOUVBvSGVOTm5Ma2ZBcmJoOWxRaS1OWE1GRDhVRnZlS2JVbENuRXZCVzIzOEVHczdTVk41bWM2bFBsenhSUXVndm5faXVuTXFUbGVKZ0RrMjByZ1FCaFFhcHdDLVY2czVmMGlxWVRBVHZDNjJBVXVkRkNkYTdDS2h4ZkNIVXoxbklTSlllMzVubzBwcGdWc2lWeGFQNGc?oc=5",
-     "fecha": "2026-12-18T22:41-06:00"
+     "titulo": "Mora quiere que el corazón Tuzo lata fuerte en Liga MX y Concacaf",
+     "medio": "El Sol de México",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUhYNEI4cEZYSG5XVTd6VVM2NnJPWHlXeDJva0VyUkpGSGJRaXh0TUQzaEVZYThQVHhGcXp0MDVUNjlYOXlzbWhsMFJjRHItSEFtYlBnbEJMVlZLS3ZxY1labkRVNV9MRDkyUEpZVjk4bFJwU2E2Nmp3aTBBeXIwaGRmeElkLVVMclo4MUtTUGVTODJSMHE4S1g5VW5nQXdhSVh4SjRMWW1Kcl9XRzg1TDFBWTBqZy1Q?oc=5",
+     "fecha": "2026-12-19T09:55-06:00"
+    },
+    {
+     "titulo": "Tras conocer al campeón de MLS, así llegan los equipos al sorteo de Concachampions",
+     "medio": "Diario AS",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXNjcUlUaEtORklqelJTU05ONXNnRlhuSWs3ODNyWWtWWWtUNkdFekQwX0hMMTZWT18walZIZVlNR09zQzMzNzhzQlg5VTM5S0FDRzhZQ3hCc3I4ZS1kUnZibHBYLXhjU0JBa2F2cUgxMWhDWU0tWDJVYXhocXY3YVhpUDBLZDUwcDFkZTVaWTB2VjFHUW42ZGR0N2hrNno0emZULVdrV20tWEdKN3BCY2tfRGhMZjNw0gHMAUFVX3lxTFBBUzlrNDJ0QTZCaXB1S05LdVRVODgyUG9XTGdlVU5GYlZyWDBiTFFRZmhFU3QwMVBFblR0Rzg2Mk1SbFNXbDZZYWQ2RU1NY2RVTGZ1cDI3dHJXdTNDUnNfajluZWRPbHBQdmN4ZjRxcTR0QmM2UlVvUlR1MTJVUl8wbF9jVktFeDhvQXVlbXZ3RWV1M1ZveW9lR0dKeTR1ZnVGOUpTQzZjd0pGUzdzNlNKVVJXbTc1VlBaZE9mQ3Myc1YyaXJ3WHdNSnhQOA?oc=5",
+     "fecha": "2026-12-19T09:46-06:00"
+    },
+    {
+     "titulo": "FAS e Internacional Santa Tecla definen este sábado al campeón del Apertura 2026",
+     "medio": "Diario El Mundo",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1dKdXF4Y1BfcFA2bmRxOHhScWFQckRiZndjRml5dXhUeGpwazhid0kwcmRjOEhaWWkzM1gtbEYzR0VFRTN2bmdzQThFVGxSRjFhRVpPaHJfajlaNU5sb1lLU1BGYmV3eXRmUDZfQldfSnhzQTdEMU81TDRKTFZrM0VvSDBqR3d6R2RSVlkweVFOVVlET2hEUTRLNXd5OEJwSWNZTFlGWmgxb2U4TElFQWZ4YV9PUdIBwAFBVV95cUxNY2xqdUJOZE9Hb2dVeFo3clE3UFJxbm9lcFhRaTJJN0JjYUxjUElpRjFveEdtRDg2eEV5UDV5MExXX2UwQXVxY21lWDJCVkF6ak9faktiVlBuN1gtMy10b2RpZk4xRHhzU3BrNGxoUkF4QnhUckI1cjFFOGlPdk5aY2hDYU1JVDZhYkRnWkxVT2RtdHlzNnVPMTgyTnN0ckJjY2s3dVVTb0J5ZUxhaV8yRnlVZVprMFdYY2YweWI5QTA?oc=5",
+     "fecha": "2026-12-19T04:30-06:00"
+    },
+    {
+     "titulo": "Concacaf Champions Cup 2027: estos son los nueve equipos mexicanos clasificados",
+     "medio": "Nayarit Noticias",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMkNiQkNGS0xrRjlSQ0dIX1dFQTlubjdiSmdIbFNjZk42X1NudGZaenBSeHFRU05NcWc5MV9xSV9tekFfZmpwV0dLLXE3eUVnZlJnWnQ4dU9qSXc3V3RESzJIMnNVdmoyNk1vTlpjMVo1RERnYnU2V0NRZ29vS1ZGNTBvOHhxcmpoZTJXWHNLTHhDRGc1Mjg5V2ZjU01mT3BOYkhHVWVBMzhtTmtTQjFjeWwzQmluVzNHZ2c?oc=5",
+     "fecha": "2026-12-19T00:45-06:00"
     },
     {
      "titulo": "Atlético de San Luis sube al primer equipo a Ángel Reyes y Artemio Olvera para el Clausura 2027",
      "medio": "Plano Informativo",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYWlSMm5zaHMxanVBRV96MnowSXNmSkFwS0NueG45VzA4ODVsQ3RrVU8xTDd3TGJtbGJIUmx4Y2xQTktzR180ZWk4cy05eGdoS3RmbnZEVm9IVE5EMnNXbGFQMldoemlaWl9DRU9veHhMLTVHcWRPZ3hiSmVpb3pJN2o4UGFJZ21ibGZPUHpFVmEyNU5VX2UyV0NKQWd3OVBoTWkwb1RFTERjYWxNTnFQT1R0WUhVeVNCWEpmRkxVZUJaZ2Y1R2JDWjZIeXVNRFJYbmdHLTM1UzZ3OUZadFJF?oc=5",
      "fecha": "2026-12-18T20:47-06:00"
+    },
+    {
+     "titulo": "Calendario oficial del Clausura 2027 de la Liga MX: arranca el 8 de enero sin jornadas dobles, con la reedición Chivas-Cruz Azul el 13 de marzo y final el 30 de mayo",
+     "medio": "Diario de Morelos",
+     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTFFR3JXSnd3VmVEUk9UdllNUHpKc3pOTE82bk5falhHVThVbVBzR1ZDNnZGdFdnVEFyd25ueVZ2bFUzZzFMSlR5Z0xYVkg1dHpMczg5eGJNM2Z3Y2RHUDFORXlXTWs0czMyWEdUQTZPWldUNmJkVXdSN19xeEdGbS05ZDVnd3NmbHZKN0xVU0EzbEw3ci1MUnROcXkxQlREOEEzc3Q4UXV1ZTc4OC1xZDF3LVlxdVZoYUdIaG90eU9aVHJoMXJEM0dMQzhlcWRFUGlGUTZscGVCU3padWlWRFBDVXZUZW5vLUFSNDZpNTE5NjBzWDduQ0hLYjRUci020gGGAkFVX3lxTE5yZDlLbVdzWlY3NTRQbk9aaUVxNTRfT2xpUWx4MkhCOE5aZHpzRmZjTnhCaEpKbGo4ZWNmc1p6QmFTbS1DLVBDSlRCell6ZEZqeGNLNU5XcUoyc1k2UFhXUTVsdmlGLVJMUnRkMkdJMEVLS0RWdkFKZVpTLUpnb1duTERzSG9lMl8zNUFXVVd3S0xTY2FNbkxJeFlIb2RZTlRyTV9BeGtTZFoxVUtuTW1vVURtZ24yNENFUlIzSWhSaGdzV1FKNmYzdUpTaVo1aTkyZ0Zhb2QwTUFpa1FJcm55U1pwT25PcE5MMkJtc2w3NjBxbE5NaUxCVDY5dGdDR2R3a2VTdHc?oc=5",
+     "fecha": "2026-12-18T19:50-06:00"
     },
     {
      "titulo": "El recuento de Pumas en 2026: ¿año positivo o negativo?",
@@ -190,30 +214,6 @@
      "medio": "Los Noticieristas",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTk91THJtNTFPYWZBTTFXMVlOelNPV21CaTRuWWpjcF9JZFRycG1vT3dsNUlhUGdqTy1tdnJ3ZnJTMVBXbXFvdXdDejlaT1doSnhOTXZXWkprRjN3aEkwQUFVaHZCejhra1JqTlZ2U2RDbWQ5bVl4RXFRZXQyYVVfZnNabkp1SUx4Z3Y4cjRaRXVQc1JtMC1YencwSHdES0xiRHd4dnVPXzdldENOaEE?oc=5",
      "fecha": "2026-12-18T13:50-06:00"
-    },
-    {
-     "titulo": "¿Quién es Roberto Martínez? Ex DT de Cristiano Ronaldo que tomaría el timón de la USMNT",
-     "medio": "El Siglo de Torreón",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRXNzdEhjTmVhaVc2ZDE0NHJuOEdCU0ZFZ0ZZamhOVFktWFo2aGN2ck94OHNFTnc0aEt3a3FleUhUOUFWVzBxQW5XOTUzanhTejQ0eGtyRG03Q3BUSUs0N3NSQ3BFWjIxdUkwTjdyTW5TOHFudlpoWTRpZDNOLVNhWFJaNl9VU0pZSGhTaXUtNmlHVVJvWlVTWDBnS0xvMjlzMUQyYkRob2pWaWpsclc4cmFIVkNXTXl0dHhDWXkya21vOVBPYWVlV3EtWVBhdlYtTm02Xy1R?oc=5",
-     "fecha": "2026-12-18T13:36-06:00"
-    },
-    {
-     "titulo": "¿Ya votó? Concacaf nomina a Ángel Zaldívar y Geancarlo Castro como candidatos al mejor gol del año",
-     "medio": "La Nación Costa Rica",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjN1YlB4UGVzRDZiYml4TTVVVXRET0VlM190OXFBSmtJRjl5QV8tQlh2OGFRZzB3QTJ6SXdYaGU3ckhnWkRQcHlwd1VxME13UDVoNlQ3OW13a3BVX3NrR3NiUXh0UGRQb0VEcnd4X1U2ZmRmazlmYjZWNjVmS3hsWjVQRFVPa1lxNGxYRXdQYllvNUlndkQzbE4wQUpmN2tpQlotWk9aN2xYalU0RzliV3NB?oc=5",
-     "fecha": "2026-12-18T13:11-06:00"
-    },
-    {
-     "titulo": "Aníbal Godoy continuará en San Diego FC tras su renovación",
-     "medio": "Baja News",
-     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXJwTHMwUS1XcTA4a1laZXlMSlBRTFh6ZUF5ZDczZm9NUm5icDZINW5MbHI0TjJ2Sjg0d1o4emNJTFFfaTBvT1ZHaEd5eUVJbzdqQnVvdzRnc2lwdF9ER3Nfb1FaX3BXalE1cVp6bGJQU2NrQ2RKM29fZ05PTDZubjVIaG5HUVdQZUdRUkp0NDV1VF8xOUs2Qw?oc=5",
-     "fecha": "2026-12-18T12:35-06:00"
-    },
-    {
-     "titulo": "ES Tunis vs. Petro de Luanda: dónde ver en vivo por TV",
-     "medio": "AhoraMismo.com",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2otOGxwdHdrX2xpeGpwOGtzRmNMOTUzMWdKR1dKLXRQb0RsQW55c0RXamc4TkFaUTJGY05ZVGFaTTJtcWN6Qk4wSEJGeDZWU21xc3RwVy1wZDhQNFkwNFlieEtlU1hpMjMxWldxY181am1vOVZhWHVva2dzUDVyQmJiWmQ3akFhN05vOHBzazEwQUhiMjVB?oc=5",
-     "fecha": "2026-12-18T12:01-06:00"
     }
    ]
   },
@@ -221,6 +221,12 @@
    "id": "estadios",
    "nombre": "Estadios",
    "notas": [
+    {
+     "titulo": "Demándeme si quiere",
+     "medio": "La Hora",
+     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBES25Kbi1OUkdoNGt5ZmZvNldRc3JKNk12SWpBS0pkWVZyZHRFT21NeWNGQVNSRHU2Z3VRdjlIbHp2RTE0ZGt4eTl1c3RMTVhFZTZLMDBON05IcXNXNVIwSTdERjRoNFpuTGg4SUlaTkZkZnhwLUE?oc=5",
+     "fecha": "2026-12-19T08:00-06:00"
+    },
     {
      "titulo": "Colocan “trabas” a Carlos Ruiz en el camino para ser presidente de Federación",
      "medio": "Emisoras Unidas",
@@ -250,12 +256,6 @@
      "medio": "AS Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX3BvbEZQdDRpVGZjX1BFRDViWnBLOFFQb1lWc0FSSG9zTnRyZjFZOE1oNW1OMEVEcUpkZ3hVazIwSHJPclh4NEstblJFdDI5d051SS1lM1Z5VnZIaGZRNjZZQlRSVnNBSGRlUElqNnI1UF9MTUZxb0ljN0szNi1pMUN5UkFhYlJIcDU1RXN1eEhfX0IzdzdydmxFeU94MEx4UFAxa3dZVTFWdWs0UDlPVWZKeEdpNXh5NGxxdnRHTjRkRUNLSm9mRkxPNFhaSzdE0gHkAUFVX3lxTE9IVTZaWWNRVWw1b2FuY19OME1QOVlmQTNqeXFiMV9DYTh6bGxLT25MOXJCWjZ4RjhHbjgxZE1SUW5sNUNDNDg0UVRpRTRhN0JwRVBZVnNKVDVHcDNnVHR1YWpPemgxMTBxRkNUUndDSUMtX2l6NXlQeElmSkxtZ251MVdiQkt3amJObEgtLTh5N0pGRVpibHY4dnNYYmdrMW5pZmlCLXVsMlZBVTFBZmdCTEJFX2pUOGhTRWs1eVVTa01IVHh3QW4yUURvTDF4d1lyQlVxRDBqU2p2bGRiV0tXQktpNg?oc=5",
      "fecha": "2026-12-17T10:32-06:00"
-    },
-    {
-     "titulo": "Xelajú y Municipal abren hoy la final del Apertura 2026: horario, pantallas gigantes y cierres viales",
-     "medio": "CRN Noticias",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTM1bWRpYXF2V3laV2QxdG9qelV6ME9CaUU0Uk55RUZiaXFMOFduV0dSWnNRMURGQUk5ZFQ4eVpsRkYySFp5MDdWWXBNZ1ByLUJwYTFtRElCR1VhVjNLa1c5VDh4SGJuXzdLajVvN19MN0lIWHBqWi1IVE5lTEo0NmZlUzhOby1RdzdoNHhBN0lnR2IyQ0ppbVJQNA?oc=5",
-     "fecha": "2026-12-17T09:42-06:00"
     }
    ]
   },
@@ -275,6 +275,12 @@
    "id": "rumores",
    "nombre": "Rumores y polémicas",
    "notas": [
+    {
+     "titulo": "México abrirá 2027 con Uruguay y Guatemala sin europeos: ¿qué probará Rafa Márquez?",
+     "medio": "Soy Futbol",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWU3dVhHNTF3SUptWUpBRWRoVkdOYnJDaUszTTIzeXF3eTVpTEp3cWpQcW4yOU80QmN5UEZ2enpNamljVFpoVVRMRlVQNGNua0V0b2FBa1dUUkY1b004TlNBOERzb0hiYnBjOUxSRzJsMGtRVkVEcldhenE0NzZqV2steHFwNzRpVWNCNGZoVlVlXzhDejlGbHlBdi1JUTctci1pLUxNMk9XSjJLOWxNTG9JR0I0THU1aVJHMUUxR19xakl6bXZ4MTEwdw?oc=5",
+     "fecha": "2026-12-18T17:02-06:00"
+    },
     {
      "titulo": "Cartaginés y Unafut se enfrentan en guerra de comunicados por acceso a expediente",
      "medio": "Emisoras Unidas",
@@ -316,12 +322,6 @@
      "medio": "AS Chile",
      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTlmNEFEU3loUHgzMHFudXo3X1B5bVFkS0xsRWdWOG9pbklFYUROQ3RUTmNRckFBWmpScDByUEhOajJiakJYX3JpWmoxdDdBdmJLa1FobXBJSTR0dncxOW9FLWplMi1ia3J2Tk9oXzlCaTBIUTE0RWdCVGJ3cUpNek5OOXNKRW1lU2VBRVd30gGiAUFVX3lxTFBFdzZuSjRUanpPSldLOFFGTXpqZ2lGek4zT2hYMi1JbFlIZ2hYWC1lZUFYXzB2cXE2US1SLURQVm9SWE1tdGoyYVV3MEhrZEIycUNlNjNRX2Z4U0xvZjNqeVNMSnpWenVYajNOZ3MzbGhrbVRLTzBub09FblVJU3hhN0VaYmw0MG5qUEszTzZUR1IxSmZXTkwzYnNLc1U2VXF1UQ?oc=5",
      "fecha": "2026-12-17T15:12-06:00"
-    },
-    {
-     "titulo": "Xelajú - Municipal: TV, horario y cómo ver la final de la Liga de Guatemala online en Estados Unidos",
-     "medio": "Diario AS",
-     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRG12dXRfbnJ1NkhSSmh3a2lqakRadFpmazh5Y1J0ZzZJcTN4YkwzLTB2Y3l0MmJjNmpJZy1zMDNIUXNHQVNWd25Ubk1RRjBiNDNaWnVfX1daQVBkM0lxRHc1ZGNHcDBMZk1QdkRROUp2UVNqdnc4V2VaR2lhZzl5YXM0UVFfWlVLZmg2ZFRYOG13WmE4cGJNQ19vWTR1YUhtdk1MQzZmOFlJX28yTzNqV1U0dkp5a3NkclBFZUhyRmRCM3lFc25FU2NvQWvSAeABQVVfeXFMTTdweWVHWFRfNm4yaWQzVGltRUtvbmlOM0cxUi0zSVY3bUpTT0xmLTV1SkRZcXViUUdtVDNKNlFMd214TU1XVmd2ZHc5VnAtVWtDdFR1MFRHYW16cmxGYjVocUhndUZkT2JxdXJ1ZjA2N0s3Qk1wMThlVXZhTzBQamFUOW5LS0JCN243OV9FdjRNQ0FvTXBFR1pDVVRKYlJiamdTb3dwdGFZaUpwOEhXdlVpaXJ6NFJ1MTk2bjVwUVZjRFVsWUdGSUpCSlBBNERhRnhoaHFrdnB3azRoY2QwTFE?oc=5",
-     "fecha": "2026-12-17T09:00-06:00"
     }
    ]
   },
@@ -330,52 +330,52 @@
    "nombre": "Boxeo, UFC y WWE",
    "notas": [
     {
-     "titulo": "Arman Tsarukyan apunta al título de la UFC por delante de Topuria",
-     "medio": "MUNDIARIO",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3FlZ0VjUTFaVU91N0Z4eF84RUlCYjdKbTMxQldYWWhTT2VHZFVITjItX0N6aTlBUXBBUUJ0UUplcHA2RWk2Qm1qUGpyeWFIVEEydlpmSlA4cjBOMkU3ckloeW51ZjRCSnRDSkI1aVFVWkhLY2hpam1rSkRPZWp0Y21sQ29sOW5tSERsYlBrcG41ZkZzWVNfcWNISm1BRXBJQldyYWVJZUVaMXBB0gGyAUFVX3lxTFBDZ0RhYUdGRmNQM05pYk1iR2RSYXRnek96T25BczQtZkhlYmZBWmdoTC1HaXJRV2JsUDRoX19xZ1djLUZPaVd0N3lLTmZMeUkwNlFoR1l6MllBUjFVVDNfenpiMmtGUTQ5MmczTkc4cWdmTzJTME9tQkdwR0NwQzgxZkF1M1ZjYXJSQVR6U1BMV2pLYklhMHYtVzFQSnM4NjlTYXNJZEhDZ05SR210czZ4OEE?oc=5",
-     "fecha": "2026-12-18T22:35-06:00"
+     "titulo": "¿UFC en un portaaviones? Este sería el evento en el USS Midway de San Diego para 2027",
+     "medio": "TV Azteca Laguna",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblZPQnhMak9NV3cySWNkOU1sa3YxYVV3ZGloNTdrbDNIbEpFNDVoS0ZveDhSM3RJeTB1MU9yQjUyLWJzLVo3NzU0YnEwX0d6eHZFSE9DV28yd1Y1Z2s4ak9hcXZXNXFiNVg1VWlLTU9sZGJydUt4T3RtTU5iakxkNTJjdGJhc215OVY4TkQtQVBtZVRhaUJnZi1QQld6em40WlVRWjhueXNEYlU3dDJxU052bVJ6VnNHanpGSXltMVJ6NFE?oc=5",
+     "fecha": "2026-12-19T09:09-06:00"
     },
     {
-     "titulo": "Resultados WWE SmackDown 18 de diciembre de 2026",
-     "medio": "DosDosSoloDos",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHZza0VYam91ZHpZRmRlUjVVTHRlcVE2QmpIc2o4MExOLTZVTkM5MU5JXzAteTJNcVFNcklmck15M05KZmpmQ1diWWZ0QWpBVXNYa1RRUXFlN21HQS1MRlBjUXNhOS1QOEZFSzJpOGNKNkJpcndIWlJaTXRWV1lOcnpSUFhmMHZhZ3lIM0w5Yw?oc=5",
-     "fecha": "2026-12-18T22:24-06:00"
+     "titulo": "Xavier Woods quiere que AEW fiche a Tyler Breeze, ex-WWE",
+     "medio": "AhoraMismo.com",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWY5RGxDbGt1dEthLWM4eFRPYUNKX0VINXZibzBYU0N2ak5fcnhMV3FodlVPWW9MSWFBQjB6LVp0V2dqVEZ6Qnl5U1FlY2RMUTVlbjJkUl8yRHBCQnotcURWZW9zVHVOMmdsS19hMTVVdVVySG5WM0NzeER1ckRlWVVzbXl3S2g3ZDFsMTJJUF9YUlBWVXhWTzRMdENhQjlMNDR2cA?oc=5",
+     "fecha": "2026-12-19T09:07-06:00"
     },
     {
-     "titulo": "WWE SMACKDOWN 18 de diciembre 2026 | Resultados en vivo y cobertura | Trick Williams vs. Damian Priest",
+     "titulo": "Primer vistazo: Cartelera WWE SmackDown 25 de diciembre 2026",
      "medio": "Superluchas",
-     "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQaUxnZHJneVlfRTZ1WFpNRDhYVDM3clROZmNfZmxaeXl2aTl1bDh4R1l0VHBRN0Z0dzVBWWVYUWRvQzlmV09vVmk3Q0FKRHJ2NXdpbDhoN3FMUEFwcVRYMHl4dXlwUktOdnJz0gFwQVVfeXFMTmdIQko2M2YxNVlfQUNqbUZMR1drX0xSVWUxYjNySnYyTjN5T1dsRHo0ZkhkUklSVUFzQTNVdGR5a3J5Yk1KNk81MUpMMjVjWkJsa055anJKbjJpTUJRWktMTUJSYkVGa24tOGhWYndfSQ?oc=5",
-     "fecha": "2026-12-18T22:09-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUVvcTlKc1c4LTVHZEs3TUUyR0hkTTZUNW44SVVtSXhqUnZWRHh1UEs1aGs1bk9KeWNVU2gwZlVCd01NOUdaQ0FDRW9Oa2ctYndDV3k5d3BPZWV4SDFReWtlUjdRTWU4THJPZDRORFkwNGRhc0hzS3VPc0JzTnozd056MVRSQzVzVnpXb9IBkgFBVV95cUxPVjJYazVBak45cjJHOVh6MDNObmdlSW9tbUFXQTFpZWhkNnhVa1RtVlQ4eG52NENjWFRudl9aeVY5VV9KMTY1Vlp1OEt0eTk1clQ5NVJBQWIwbndEU3UzX1Nac18zRkRRVjdrdUM4bnZpWVZjaDVWdHpnMzNIVW5FeDhzZlRtdGttc2FrSXZGaTU4dw?oc=5",
+     "fecha": "2026-12-19T09:03-06:00"
     },
     {
-     "titulo": "WWE confirma gira de Rey Mysterio: dos fechas en México antes del adiós en el Banorte",
-     "medio": "eltiempomx.com",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNG1xNlBhV0hBTEdyNVlPLWJxRGtMVm91QlRxSmducVR0X3ZVa0U2TlF3TEFETUhtRy1kdDRCZWxCRWR6QkNfX1F2MnotdlVSMVZCS25zQ0ZxdlJHSldqN0VUZTI4OFFSUmxXdkVoZm1IWkkxR3Fqc19ZdGlVdEt1VkZOLWZYd2c5b3lXRkh2Uzg2RDBjU3ltY0EzaFluVktDSDZlaEhDalBfSm9WcEQ1c2ZmOEhYZERxa3UzSW9ENm5JS03SAbcBQVVfeXFMTjFVTld3Zm45YWVNX0JKcXFVQzZObVlJN2dTQ2U2bXdTcElpczBNZnRuUE5XTEw3X1E4MUpzRnc3ZDRzVU1MM2JlTklzbE5fRUctSDhzc1JDb0hWQm1oVjZ0VTd5VUxHVXVqZWFfdlZGejdKSVlldXdJbGR5NWxYUFJqZTdQNWYtZldSUVV0aG9pS0l5Q3FsMndaTW9scHFkNTl1QjhiNXl5VW1Uc3dCMERWM1cwMkMw?oc=5",
-     "fecha": "2026-12-18T21:50-06:00"
-    },
-    {
-     "titulo": "Matt Riddle debuta en el boxeo con un brutal nocaut sobre un exluchador de WWE",
-     "medio": "PRWrestling",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNal9uZGFGclJjazRoc2I1SUZmYk9sbFVqMGZ3RlBFczRSbGw2dzh2XzFpUkJwRGRsSGc2aml4ZjZqeEtFMzdDTmVnWnNQamtpSUNXTUMwMFhudmdBV1JsMFowU3p4bmtZRVlSSl85S1lXbWdYeDQyMWRza01uZWFtMVBjd2Vtb0d6RlFzS1BYWFlIQXVWZ0JSUXlFYlZ2Ml82c1F4V3VQWndEbjlGeDVN?oc=5",
-     "fecha": "2026-12-18T21:48-06:00"
-    },
-    {
-     "titulo": "SmackDown: Damian Priest conquistó el Campeonato de los Estados Unidos",
+     "titulo": "MJF llama hipócrita a CM Punk al hablar de un posible futuro en WWE",
      "medio": "Superluchas",
-     "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16OG01MG43TVYyQWs5YTZOZ1d4Wm9zSmtuemJEOUJjQ0l0dlV5anlBdk44MkZUOW1FTFNRVUcxalVnRkdkY2RfMllwMTc1SmNpd3hiSTh4UVhSN3F1U3JyWU1vYk96ZDdPeXUzbHZaQjNMOGpUUlZUdVJCUFBPbUHSAYQBQVVfeXFMUDdkTVdxUmZEeWg1VzA3bVU0M3JCNUZIN3BtR2tnNjk4M3ROTlQwei1IN242Wm52WEJvN0Nfa2lUWWVyMmowWm5sbFRJUHpWUlg3dlBUQUxVajczdFVUZWlfcUd0TkdnRHVfLXNDZy0zUHE3VHVxNDhNQWdHQVdieF9lb3Nt?oc=5",
-     "fecha": "2026-12-18T21:14-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX2YyR2NBb1BtMHlwd2o0UWtTem5veDVtVWVCcEdmQWFsWFVSSGRDZVQwcDZ1YTZISnFnTHkxSXpaYkJFaWw0R0lEUlVzR3Z4cURuaEVLamZMRmNlV3lTRkJ0ZVQ1cnhCdHppcTJiTjhnZDJuZmFCQ28yTnB6MGpyT1N0ZGxscC1oTU5LSlAzQ3dFakgxbzY00gGcAUFVX3lxTE9nR05PRkp6eUE2VEc5Ykp3amtMSzVCLUIxTGhaLTh5cXhkTXAtTVJyQUpsbU1LeldPVzlxZEZEVDhaWWlqMFh1aDFRbWRVc2hSTUNYaXZSQTVtU0hLenRYMVdRQzFfaEJWemdXZzZCRUVwUGxjUDlsWm9NS2JTU2RhRGdEVVdnWFhxbDBhcEJqV0hMcWhmY0h3WG9EWg?oc=5",
+     "fecha": "2026-12-19T08:15-06:00"
     },
     {
-     "titulo": "De vivir en el gimnasio a pelear con José Aldo: Lazy Boy regresa al octágono",
-     "medio": "Récord",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOWNkYjc3U1V1bU9oZnJiY2hEa1ZYcTdsV0tpOHNmUGdScXZXT1hHdWRXRGdoZkJIT1VSa2FpaXFIdUUyeV8zV3g2RU1lY0tTYTZ1U3F0WTZSZ0JvTFZRczNDRFc2UWJGUVY5TngtZGNHRWNKSTltZTVPaUJVdGE0dU43UnphREZqRDVRbjZrNnRtdGFtN3Z2cUYxUjdMdDFVLXhTVU43VFprQWIyTVk4UGNyaTczaVdDVXBaOC1ZY3d0a3BXUjZraHVn?oc=5",
-     "fecha": "2026-12-18T21:09-06:00"
+     "titulo": "Anthony Cacace vs Nick Ball: títulos en juego",
+     "medio": "365Scores",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNlZmQ0NqY2NWUEhHNm5PUmdDeVdHQU9TNHlBN1ZQbGIxcjBiWnhIR3pia3hfY25WcmNfVG52czUzRmk5bjJKbnUzYXBHY1NEY1F3cEVOWlBvem9EQTFrNFJTb0hvaElvT3BRWDdrRDFZT1E1dW1fNE56TlNvc1RCeA?oc=5",
+     "fecha": "2026-12-19T08:00-06:00"
     },
     {
-     "titulo": "Rey Mysterio inicia su gira de despedida 619 Forever: fechas y sedes en México",
-     "medio": "La Crónica de Hoy",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWlpDcF9uWThFdzRTMThudElqcEpSR3JVVmFOaS1RcUdYZnBGTDNWY18zOEZpQk8tMVdfUlRoVksxWW85SHZIcHlJS1hIZmhQRDZpaFByeFhnSGJ0bzNkS0VZSFZPYm83ZmwzNDVKOE90aW9MSHFROG1QOWJaTkNOZmFueC16REVtTHRPSmV5Zy12dTlyTG15RTluczVoaUVWenc3Yk9nQl9xcHZDZzdLV0JOdXpTVGpNLUtWVTJaWXlJdHM?oc=5",
-     "fecha": "2026-12-18T21:04-06:00"
+     "titulo": "Ilia Topuria: \"Fue el mejor campamento que he tenido nunca, y acabó peor que nunca\"",
+     "medio": "MARCA",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnA2cGtLbjZIUjBuUDI1UXNlcllMRThKY2hCcXlnblBSWHFwSUtYemU4NUFiVk9CQXN1eXdmT0pOZHpIYk5LMGRfbndLdl9ZYjNQS05ORDN3UVRJblFzbGJOaFE4LUJZR2Y5WmcwRkZGWWhwb054N3RDOGVPRkNmOHFvTmgtR1dHaUlLNWVQM0N6QlBLd003M3FhdUdQLUY5MkJ2R1FibTRFQmZ0RUdnLW9yQdIBswFBVV95cUxNcGw5b2NXYy1Nb2NNU2taRmpiYTdKU0hMaEVBaDhrLWFqVGc3M1UwU21VVkZsdTBpWmZ2UnNiV3c2amlmaXdnV2JZbWNJX0oxSHBCT0hYTTJiODREbUUtcEtPODhDTlZyUDRzMVo2dGJfWDd0b1J0dTR5eWh4bGszRHh3MGpzd29Qa21IZ0lKTThfekd3UEVGdlBtN3lNSG4zRjAzN3BULW9SV2lZTW5PZWNoSQ?oc=5",
+     "fecha": "2026-12-19T07:58-06:00"
+    },
+    {
+     "titulo": "Kofi descarta que su paso por AEW sea para demostrarle algo a WWE",
+     "medio": "Superluchas",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkd3ajM2M2ljN2d5LUZHTi1SSWpFSktGc2QtWERPUkQ1bWZOTmxPMXNDYk5XSVNVNkhZVi1EUTBwdXIxWUk0b0ZVSzRUR092MVpMZDdnX2F0RjhvQ29sckV5dlpabzVxX0RrMkRfak93b0NzMEc5enNlZTQ4cUE2UnZGY3RGQWotT2RScXQ1dTVUNmts0gGaAUFVX3lxTFA2anZBZ09UVXhVMmRnUGgyZV9Wei05WHRaSVpPelJBM0pSTElkSDhqVVhIZ25faWFSQjRuUFA1UnBBLWtXNlBqak45SjhJeDNlbXpiMjhJWTFjNEhrNkNUTWI2NTlvWVZXV1lyaElIdTdUVjhuTS1fbDFnc0xLSGdESTdSWURiRFJnZGZmR0xQQjlHSFRCazU3TEE?oc=5",
+     "fecha": "2026-12-19T07:55-06:00"
+    },
+    {
+     "titulo": "Peleas de box HOY 19 de diciembre | Dónde ver EN VIVO las carteleras de Cacace, Haney y Azulito Ramírez",
+     "medio": "Telediario",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcDFYWmNZeHFUVEZ0M01WRHJ6Ui1rYXN2VEM5M1dNb25ySTNYckJRNDQ1RjFHckFLWjdrM3lSVE1EaEFYeU9CRV9wLUtRU25OTnR6VElPbkE0VXJ0MkhVcHRmSnpwb2VjQ09Md2NtMDU4THpsblZGOHNXWjBxeER3bmx6a2NrMjFjU1JyZkVEWXNLNm1JRXlwa1RKeUUtdXJpVXlDVHhFY9IBpwFBVV95cUxQNDJhWDdvVWdOTjkwRUJtY3FNT3lfRGVBNjlJbVlQdDQ1VHBDZGFFdXpSLWk3T2ZKbms4Z0pPRTdnNTJ4RXFVeUNEOVNNa25OU2VaSUJodDVCcmpmdnFoVUNvOXpYSzV3YVdUclFBbGdZTlItQ0NNNGRNV3NUa2JrdUxLT2NEZnJlR2k3SERzTzlZeWlKWklHOTZ0R2ozUTV4T2U1NnNLOA?oc=5",
+     "fecha": "2026-12-19T07:49-06:00"
     }
    ]
   }
