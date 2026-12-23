@@ -1,7 +1,36 @@
 {
- "actualizado": "2026-12-22T12:13-06:00",
+ "actualizado": "2026-12-23T12:10-06:00",
  "avisos": [],
- "eventos": [],
+ "eventos": [
+  {
+   "titulo": "La médica veterinaria Vivian Marroquín es una profesional polifacética que ha destacado en la literatura y el teatro",
+   "enlace": "https://www.prensalibre.com/revista-d/la-medica-veterinaria-vivian-marroquin-es-una-profesional-polifacetica-que-ha-destacado-en-la-literatura-y-el-teatro/",
+   "medio": "Prensa Libre",
+   "resumen": "Veterinaria, escritora y actriz guatemalteca Vivian Marroquín dedica gran parte de su tiempo al bienestar animal.",
+   "fecha": "2026-12-23T12:00:00-06:00"
+  },
+  {
+   "titulo": "Adria Arjona y Jason Momoa acompañan a Ricardo Arjona en su segundo concierto en Ciudad de México",
+   "enlace": "https://www.prensalibre.com/vida/escenario/adria-arjona-y-jason-momoa-acompanan-a-ricardo-arjona-en-su-segundo-concierto-en-ciudad-de-mexico/",
+   "medio": "Prensa Libre",
+   "resumen": "La actriz ya había acompañado al cantautor guatemalteco durante su residencia en Guatemala en 2025, cuando apareció en el escenario mientras él interpretaba una canción que le…",
+   "fecha": "2026-12-22T16:20:41-06:00"
+  },
+  {
+   "titulo": "Feria Navideña de la zona 11 es declarada Patrimonio Cultural Intangible de Guatemala",
+   "enlace": "https://www.prensalibre.com/guatemala/comunitario/feria-navidena-de-la-zona-11-es-declarada-patrimonio-cultural-intangible-de-guatemala/",
+   "medio": "Prensa Libre",
+   "resumen": "El reconocimiento contempla medidas para preservar los conocimientos artesanales, las prácticas sociales y las tradiciones que las familias organizadoras han transmitido durante…",
+   "fecha": "2026-12-22T12:59:03-06:00"
+  },
+  {
+   "titulo": "VIDEO. Jason Momoa disfruta emocionado el concierto de su suegro Ricardo Arjona",
+   "enlace": "https://www.publinews.gt/espectaculos/2026/12/22/video-jason-momoa-disfruta-emocionado-el-concierto-de-su-suegro-ricardo-arjona/",
+   "medio": "Publinews",
+   "resumen": "El protagonista de Aquaman fue captado siguiendo el espectáculo y disfrutando de la música del cantautor guatemalteco durante su reciente presentación",
+   "fecha": "2026-12-22T17:09:14-06:00"
+  }
+ ],
  "cartelera": {
   "cine": "Cinestar Pradera Vistares",
   "url": "https://www.cinestar.com.gt/pradera-vistares/home/",
