@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-24T11:54-06:00",
- "avisos": [],
+ "actualizado": "2026-12-25T11:55-06:00",
+ "avisos": [
+  {
+   "titulo": "Clima en Guatemala: frente frío favorecerá lluvias y vientos más fuertes en Nochebuena",
+   "enlace": "https://www.prensalibre.com/guatemala/comunitario/clima-en-guatemala-frente-frio-favorecera-lluvias-y-vientos-mas-fuertes-en-nochebuena-breaking/",
+   "medio": "Prensa Libre",
+   "resumen": "La Conred mantendrá habilitados seis albergues en cinco departamentos para personas que buscan resguardarse del frío durante la Nochebuena y la madrugada de Navidad.",
+   "fecha": "2026-12-24T16:01:39-06:00"
+  }
+ ],
  "eventos": [
   {
    "titulo": "Distrito Futeca Foro en zona 5: Se aprueba plan urbano que incluye megacomplejo con plaza gratuita y accesos subterráneos",
@@ -10,13 +18,6 @@
    "fecha": "2026-12-23T11:21:29-06:00"
   },
   {
-   "titulo": "Jenni Rivera lanza documental: dos estrenos especiales de Navidad",
-   "enlace": "https://www.publinews.gt/tendencias/2026/12/24/jenni-rivera-lanza-documental-dos-estrenos-especiales-de-navidad/",
-   "medio": "Publinews",
-   "resumen": "Jenni Rivera regresa con documental y concierto completo",
-   "fecha": "2026-12-24T10:52:37-06:00"
-  },
-  {
    "titulo": "La médica veterinaria Vivian Marroquín es una profesional polifacética que ha destacado en la literatura y el teatro",
    "enlace": "https://www.prensalibre.com/revista-d/la-medica-veterinaria-vivian-marroquin-es-una-profesional-polifacetica-que-ha-destacado-en-la-literatura-y-el-teatro/",
    "medio": "Prensa Libre",
@@ -24,18 +25,11 @@
    "fecha": "2026-12-23T12:00:00-06:00"
   },
   {
-   "titulo": "Adria Arjona y Jason Momoa acompañan a Ricardo Arjona en su segundo concierto en Ciudad de México",
-   "enlace": "https://www.prensalibre.com/vida/escenario/adria-arjona-y-jason-momoa-acompanan-a-ricardo-arjona-en-su-segundo-concierto-en-ciudad-de-mexico/",
-   "medio": "Prensa Libre",
-   "resumen": "La actriz ya había acompañado al cantautor guatemalteco durante su residencia en Guatemala en 2025, cuando apareció en el escenario mientras él interpretaba una canción que le…",
-   "fecha": "2026-12-22T16:20:41-06:00"
-  },
-  {
-   "titulo": "Feria Navideña de la zona 11 es declarada Patrimonio Cultural Intangible de Guatemala",
-   "enlace": "https://www.prensalibre.com/guatemala/comunitario/feria-navidena-de-la-zona-11-es-declarada-patrimonio-cultural-intangible-de-guatemala/",
-   "medio": "Prensa Libre",
-   "resumen": "El reconocimiento contempla medidas para preservar los conocimientos artesanales, las prácticas sociales y las tradiciones que las familias organizadoras han transmitido durante…",
-   "fecha": "2026-12-22T12:59:03-06:00"
+   "titulo": "Jenni Rivera lanza documental: dos estrenos especiales de Navidad",
+   "enlace": "https://www.publinews.gt/tendencias/2026/12/24/jenni-rivera-lanza-documental-dos-estrenos-especiales-de-navidad/",
+   "medio": "Publinews",
+   "resumen": "Jenni Rivera regresa con documental y concierto completo",
+   "fecha": "2026-12-24T10:52:37-06:00"
   },
   {
    "titulo": "VIDEO. Jason Momoa disfruta emocionado el concierto de su suegro Ricardo Arjona",
