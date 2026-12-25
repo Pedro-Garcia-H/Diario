@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T11:55-06:00",
+ "actualizado": "2026-12-25T15:16-06:00",
  "temas": [
   {
    "id": "cremas",
@@ -9,13 +9,7 @@
      "titulo": "Mirá el ranking de los 10 goleadores del año en todo el fútbol argentino",
      "medio": "BHInfo",
      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEJqb2NVZDhEajdlSGVHT2hpcEs5R0lrREZqLWhJelJSQ0NBT3FVTERIMWJORUJyMzNJNkxmbTVrRUZ5TGwxMmFMQlNKT2Jqc0xhT2pfdVRuWlZnb2x5UnphV1lMQW9LRmxmSW05bW9GNlpwbmozNi05YktTaGJCcDBrSjJrOHpmOFJnWUFEQlU0NEtJOWJoRG1JUUZiOF92d0NibklWMklsbldWdDlaTWdhNHBTbGNGZ0I0Tmd3?oc=5",
-     "fecha": "2026-12-25T11:12-06:00"
-    },
-    {
-     "titulo": "Agustín Castillo",
-     "medio": "Transfermarkt",
-     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCXzNwdzFOam5lck1yVk90UGZZYWRPbDF5WmR1OTBjRWVUTlJJd3NkRVdkYjV3R3J1VEdLR1VBakNfN2VrQ09ZSVdSUTdXR1dxOVJ4X0tXUmhySGdJRnlGazl4MUFJR21idEIzd2xwb1ZmRWVqUmc?oc=5",
-     "fecha": "2026-12-25T01:34-06:00"
+     "fecha": "2026-12-25T11:14-06:00"
     },
     {
      "titulo": "Este fue el regalo de Navidad de Comunicaciones para su afición",
@@ -48,10 +42,16 @@
      "fecha": "2026-12-24T14:47-06:00"
     },
     {
-     "titulo": "Comunicaciones FC vs Aurora - Liga Nacional de Guatemala",
+     "titulo": "Comunicaciones FC vs Antigua GFC - Liga Nacional de Guatemala",
      "medio": "OneFootball",
-     "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fLV9Id3VETjNWMHVJUVBIX1ltVzdKbk1haWJZQXlrSW43X1Z0ZElOTnRzdndHUjkwaXd4ODNfSWFxTVJXanBrSURSdEl6Y2NFRDhaTQ?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92a3NydFB1ZEQyN293UnV3RDhJS0ZBUmJWdVZhNWJUX1oxa0ZCc2RRTGd2dWN3MjZlRzhxa2NOSVp5Sm9jSFVTcGJ4OHZ4Sk94d2xuYw?oc=5",
      "fecha": "2026-12-24T14:47-06:00"
+    },
+    {
+     "titulo": "OFICIAL | Se define el futuro de Yonatan Pozuelos",
+     "medio": "Guatefutbol.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQam12QThQNHdPLWJwTU1ueUYwaW9HLXpEa1JoTjVyUjlrZHloeWpwRFJfUjRBOTBlN1d2dDB6TEMyZlI2bkwzUHZrVXBTQzB4REpuVElMVV9Jcmhscnl1UHM5N0ZwNHpyWkktQ3pyd1Y4UnhsbDNWWnNTN3FaZlJUNGVfejBpcE9qbW1r?oc=5",
+     "fecha": "2026-12-24T11:25-06:00"
     }
    ]
   },
@@ -60,10 +60,22 @@
    "nombre": "Liga Nacional",
    "notas": [
     {
-     "titulo": "Muere el velocista sudafricano Clarence Munyai",
+     "titulo": "Javier López despeja las dudas y confirma su futuro como DT de Motagua",
+     "medio": "www.laprensa.hn",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjZQakJoMWxzeDRScTFISnhaUVplWVIxa0hUNHJ6YWMxQnpqeXJBcExpTklqYUYzSkNwQ1dDenNQSFRqN1o4ZXAxMXRQNXJHZW93cFRMN3NsUWlwWHBNTW1Kc0lIUGdCTHpfY3lvWHpuT2EwVVhLTWhfTjZLbHViR1JvY0ZwNGhXNkFibk1LcXJnbDNNaXQwaHIyMXlQcmZndDVFRW0yc09XQWZWdHl6OGVJRQ?oc=5",
+     "fecha": "2026-12-25T13:53-06:00"
+    },
+    {
+     "titulo": "El luto invade el futbol de Guatemala en Navidad",
+     "medio": "Guatefutbol.com",
+     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnlPWjRtMzJOMHdmQU82a3ZwVVBuRjRUbnA2bVU2QWpmQzdMaXRYNGRycVpVMnJwNmlxT2Q0M0hmVHNyZzFwbTlqVlN0RllITlBsQUhJS2FKbi1tTVJYRE9UeHJ5VXM0NS1Mb0VwX3A3ZzlqbmNjX3owN1ZaN09kQnhXSm9wV1RTVk5VNQ?oc=5",
+     "fecha": "2026-12-25T12:00-06:00"
+    },
+    {
+     "titulo": "¡Insólito! Jugador brasileño cambia foto navideña familiar por crítica al color",
      "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3RncmhETlp0OGtPMzdoSldWVGl6bmNXeUphajBRbk16QmhWSFoycXlEMGxhejV3amx6U2tJbWpLSTdsakRjTjJrVHVjWElNM2JWUk1YY3V1b192cmk2MElacEotTmxaWXpXTDk3M0VDX3p5X1FSMDdqckJ5ZE54d3RTdjBydVpUWER1NmZCdFQ0UTh3ZnNBcUJB?oc=5",
-     "fecha": "2026-12-25T09:26-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU1FoNjhaRkxDczdUVFhBRi1LQUtJYUJyQ2ZVaXUwckVWNlYxT2NCRlRpeDZiZ1pQVjR5dlNRQ2tqNk9SdFozTVBTWG5ERnFja1NGaWk3cENTSWNiOTR1V0JOb3ktbXBUc0VZblRXRHg0OER3M29Gb3BJc2p5VFdkTFhTT2dkZjA1WlZ1ZW8wVi1aWURlOHNXVmdRUFROeW9lUFM40gGrAUFVX3lxTE5GRlZVSzFEZnUwSlBWR2w0TkFtMDFOb08tb202M29VSk0yeGY2aktIS1d2UlA4V3FDVGVTaE8xUy1ZNVNYN0lNSlVXVVUtUjBiQTNZQ2drRGRZYThKc2laT2c3TlFBaDRkd3Y3a2pULWlJWUFQSVFCYnVrVlduZ2YxelhYeVlVQl84aXlyT1BqbmtIQWF6bFU0ZVc4aEJPZjBfdkVPZlhLcWcydw?oc=5",
+     "fecha": "2026-12-25T11:13-06:00"
     },
     {
      "titulo": "Premier League: el futbol recupera el “Boxing Day”",
@@ -90,22 +102,10 @@
      "fecha": "2026-12-24T13:04-06:00"
     },
     {
-     "titulo": "Javier López despeja rumores sobre Guatemala y confirma su futuro con Motagua",
-     "medio": "Deportes TVC",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWtrUlJHZ3ctVkpoekhIbjMzTlNKY05WbzA5cFI3MnhxUG5XeFVDOEJ3X2JWdWZpTXQwSlFDeXN6azRBOXdZUnJOdFRmb2lPZlRnVlFQYWxpa2pMVVlaSDNsbjBlMlBlUjhjM0FrX1VBMXllNzd6WlN3MEVCelNOaXZwTlFqZUJndGxtVzluRG1lMWItaTMzZVFySHhmTVhscTlmRlhLd0lMUlBHbW5WNkV0ZzRvS2pLdk9wT0dCWQ?oc=5",
-     "fecha": "2026-12-24T12:12-06:00"
-    },
-    {
      "titulo": "Buque hospital USNS Comfort zarpa este sábado de Miami: qué se sabe de su llegada a Guatemala",
      "medio": "CRN Noticias",
      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTFRYkY4R0I1V3FrU1NOY2lkTy1TTkI0WlU1OXJCQ0tUc1FEY3lVY18yVENBNnVuRWpGQnlZSWhMMnYyUWtsTjFVTnVWZmZseGZhZVVDVGloMU1DWnM4QjFqTEp4MmR1NTRKdGcxRnJNbzRIRngwSF9jZXMzMnhtOTBR?oc=5",
      "fecha": "2026-12-24T12:00-06:00"
-    },
-    {
-     "titulo": "Guastatoya vs. Aurora (20 de Feb., 2027) Resultados en Vivo",
-     "medio": "ESPN México",
-     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZUVoUGhLUEZtR0xQVC1tRjFwYVhuQ0I5RUFaZjB3R3RkMG45T29JWVJ0TUUwOGpJb01UT1A2NW1KOU01THVqejdhMUFVN3VuS0pKWEtRVzZSUzdOdm9uM0lkSVFJcXgtS04wYmQ5cjJXMEVIdnpZcWgwQ0kxUGk1X0oxVjZVUk52Z1E?oc=5",
-     "fecha": "2026-12-24T11:53-06:00"
     }
    ]
   },
@@ -113,6 +113,12 @@
    "id": "seleccion",
    "nombre": "Selección",
    "notas": [
+    {
+     "titulo": "Guatemala y México se enfrentarán en enero: este será el primer partido de la Bicolor en 2027",
+     "medio": "La Hora",
+     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQTg5VTB1bGFhX0RpR3FDZUUxRlRLVks1LTU1NVNZRnJleVMzMXJMZGFObFlrRTVvNENKdkpSLUI2R0pHZHVPU2ZHbnNXalRUWERtRVk2aFBBTnNJdWxhREdjQ0tVbHdHVDYwZ3ZKQ1dsTWlldzNJajM5VThxRnB0Wk9MWlFWekNFWkJsa1JwYUlSbFgtbkdSSUJVek5VRkZScm81Y2R2ckxHdU9mRG9YT0VMbXNyRllZM1JsSXBQYVNib1l3ZzZTYjJXWUI2M0RBLWNINjJQbFBYRVhsZ2F1cjlBNjRjLXdObV9QNnc1VFR3SlVH?oc=5",
+     "fecha": "2026-12-25T07:00-06:00"
+    },
     {
      "titulo": "Video: Carlos “Pescadito” Ruiz envía un mensaje de Navidad a los guatemaltecos",
      "medio": "Prensa Libre",
@@ -144,6 +150,18 @@
    "nombre": "Concacaf",
    "notas": [
     {
+     "titulo": "Las fotos del festejo de Navidad de Messi: el particular detalle que sorprendió a sus seguidores",
+     "medio": "La Nueva Provincia",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRVpPcThjWWtMc0ZjMzVoZTVkclRnU1dDcEZkUGRnS3F0OURrNGM4aTEzbENXQU9aNUZJQjMtYm1nX0RfZXJaa2VpSlJMNERHS19LNTlweThpeG5VdDUwMmR4OV9sT05hcGNhb3BFNlpuZEhlLTVKME5JajlnZ0ROcklIeFVtd0VfT1pNbUZxRHBsOEFHWnozemJnZTltalBSZXNGS29rcTJ4dTUxcE55b3pKX2JMUmpzSnc5d2xtNnlzUWwxRFdYd243VHFiQWNoZDQ4YmYtOXlLb0ZRWDdrejRhYmZjUWc?oc=5",
+     "fecha": "2026-12-25T14:19-06:00"
+    },
+    {
+     "titulo": "Cartaginés vs. Alajuelense: ¿A qué hora y por cuál canal ver la final de vuelta del Apertura 2026?",
+     "medio": "La Teja",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0tuclY0cXhVNzd2bTB0VXpFaWpzbTAxQVdDYTh1ZE9pWE5lSlBwMDU3Nm1RTGNOUFpfRnBpR21MNl9adTdJODFKaTVneER5OElURGpGQTlWaTE3UU5sSFhERkYzUUdCdVZ0UU15bmJ2SDgyLUJSd19TNE4zNEZ2a19GWFAwVndPTVIyajBSaERrOEpEOTBnMThTSWwtSHFXOHIyZzBEcUk4OGRoQWQ4amI4N0ljSS0tcGxmVXFB?oc=5",
+     "fecha": "2026-12-25T13:53-06:00"
+    },
+    {
      "titulo": "Así fue el mensaje de Duilio Davino tras su salida del Tri",
      "medio": "TUDN",
      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM3RFNmcyeEdNR01MN2p6WlMxcTM3c3MyNVh3ZWtwOVR6akQ0dnh1OVNjTlFGS0FhMDdlOEYxN1IxbTgyeFdSX1JoMlFxOHpzY0NDVUVqRDVMR3RJdlZaUFVxN0tKTXRKbFJaSEtMVUhtZDVqYmd6TmRfSUotVGZzZkZ4Z3ZOYmg2Z3AzZExmU00xWjdEU3hLdkpGM29YVkE0LVU1NjJLdw?oc=5",
@@ -162,34 +180,22 @@
      "fecha": "2026-12-25T09:07-06:00"
     },
     {
+     "titulo": "Olimpia anuncia que Benguché sale del equipo y en Costa Rica lo colocan en el Alajuelense",
+     "medio": "Noticias 24/7",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnVwbmZLTFZzaEJqN2daaEFmWXltVVhPekZ6ZlpVeEFUWHRLamwxSjRWa1VZRkNUUHFyMjdRcUYwdVQtTHBNVnc0MVFNUndxY1A0Zm02b1R4Z1M0d1d6TkFqZWk5WFdaSjRNSXcxbnVnZHpybUF4Yi1nZjZxd2NGQkJ5WjVzRU03ckFvRVNLMzRRTkFBTUZaNGk3QWlvMzVuVXl4dGxpMVFVd1M3dmNjUzREVGw5R3hs?oc=5",
+     "fecha": "2026-12-25T08:41-06:00"
+    },
+    {
      "titulo": "Clausura 2027 de la Liga MX: los 10 fichajes y cambios de DT confirmados antes de enero",
      "medio": "NNC.MX",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmE5UDhVeVZ0eE5VaGNTUFB0bEQ3SVVTLVliTHVRVTcyaU5Ea0xkLUJBaU5aak42d1pRa1QwYnJlUTlFU2tzcTNhV3poLS11cTZaMWdyODhxazBXSWs4d2pLcENxMVRZYVJJUTFNVnI0eGdKaW1rN25GMF9MX0JyNG9kbEM3eHREcUV5V19ZWkFFUXJjSmhyUXNGMnU5bi1IRERJeTdIdnlINnZBNU1r?oc=5",
      "fecha": "2026-12-25T07:19-06:00"
     },
     {
-     "titulo": "Guatemala y México se enfrentarán en enero: este será el primer partido de la Bicolor en 2027",
-     "medio": "La Hora",
-     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQTg5VTB1bGFhX0RpR3FDZUUxRlRLVks1LTU1NVNZRnJleVMzMXJMZGFObFlrRTVvNENKdkpSLUI2R0pHZHVPU2ZHbnNXalRUWERtRVk2aFBBTnNJdWxhREdjQ0tVbHdHVDYwZ3ZKQ1dsTWlldzNJajM5VThxRnB0Wk9MWlFWekNFWkJsa1JwYUlSbFgtbkdSSUJVek5VRkZScm81Y2R2ckxHdU9mRG9YT0VMbXNyRllZM1JsSXBQYVNib1l3ZzZTYjJXWUI2M0RBLWNINjJQbFBYRVhsZ2F1cjlBNjRjLXdObV9QNnc1VFR3SlVH?oc=5",
-     "fecha": "2026-12-25T07:00-06:00"
-    },
-    {
-     "titulo": "Olimpia anuncia que Benguché sale del equipo y en Costa Rica lo colocan en el Alajuelense",
-     "medio": "Noticias 24/7",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnVwbmZLTFZzaEJqN2daaEFmWXltVVhPekZ6ZlpVeEFUWHRLamwxSjRWa1VZRkNUUHFyMjdRcUYwdVQtTHBNVnc0MVFNUndxY1A0Zm02b1R4Z1M0d1d6TkFqZWk5WFdaSjRNSXcxbnVnZHpybUF4Yi1nZjZxd2NGQkJ5WjVzRU03ckFvRVNLMzRRTkFBTUZaNGk3QWlvMzVuVXl4dGxpMVFVd1M3dmNjUzREVGw5R3hs?oc=5",
-     "fecha": "2026-12-25T06:32-06:00"
-    },
-    {
      "titulo": "Messi podría llegar a CDMX para enfrentar a Cruz Azul",
      "medio": "El Heraldo de San Luis Potosí.",
      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2RfbHVpcTUzRERkNTUyaWR4OGM3anVRNG1yZ1lFT2VCSno4eFduWTVIdEQwcDBzVWdJS1d1TWtOcVNiWkkzQUswcFdNcHNhN3pNZUc4RjhOXy1TUzI1QWk1WHQ5eGdUcGVVekIzbndwSUc2YUlWU0tzeXJLWFFFRzFtdnRMT1pnLUl3UjZfSENtMzluZl95WG44dmctQQ?oc=5",
      "fecha": "2026-12-24T23:37-06:00"
-    },
-    {
-     "titulo": "Henrique Simeone nació en Río, eligió a México y ya marcó un gol en la pretemporada de Tigres",
-     "medio": "El Futbolero México",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaG1QdDRDR2dCazF4SEwyUmVMNldjZXBUb2lnbTJpc282Z1dqQnZqeXo1VWdCQ012LXZSdHowNmlsZlJ1a05XQ1J5dnZHVE1sbkRmaWRtWl9RUDFFWklFaXRYTVBlbFdDNWNlcXBqWUV0MHpuRnBCTS11SHkyZy1XbzVjTjFkY19jRWU5M1pIemwyZm9RWjNnejd5QjJJNVp4bHFSOWpuZzZFbFV3bURsaThITG43MzV3VXZ6QUVXbUpsVGdyQ19ETGx3M0tDVmFUVHNia1RoVl91Yzh5?oc=5",
-     "fecha": "2026-12-24T20:58-06:00"
     }
    ]
   },
@@ -221,6 +227,12 @@
    "nombre": "Rumores y polémicas",
    "notas": [
     {
+     "titulo": "Javier López se pronuncia sobre su futuro en Motagua: ¿Será fichaje de club en Guatemala?",
+     "medio": "ElHeraldo.hn",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTkdCQmdoTU82ajk1TFdRU3VKTzMwdm45cXB5NUFLc3VUaXo5OTZSWFZ1MXZ1Ql9vMm1uQjc5UUlVMndwZEVSRVkwNktpRkU3NURRV0t0Tks5ekhoM1hNZTlldjZDUHBOc1g2cHNFNGxEOUZ0ZURZN0U5aGJLLWdrVmlTa1ZWSHRMQzA3dDA4a3VPOXFxbklWNDZ6U0tHMnFEbnQ2R181N2JkZw?oc=5",
+     "fecha": "2026-12-25T15:06-06:00"
+    },
+    {
      "titulo": "Última hora: Mercado de Fichajes y rumores del Leganés - Invierno 2026/27 - LaLiga",
      "medio": "FútbolFantasy",
      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVBvaFQ5VC1UV2NjMVd6dm50ZG1zQXNOMkRNWG0tMFFSVHVLN0JkZ2VGXzV5LWpUZDZfWjR6VTJuS3RxTDJwZ3pVM2paZGhLNDhhc25vU200Z2NEdk82cWV1Q19naGhpaVVjOGZPbVZpY3ZQaTBZTlhLLVo4REZyRTdHSDV5V3dqT1Zj?oc=5",
@@ -245,22 +257,16 @@
      "fecha": "2026-12-24T12:15-06:00"
     },
     {
-     "titulo": "OFICIAL | Se define el futuro de Yonatan Pozuelos",
-     "medio": "Guatefutbol.com",
-     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQam12QThQNHdPLWJwTU1ueUYwaW9HLXpEa1JoTjVyUjlrZHloeWpwRFJfUjRBOTBlN1d2dDB6TEMyZlI2bkwzUHZrVXBTQzB4REpuVElMVV9Jcmhscnl1UHM5N0ZwNHpyWkktQ3pyd1Y4UnhsbDNWWnNTN3FaZlJUNGVfejBpcE9qbW1r?oc=5",
-     "fecha": "2026-12-24T11:25-06:00"
-    },
-    {
      "titulo": "Comunicaciones anuncia a Yonatan Pozuelos como refuerzo para el Clausura 2027",
      "medio": "Prensa Libre",
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWJ2MDFaOWxJQlpZVVg0c1hiQjY2aTFqcjk2SF82UmxlVTFkQmt4N2xrd0pmS09iVElmSlUwaHdVUzJoWTZXNGtnNHkxMnlNWmF0cHlRVlJqQlpTb25CbmwteTc4SXI4eGE4Uk1uZmhrRHIwMHIwckI0VmVFeHJHR25XTHRmNnB1YkZSRmFXTElmWExrY3p2QU9zbnRzSzU5Ym1lZkM3dDZUNHlfS0t0RGU5SGRybGQ0cGx3cHJEdUt4d3cxUDdtQUUzWlFKeDhXYmpaZEtqSQ?oc=5",
      "fecha": "2026-12-24T11:07-06:00"
     },
     {
-     "titulo": "🔴🔵 Wilder Cartagena fue oficializado como primer refuerzo de Alianza Lima para 2027. El volante peruano iniciará su tercer ciclo en Matute tras finalizar su etapa en Orlando City.",
-     "medio": "Facebook",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS0tEM1BETEpVYVg3STZfbkduZG5TckNyYzJhcTRQRU8yZThDY2VIdzRqRXBkTUtxR004NDlJeTMyQnV2aFM1QVJpOEhfalhuRzUtdWxIanY5ZEVnTlZOb243NC1GS0JBSmxOYjB4SHkwVVpXb0NTUWxyck91QzhLaDQyUjRVMVE4NTRkUXNnOFlzREdTUERKa2hkVXJSLVM1V2p1RFowejdPSVRxcG1WSnNkazdHQzFkOXhHMElUTHQ1c3A3TXpPekRVMDdORWpHa3lnbXdxSUxpbXkxV0E?oc=5",
-     "fecha": "2026-12-24T04:15-06:00"
+     "titulo": "Cobreloa presenta a su primer fichaje",
+     "medio": "AS Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaXFIcTdvNDdIN1NCWGNqc0htc3hXZlpjR09rVmZpQ3BCZkpNVVNpZFF0cDZXX3dUWEZVZTZNakw3X25JTHZXeGo2Q3JEeGFyTHlZbFZUdVlGTGRkamFkbW9KckQ4b05lbWJDWHZ4VUl0ZXhNQ2Zrby1nY3BocWJWMDR30gGWAUFVX3lxTE5MTXgzZW52SFRmcnZOSnNvTUJrNjMyOTBoR2E0em5CWmtBd2VQRWRCMEVxbzlMbkRWQ3RMZEp0Vi10Z3ppbjY1YXNQZkRTTlk2Rm9qRmJkS21sQVAwT2ltM2FSOHY0dkJNY01jV2hYQW81dmJkMHNTdXVJMGVoTmJfZlcwRXVvalFiNlhtczNOanZ5Rzc5dw?oc=5",
+     "fecha": "2026-12-23T18:14-06:00"
     },
     {
      "titulo": "Kevin López no sigue en Antigua de Guatemala",
@@ -275,52 +281,52 @@
    "nombre": "Boxeo, UFC y WWE",
    "notas": [
     {
-     "titulo": "¡Esa no me la sabía! Stone Cold Steve Austin sorprende a los aficionados en Navidad",
-     "medio": "Récord",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRThlang5SDdzZzM4VmY5d2hjXy1JLWctQTBpNzd6eS0yTkkxV2F6aVZwT1l2S0tTZ0d1U01lRkVXSHlFaUNtcWZsWmY2ZEVlVFdNSXgtbXN2aV82dUlBdzhzRUV6Ny1EbFJlNnpKb0s5Nk4wX3F6Y0xaZmpsNFJUVjlKQmgzMmFBbk1UT0RxRUpESFlPNGZIOTVsNTJ6cDFwTGtwZnRFc3MyblVpYW13YlVGMWJSYjQ?oc=5",
-     "fecha": "2026-12-25T11:49-06:00"
-    },
-    {
-     "titulo": "¡The Ruler ha vuelto! Oba Femi regresa a WWE el 11 de enero en Raw",
-     "medio": "Récord",
-     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcm5qSDN4SWZoTUs4SnFNWWVJaUNNZklZVGRwa0Rybzg2S0dEUWgxVFRDR0t6ODAzTm45dW5rNFJzZERUd1R6M0FvRGVydkZzQ0pSc0tUS0dpSmw0MlRTSzZkQTdKMnM1dFMzNV9xRW95LUV4VE9FWmprcDJvSkRqTnVHaTZZdzNzY1NCenZ1SWxuRFhOT0E?oc=5",
-     "fecha": "2026-12-25T11:14-06:00"
-    },
-    {
-     "titulo": "WWE anuncia cuándo regresará Oba Femi a Monday Night Raw",
+     "titulo": "Michael Morales cuestiona a Islam Makhachev por UFC 336",
      "medio": "AhoraMismo.com",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYk91aURLT0pzTjJIZTVmQ1ZWb2NUMWdZSlVXbUNVbzZrNl9SbmhPZVpza3FpNVJBcGNneVZUM2lZRHoxV09PNUFGWkk0S25fYkF4Skd1OUl3UDF1NDhmTUpIdU5Oaml1M0pqVW96ZXB6c2hPejUxbmFpM2JfSzJrUDlXSXRId29xZnM3WGRDRzdLMmhJTDd4TUI5M09yUGJjTFZSREN3?oc=5",
-     "fecha": "2026-12-25T11:12-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3pCSmFvNGtNU0pEUmU4UWJEZFhUN2l1TEpiVUpJeE5yeC1BNG9YNHRyYzNMd3RKcXE1SzQzWExFMUxSMk0zcHRyX1ViRVkyYk5rNmpHU3VGSFdHN19qMV9GU21rWFB2V2h4ZHBUUGFhT2Q5aWREY05jeVJuNHJrMTJZQWZ3bnQ2MUtVTk1EWU0zVXVDZjR3?oc=5",
+     "fecha": "2026-12-25T14:26-06:00"
     },
     {
-     "titulo": "AEW y WWE se pelearán por ‘los terrenos’ mexicanos en 2027",
-     "medio": "Récord",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOamdFUE4xMHBwcXp0Uk1pblM4MWVfbHhETWZXRVlzNE45amFkYUJRWV9ISHNya2hlQnVkQjVyZnBNbTF1UzcwXzdnX0E3cTliXzI0b2h6YjlhcWhnX2FNRXJyc0FONVpydUZtajdCZmlpNEZKWnA2RkJ1Y3kxSGFHS05lQjBzcEZMZk5kMWNLaHExcFZfMkxDVFJNMA?oc=5",
-     "fecha": "2026-12-25T10:49-06:00"
+     "titulo": "Vaso Bakočević pierde ante Chokheli en el evento ALF 1",
+     "medio": "KarloBag.eu",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWZCZzRjdVEzOGMtSVpZdl9EYjUyek81SHFkbjZHNmFrNDl3TnZqUkcyaXhvcVVJcnQyeWZBelYtOVhtOExReEQ4VlEzZGtIV0hhc3B0YWtvWWV4TkJYQ0k3ODFyckVsclFVMmIwWlA5WTFxNUw1bmRMa2h0UTU5dlhlUF9MbVFTUy15WWNaaWlEODF6cmtLSGYwNF91Mm5QTmVEaFlfeExKdllzWlJDdlpn?oc=5",
+     "fecha": "2026-12-25T14:07-06:00"
     },
     {
-     "titulo": "La Hiedra no aparecerá en la televisión de WWE: Reporte",
-     "medio": "PRWrestling",
-     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWG95eEpRNTZ4ZlJiSFRicVhtcHZKLVlyckFfdXllUTc2MVN6R1hqR0FRTDdyX3NpUThZUkNEbUo2bTJfOTNyTndRV2N5SjVuOERIU1JmaE1lZ0Z2bGl4MkxyRFplUXNvTDNtVldSeGhNcVFISVZETG85QkVGZ1E5Tm9oeHQxclJTa3FyOTg5MnhYMzNZVVc0bXB2STB5dmQ3amx3eXAya0tFelJjcmtQekkzZ1dTaldxTjQzUHdrWHRUMzNsczJEd3o4WmxnSVJXcmk5T1NGbWNadVdjUm56RmY1b0thcnlqRWJLR3VhRGMtRm5z?oc=5",
-     "fecha": "2026-12-25T09:51-06:00"
+     "titulo": "Khabib Nurmagomedov desmiente los rumores sobre su divorcio",
+     "medio": "KarloBag.eu",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODVBOUstNklvLUVsNmZpby1MUlZtbnZsVTRaSTRXN3BZOVk1N3JSZ2QwTGpkOFoySUpkS05CYVRkZlB5VFpRVG1ZRUpZdWFCYjZSdTRoYnZpZVFLSUNpMDlxdGJvZ3NPUXA5SGU4ZktjZEt6S3ZaTDAwWElMMGJyT2pOSEZQWDkxV1h6NUhtQjBWWnNDbGtmcWFkdTZubG56cWZodVo1MFFFTzc4OFp4Mk1kZUw4UFNZZ0lF?oc=5",
+     "fecha": "2026-12-25T14:05-06:00"
     },
     {
-     "titulo": "A Óscar de la Hoya no le gustó su regalo de Navidad y lo botó a la basura: era un cinturón de Zuffa",
-     "medio": "Izquierdazo",
-     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEJ6TERsUUVaT1c1bVJGdnBoUzQtaENVbUhSallVRDYtMTFRTEZua0VjRVU0TEE4LVBMVElmYUEzMXpGb1lBUjVPNWRLdW1uaUUzRTdCcTVlT3Z5QW1kTEY1UnQ2WHhDMFBCNThObmpJYkRsUmRaNmllaVVaSlZVdlJPeHRsUQ?oc=5",
-     "fecha": "2026-12-25T09:51-06:00"
+     "titulo": "Daniel Cormier, entusiasmado por ver a Makhachev en RAF",
+     "medio": "AhoraMismo.com",
+     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXBtM1RTNjRQNHc5bTZ0RzZzRlhweV8xbVRVTk5sUWtfeElSZTdNd3EzTEVVWFMtRlBRMHY5NlJIcHRPbFEyRzJOb2otNzcwNUFsVTFYVEEyYUJtQ0NldC1veEFzUTZ2VmFBRXpUd01IQlViS3pJMVpPZ3RUNVhMbXdoSGU2LU81YXdXS0hmZzVOUl90RlE?oc=5",
+     "fecha": "2026-12-25T13:35-06:00"
     },
     {
-     "titulo": "Revelan la razón de la desaparición de Jade Cargill de WWE tras su inesperada derrota ante Stephanie Vaquer",
-     "medio": "PRWrestling",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZGZTNjdiX2duczN4emcwTF9qaGg5QzJMcll1M1VQeXhld1I5NnczZUFYQW11cFNFZnJ6ZXhxZlhvU2dxSFFESi1idjk4RnB1SFpSSVU3WGpJb0RWbWhRQzg0RFNsejlaR1ZJWlFvM09QSXZHeERURmgyaUZFNWx4QjVjUEtkV3lSUHR6S3B0eERKZ1pPTUxvaHJEZGk2SEllV2twOXBJOUpGOHlXLS1VcTlfeUZkU0JHV0JYekdmenUtTFFlSVRuX1dPNm1YU21PYkRaWkxn?oc=5",
-     "fecha": "2026-12-25T09:47-06:00"
+     "titulo": "Jake Paul habla tras el nocaut ante Cedric Doumbe",
+     "medio": "AhoraMismo.com",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX294VWpQUzczNW9uX1dHMXJKNlVxOERHSzE1TjFQRGFhXzZyeTBjeUVwNHVHU3I5anBWV29yVE93UXNhUFFPMzQ4Rkxvc05tMWdRZXd1dG1jNldKMC1GakhlNE82aGw5Wmd4di1EUXJNdVMyVUdzQXVDN3o2UXhBa1l2T3paX3JOU2xZcVZ0OA?oc=5",
+     "fecha": "2026-12-25T13:24-06:00"
     },
     {
-     "titulo": "¿Cuáles y cuándo serán los grandes eventos de lucha libre en 2027?",
-     "medio": "Récord",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdE5sbGNTb3BRRmxSU2RHLW8wc0tJSGxMS0xoVlhBamNDTnJpcDVxSE9WZEFYYXB3eHA0Z29DdTNkN2pqbFZZMmNPeExOMFRrM2JZeDUtMlNocEw5dFlJUmVvUFFfaFgxM0g0TEV1aWdPUXpWc2JsRktKS0FMNUprX3A1TllpLUF3TkRjTF95V0s0Z2NzbUItS0pTR1NTZGMycHMyejB1MmFNZG03VVVuWkptRWFpVGo2dHc?oc=5",
-     "fecha": "2026-12-25T09:31-06:00"
+     "titulo": "Boxeo mexicano en 2027: Canelo, Pitbull Cruz y otros seis campeones mundiales que defenderán sus títulos",
+     "medio": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbnAwcmlrTWVfblJIRU11NDR4Ty1QYWNVakJsY0Q1SFh2aXIwY2NDbXZrbWVMaEZnbnd4NWl1eTRnTm15WkdOY05GRUF5c0RtaUJIamh2ODAzMHpkUm05VHg1VkJ4WUwwSmR1YmQ1c0pBeDBkcjVxTUxGbVk4VkUxMXBnMGU3RVNiSER1eEhFa2JpUTQ3STBWc2h1WnNnYTR0UVMzTEZxbWZoRGN4ZkNucURjOWZuZ3BLNjNpT0laT1JUTFpaZy05VEo5RzVuMEZQUUNxemlSYmp1OXAwdVI2R2xQZ1JvaHZJc1HSAYQCQVVfeXFMT2hHQ2dtTXAzd084VU9KNXRacDJ1NFdCMDhQckxfbkRIUjhHbjN6Q0dyb3NGRjJMM3ZNbnNsOUFtMjlLN3BDQW5CeXNHT3l4NEZNMDNHTU9RUVdDenBVUjV5aFVpWTkwaVdtVndxVTlIUHRXZVhJOW9yU2I3dHkzR1lyUUZfNTJNYy0ySDBFWVVOWUhzLWFvM01kSnhLOEtZNDlSaFQxWDFHYTFobi1SeDFBS1Jiam44VjBfNUtrSkpaSmZYVzhTSzBpcndveEVWWXlJUU95YnkweTZVeC16YV9YYVhEMkNzUmd0X3RKQm9zT0NQeHNtdDNUSmwydUk4bXR2Nm4?oc=5",
+     "fecha": "2026-12-25T13:14-06:00"
+    },
+    {
+     "titulo": "¿Qué prepara John Cena? WWE anuncia una sorpresa y adelanta el regreso de Oba Femi",
+     "medio": "Mediotiempo",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHZFaFhiUUZNM3lRTDBRMTlVdHBwUTYyN1ZBX2phTlkyVTZwRHkzVlNMOFZrQzlJTkYzQks4ckRwQ01NMndNSlY2dEpwZ2pyakpNLV9UQVFWeFZqTldkUm5BTWRKZ3U1SnMxOE03NXpBNHRkU0prUEdhQ0hCd0ZmMkdiUGptclJTZXo3WXFmRVZiYjhraUloSVI5N0EyUDhxV1NqdV80Y09UMWlU0gGsAUFVX3lxTE1ocVdhN1NVN1M5QnZCQS12cDVKX1l4amZwdHlIV2NfczItYm9rbVlZbUhydjkzQlVfTFpYakZuakZDRS1Wb245T1BkSXpuUTBlM1dla25hd0IwOEhyMkl1eHFScVdHU0ladkRHbURGWm44dkVtWUo0cFFkcjJxa3BnMmZ2WVRwWnBqN1V5TWRPTFJCbVN0dWZYS2JoQ2RKWWw4YjVDbDFZbXgtcGY?oc=5",
+     "fecha": "2026-12-25T12:33-06:00"
+    },
+    {
+     "titulo": "¡ESTÁN DE REGRESO! John Cena y Oba Femi encabezan una noche especial rumbo al Royal Rumble 2027",
+     "medio": "Azteca Bajío",
+     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWWRHRTBIR1NxdjBBMks5TTREN2ZlemtJeXhTREN1a21Lck9qaTVCXzVxdUQ0eVAtQ2lPTUY2dXdEREN0cFRvbkh3UVptNFZjV2pDa0tTMS0zNG5KbzE1MWRnb3UwdzEzWHJhcDNjcXdVdzBrTjI4bWo4SHNLUlVFbzB2M01ZUEE2Q01wVVV2X3BJTTRmbmx1cVIyOTBMalM4Z1FIZk9raEx3Q2k4QW5CZS1mRGpDa0NGQ1hpdWM2cGJrRWdyaHFGLWdHSDFFNURYQWd2XzVlbEVDZkIweFdKdFNjUG5kNi1KZktILWxwcGtKWkV4bmtUNFBNcw?oc=5",
+     "fecha": "2026-12-25T12:16-06:00"
     }
    ]
   }
