@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-26T23:28-06:00",
+ "actualizado": "2026-12-27T11:29-06:00",
  "temas": [
   {
    "id": "cremas",
    "nombre": "Comunicaciones",
    "notas": [
+    {
+     "titulo": "Implementan nuevos controles de acceso vehicular en el Aeropuerto Mundo Maya",
+     "medio": "Emisoras Unidas",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVppbktHY3cwTU9kVFlnYXZHM1hXdnp0VlBKYXJNVzBtOG9acTJjQ2NkZXpIX3NpdkNHT0tETi0tNkxVcVFZRWlNZ3VnOWtfZTJGRVRiQ3pqbU50OGtNMlJ6Q1ZNSWdoeUZ2MERyU0o2TWN6aFMzZkpHR1lVRDkzQVJrdS1KdVJHaEJTR1FseF95LWxOTGN1Zmd2RnE?oc=5",
+     "fecha": "2026-12-27T11:21-06:00"
+    },
+    {
+     "titulo": "Mensaje de Salvador Estrada causa polémica en redes sociales",
+     "medio": "Emisoras Unidas",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcnl6Wk9HREQ1X19XdGczWFJsWGlsQTduZ0YybW4zTC03MWwzOHpUQjJfZXVGek5oYTRqZGF1YnA0Vlpab3FocnJvOGtrMVdRTXhVMnZuSWczdlNvcHFuNTRLTk14N2NCUkc5NXo5SUlhcGpNelhWMWh0aGZxNDZlSENKSnh4WHlNR3RWZXZMbGZMUTJSUV9MZEVWbmtTeEFETERlYkJwS1htWWhh0gG0AUFVX3lxTE5xMlE0ZVZHOGdhc2lYRWN1MW9LWEJWaV92RU9QSDVMejNlRktfUDNGbXpzTklVVFNIblB6TG93c1ExRk83Rk16ay1IYUpfQ3U3OXJLLVRZTTgwUVlpSWZaQTA1dURkcFZwdjRmMkZWV1NIbjNkR2Z3eUJ0TUowM0hkYXkzXzJfSTVhVGZrbm85dFhxMmhoOGtwRkhBX2NqNEpzV0Y4cWplWkFVbjh6M1F2N1RrUg?oc=5",
+     "fecha": "2026-12-27T10:53-06:00"
+    },
     {
      "titulo": "Liga Nacional: así se han reforzado los equipos de cara al Clausura 2027",
      "medio": "Prensa Libre",
@@ -40,18 +52,6 @@
      "medio": "ESPN Venezuela",
      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ZrWDA0enZoQUNCcjF2VEhicFgyazhkUFJDX1FmZ3U1STRnYkstRDI2bGdkUUZRSDhvWFVpTmdQVXNpQlM4RHotRE9qbGtWTGVUTUdwWTg3ODRpNy0tbFZqMFFrakJNMGtSbnN6dnBtWnQzQ1ktSzNieHdzVlVKTHR0VVJZS3Uwb21n?oc=5",
      "fecha": "2026-12-26T02:33-06:00"
-    },
-    {
-     "titulo": "Comunicaciones ficha a Jafet Soriano para el Clausura 2027",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbmxCXzZEWWZaTG01MGhPQUNQckVORDFySWRLVHdFUUt0NGVUSzlJRlZDeVhKZ3VmYkxTUWtqeVE4VjNqRFAxM1BXaHA4dmRCYUhpRkg4dDZJaFpMUXlrN2tPeHh4eEo1Ul9ELWRDRmxXT0NaT2FmMmNfTTZhV240dUtDYVM0ZmRBUzcxWkFKOVFTWWg4dkxoN1VIS3dqOHd5TnBrWlNibmd1TlBjYUlXZlhMX05JaVRpOUc1TXZ3?oc=5",
-     "fecha": "2026-12-25T14:15-06:00"
-    },
-    {
-     "titulo": "Mirá el ranking de los 10 goleadores del año en todo el fútbol argentino",
-     "medio": "BHInfo",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEJqb2NVZDhEajdlSGVHT2hpcEs5R0lrREZqLWhJelJSQ0NBT3FVTERIMWJORUJyMzNJNkxmbTVrRUZ5TGwxMmFMQlNKT2Jqc0xhT2pfdVRuWlZnb2x5UnphV1lMQW9LRmxmSW05bW9GNlpwbmozNi05YktTaGJCcDBrSjJrOHpmOFJnWUFEQlU0NEtJOWJoRG1JUUZiOF92d0NibklWMklsbldWdDlaTWdhNHBTbGNGZ0I0Tmd3?oc=5",
-     "fecha": "2026-12-25T11:19-06:00"
     }
    ]
   },
@@ -59,6 +59,24 @@
    "id": "liga",
    "nombre": "Liga Nacional",
    "notas": [
+    {
+     "titulo": "Ángel Tejeda regresaría a la Liga Nacional a firmar con sorpresivo club",
+     "medio": "Deportes TVC",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMjMxYzAxMjJEMDYzUGVZbTh6SzRpbzVxa3lUQVpzbkNjQzBiTnVxTnVDUXZuMEYtQkttc0d3dnVOZE03Um5nWmJWV1RmSG9WcVNhbE9lOGVGSjVOZExnOHUwaS1LdTZaSU15N0VDT3VvTy1Bd3NmMmd3MWdaa2hlTmoxU0NwUVRLMHc1RTlNM0ljaHVDVUpKa1V4dzkxVnRwazdGclhSb2JJQzk3aWF0bFYtSkdVNWhacFlpOEg1cUU0MUpIMGUyajE1WVR2RmEyQmpybnZhZEQ?oc=5",
+     "fecha": "2026-12-27T09:16-06:00"
+    },
+    {
+     "titulo": "Amarini Villatoro lleva al Cartaginés a la Gran Final en Costa Rica",
+     "medio": "Emisoras Unidas",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVRfSVFDLWYzUWNfNi1jeGdUeXdQc2VlY0FpVW9GajFyOWNHZTBGRzhYVS1xcUpVb3J6U3dic0hKbUhMWldnS0xQaExFbFFzMHpaY2VYMVdkSzM2YmNUR29pMnVsRDJkdUYybWl6QUtPU2ZfWVB5d1BFeExkMHc5TWtNc0l1MW10c0lYdWtONHBLbkpQaVA5Nm5OLTRoOGQtMUlR?oc=5",
+     "fecha": "2026-12-27T08:25-06:00"
+    },
+    {
+     "titulo": "Sanarate Calendario Liga Nacional de Guatemala 2026-27",
+     "medio": "ESPN Panamá",
+     "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RM0UzSWp5c3A3dDhBYWFVcHpPSVJEUVRxaHdtX3FpVHBSbW9hR1hpNDRvWWRLWG56SHpXdFVFOVI4Z0I4VnVDNUdXb1R4djRweXEwMnUwRm5MRG84TGpEbTRpN0xtbV9uWFRlcDhKZmpmMjBhR2k2VA?oc=5",
+     "fecha": "2026-12-27T00:35-06:00"
+    },
     {
      "titulo": "¿Dónde ver Cartaginés vs. LDA Alajuelense por final de Torneo Apertura 2026 de Liga Promerica?",
      "medio": "El Comercio Perú",
@@ -88,90 +106,65 @@
      "medio": "Emisoras Unidas",
      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHJITGtUSWJlY09tZnVqdUdFbEtZN083ZnhVU1A1YV9yQjl6ejRnNmxkUFdsNXBvQ19vbU9IbDVuSXNrbXFXUFMtWkE2bjBoOEROT1BrTWNmWUNRTDZYckVSc2lXcERjTG1Dd3NOejFlbTdzWGJFblpnbVdDTXpwZFBTTXR6LThyV2xndmF4azdDYWNZTjcxeEJrNkgxbnpCRzNxcVNwNGlOZw?oc=5",
      "fecha": "2026-12-26T15:37-06:00"
-    },
-    {
-     "titulo": "Jonathan Rougier define el club donde jugará el Clausura 2027",
-     "medio": "Deportes TVC",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUU1Cd29TRng2c1ZNU2ozdXp4eVBFRG5ZTFlOUVNfbzhIbHl5M3RBeWp4NTg1V1hHR0xfbVRYRWZIV2ZLRTZPcmtqcDBpV3RocGZKWDFYXzkwN1RYUGNDWDJvX3UteFZocDVEa0VxX2RLODYyUDQzaGE5Wl9TWU9CRXFPbWhndVRyVTMyd0IyaXdINW93U3BiaXljdzZ2R1FKd3NSaVJhNFY2THJUb19CalNRUkIwdw?oc=5",
-     "fecha": "2026-12-26T13:09-06:00"
-    },
-    {
-     "titulo": "¡De Vuelta A Casa! Municipal Anuncia A Su Nuevo Director Técnico",
-     "medio": "La Red 106.1 FM",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeU81UzhGUWNrRzVxRkI0ZWdqaWQtcVBYam11dlV2ZkVNSmJYWGRxXzRJbjJRUEU1VTlpSTY3MGVrSk1vM0JacVhkb3UtU000cDJMRGFjYTZVZWFpYTFOOXMyTGx2ZWZEZ0xWZU1zVUo3eVVKbExkMGdwUGozS1c4Snd4bTctX1V3NU1UQTE3M0xHdUZHSl85U2NR?oc=5",
-     "fecha": "2026-12-26T11:26-06:00"
-    },
-    {
-     "titulo": "El técnico más exitoso de la Antigua dirigirá a Municipal",
-     "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEdCdW96clFDalQtZjhFdjZaNXRDb19HLVQ1UXlROEd6cnhNMWJyUjlEeDBObHF6ZlJoNl9mYy1uSmNrOUJkQmhqaTlHWms5YzdrNnBNUUh5Zy14ZmlIWW1CS2tVTUpvNm51OEs1ZmxOVVJzODYyN3Ewb3VIQ1BvTGhaZGtwRUxwX0p4M0Q3VHlzOGpYU2ZvNEtnONIBowFBVV95cUxNSkVaN2MwOWxNQkhLem9CQUU0bjNyTVh1dS13SVhqbUk5OVQtcG9sUmNGTktJRjEzYmtNUE5iLWQtU1dXVlU4dE1UbWhINlNYRXJ5RWVIV3l0OWp1VUVKemNVOHpLQmpMbElRUW5wSGFGdnZGTGxrOWFmYmxpbXRXRC1BbDVUZ3BLOGVBRnpFWThUdUJJdld0eHY0UnlKTUtRb2JZ?oc=5",
-     "fecha": "2026-12-26T08:49-06:00"
     }
    ]
   },
   {
    "id": "seleccion",
    "nombre": "Selección",
-   "notas": [
-    {
-     "titulo": "Guatemala y México se enfrentarán en enero: este será el primer partido de la Bicolor en 2027",
-     "medio": "La Hora",
-     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQTg5VTB1bGFhX0RpR3FDZUUxRlRLVks1LTU1NVNZRnJleVMzMXJMZGFObFlrRTVvNENKdkpSLUI2R0pHZHVPU2ZHbnNXalRUWERtRVk2aFBBTnNJdWxhREdjQ0tVbHdHVDYwZ3ZKQ1dsTWlldzNJajM5VThxRnB0Wk9MWlFWekNFWkJsa1JwYUlSbFgtbkdSSUJVek5VRkZScm81Y2R2ckxHdU9mRG9YT0VMbXNyRllZM1JsSXBQYVNib1l3ZzZTYjJXWUI2M0RBLWNINjJQbFBYRVhsZ2F1cjlBNjRjLXdObV9QNnc1VFR3SlVH?oc=5",
-     "fecha": "2026-12-25T07:00-06:00"
-    }
-   ]
+   "notas": []
   },
   {
    "id": "concacaf",
    "nombre": "Concacaf",
    "notas": [
     {
-     "titulo": "Liga MX podría volver a la Copa Libertadores en 2028: la fecha clave",
+     "titulo": "Cartaginés golea a Alajuelense y disputará la Gran Final ante Saprissa",
+     "medio": "El Mundo CR",
+     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTdmbC15UGpCaGFIWG42OHo2MGtpR1dhd0YxcDJhYTg0WHo3OGdNR0tYUDdXOUVRWno5M2llcEJIS0ZFOE5GN0JZTE1uejd0dFIwTDdqQzhsU2ZxSEJjZkV4eGJUcE1yc01JbmlYUVlmLXAwSDlPQ2VJLTRZSzlYaFZwZENRTk5STGQ0R1A4SnM5Z3RhSGxMN1NmOHRVeWFy?oc=5",
+     "fecha": "2026-12-27T10:17-06:00"
+    },
+    {
+     "titulo": "¡BIENVENIDO A RAYADOS, JULIÁN ARAUJO!",
+     "medio": "Rayados",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWlZjMmF6RlpNMnBlc1FxUG5hRWlCaWRCYzFJS0IySk1VVEZqVFhheHhhd0F1cnJYcF96N25fR2ZtcFVXM1pBUlM2T1ZlN3czWldZUmI0SWhCck5tdzVlYVktWGNWZkYzc1ZRc2txc1pRQWgwdjFKYWV4RUJldVJMZ1VB?oc=5",
+     "fecha": "2026-12-27T10:02-06:00"
+    },
+    {
+     "titulo": "¿México de regreso a Copa Libertadores? CONCACAF abre la puerta para un posible regreso de la Liga MX a CONMEBOL en 2028",
+     "medio": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUlE3RVBIdzQxa0l1dXNKVnRTOHdPUkhYSTVRbnZYQ1N5Nzlmb0lmZHNIWjlqSHlvWHpCdHZsWVRkT2tMUEtfMG9rM1docHV3NXFKdFI4QWktRWd3RFVGazhkOEVzVmkxUHBzaFlkbVJCQTk2Z3lTTlNJSWYxaFlwZkFHVEtqb2Z5M3JHZU9GTS0xc3hMU0NLTVc1ZGNWRi1mS2YzMEZ4NXZSekdhX3dxM2NPRGVBczVUX1IyalA1cEtTOTV0TVhVZW5JX1pPR25JR01NN19Tc3lrVWttU2FHczNQeUs3VWVFMVk1RThJQkdmdlRzT3NNamwyX0RfaXfSAZoCQVVfeXFMTW5LQzVJZVF6ZnNvTkpway1TSG1sUmRwUGt2ODYtNGxTUVN4dDVNTGJod0VJR0J4NUlUWVVDSlk0aVBPUG05S1N3WlhLRGZZYTc1SGF6SEllVUdoem4ySFJTbTZYblZvaTBKQ1lHVC1oZVZJSkJJVW44Qjl2bGxteVFhMVJRU0NYUHU0VjE1LWdUWWxDTHBOa19MUHdOeDFfaU5OMF9kekFvZ2hlWXBOYnZCeEc0ZjlTcUNXNWFlcjI1UlMxWEo1NVVUOHM2bHhkMzJHNVdDTUpzMU9qZnhOSkd6MFZDRHQ0VkVtaXNWTWl3U2lDZUlXT0FTVXBTNkdkQWdWVWtKdGl0M0dIV2FkY1RmU1BZbG5MZ2N3?oc=5",
+     "fecha": "2026-12-27T08:38-06:00"
+    },
+    {
+     "titulo": "La Liga MX podría volver a la Libertadores en 2028",
+     "medio": "Dosis Futbolera",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX1o3aGZFbVdvdno5Q2JOYm9kaGZlUXV5SGZ1OXFOREh3NzVkdDNMbE1oeVZGX2lvMFd2U2dwaTY4eGtqYXl6RUphblRTc05Za0hWMjZ6M3FkWFNUUWpvRU5vM3ZuNVNCMDgxdklSa0JxVW16S3h6bFhibk0tUmszVXJRTTNNLThUd3h6ZTNuNHVLQ2xu?oc=5",
+     "fecha": "2026-12-27T08:27-06:00"
+    },
+    {
+     "titulo": "América: cuánto tiempo lleva sin conquistar la Concachampions",
      "medio": "365Scores",
-     "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qUndPOUg4bGZBLUFNSFBOS1pBSlpLdkdrRXV3ay1WMEJvbGFHSEdOdGwza3BfUGJuUGVzRnpSbUxHdXJFVWwwbFhWN0ZWV0tHazc0RmVSX2xzR19uSzFLaV9TZ01JV1hjMFpPclk1ZFBsM1k?oc=5",
-     "fecha": "2026-12-26T21:32-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdUdQUjZ2aW4yLUdtaUE0a1Z4dmRnRTBuM1QyUUdkazE4TXhUd2U1Tl9UenVoMTIzcmJjWFdxTGZKcm42NF9HYW1aOU9EUjUwZS03X2tRbTZ0bW0tU2duVmh4QUw1cmltTXRBQUw0allJeC1NV2tpN1BrcVZ3QWxFWA?oc=5",
+     "fecha": "2026-12-27T07:08-06:00"
     },
     {
-     "titulo": "Pumas anuncia a Alexis Peña como nuevo refuerzo para el Clausura 2027",
-     "medio": "La Jornada",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWTdQZkwxUTZERlNfNUVRaHBUdlRGV1F1SjlyWWY1R1haMnJ3Z1NDNnNnaVJ5aHVtaDV4WGNFdlp0YWpYX1kzcFJPU0lXVlg2ZDM1eTRhSDVYcXZyNlZWeWI3QWYweEw4RktWS0JpQ21lcGR3Qm1QS1B3dURqeXNSZlh5Y3FIMGs1Y1cyZloyMjBaSE5KcXpWeEhNNV9jc1hNODdfejh1aXBnSjdMcjNaaXdtZUtRQUI0NFZPYXNkeV9LdnBGZGJ1LUVLVVF6TDQwSGxreGxEamJCNllIaFFIMzlXblRSeWpmZExB?oc=5",
-     "fecha": "2026-12-26T18:24-06:00"
+     "titulo": "Winner Match 7 vs Winner Match 8",
+     "medio": "TUDN",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFpwU3V3VWRZZ1p3TFlQTmoxdFFOZThmU3I3MUlKcW1RM3RjNlQ2S3VvNVBITHNVcTBCb2p6YzdwX2xCYzJLN3lBOEZRaC1mV21jbHVLbnFfNzRZQzNZOENHNEFLSTVNa3VwUnJheUI0QV81Q2RpUDg3NDhyem1NbDgySXh1RDRuWjNkWTNoUmI5TEt6STRUZDhfZFZSeGJuOGU1TE03dXRlTEdxLV9Cb090VVQ4RmxH?oc=5",
+     "fecha": "2026-12-27T04:57-06:00"
     },
     {
-     "titulo": "Se estaría cocinando el regreso de la Liga MX a la Libertadores",
-     "medio": "La Opinión",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmlWeU9fY0Flbi1BVm9YM3VzdlpzbGhYREVsZlAzUFl0UTVLQmdEU3pqaWROTVM4Sm04RDVkMm1lWE9TUXpJQ2FWU1NSVndlRHlDT0psRFhpMzBhYXg1Z3I0bmJnSWdJZ2hyN2kwclg0Mm5lMTdvNkZjX3JLa2NsMzBBOHA2QUUtejNzYnVrOHJ6T1FwXzM4VWJNNkRhUQ?oc=5",
-     "fecha": "2026-12-26T18:03-06:00"
+     "titulo": "Rayados viaja a Cancún para intensificar su pretemporada",
+     "medio": "La Prensa de Reynosa",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWC14aFNnNWtKeDl6VGhRRk1FUFBwQkF2N1ktS3NqeFhvc1R6MlVmSlpKSzNNNGdwOFBLTERXU3ZnTEE5WlBVUS1Rc3o2OHVEdXBwbVpac2ZBN2RVM3R2dWVkY1FZcHJjMzVodUZXZDBQZGFtejRyUDRZemxScXJaQ2xsTHF6X2g0OEc0NExYUVhBdkhSYm00V0R1NWRMNnBhVGpPRzNQeUJrNTJJcUhzSjhrWHIyTEh1WVdqaThn?oc=5",
+     "fecha": "2026-12-27T03:29-06:00"
     },
     {
-     "titulo": "Ronaldo Cisneros, ex de Chivas, se ilusiona con enfrentar al América en Concachampions",
-     "medio": "Récord",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1oxTjVWMTJUQjZtV3VYRjlPVm1DdUlGcGJOUXpmc3RaU0E4VTA5eXJwbEhRTEpveGdsenZvVFlNbExOVC1jTkttUzl3bzdmXzJYVlNXS1pBQ1BPY1g5ZVplb1dHTS1zUzhXektITS1HeXBiU3VJcVN1MFVCQU5LQjBZdlNuSUlPM0pFU2JHRmpFeF9MVWJUS2ZCSVo2ODJhZUpzRm1RT2dEcXg5?oc=5",
-     "fecha": "2026-12-26T17:39-06:00"
-    },
-    {
-     "titulo": "Chivas superó al América en Concacaf, pero una marca de asistencia frenó su cierre",
-     "medio": "Somos Chivas",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNblJrMWtjdTlPelduZm1ZNG1VVXJTRzJ4Zm50UEtwYjh3UXNPdm9YM2ZJSUoyelJGejBkMEQ3R2JITXVQclFnU3QxY1lUbXhUUFNyZFRVdmFlY2Jnc0tTZ0Z5bUZ0Y0Uxa3JaNWNCaTFOczVnWm1QeDc5UWxVQ0ZKU1YwLW9reTEwRjhjLVVRczJpVnFDOUQ2WWdtY1RsWXY2NDlNU3JVN3luZVNFYWViZmxxUnJ6dHNPVktOM2I2TUdXbHJ2SmtEX2x1RDR2NXRIVzh2TmRScGhnUQ?oc=5",
-     "fecha": "2026-12-26T17:27-06:00"
-    },
-    {
-     "titulo": "Reporte: Liga Mx y MLS apuntarían a jugar en la Copa Libertadores en 2028",
-     "medio": "El Dictamen",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaml3UUgtSThuUjlfcWhNQmZWYWE4Y3I2enpQeWJhaVlwbUp1bjhQRzZaYlJxdHdrSWVVR3BpWU9yeEJ5eksweW5HSjItcjE3N2stLUpNVkt4ME1HaWpXVnRWMjdKQWdPb2NacTlMT2VqNV9SMnlyVVpoejBWTUQ3MlFnTTh6ZjM0RXFBbEQzc2VodnVuM0JmR292UFpPcW96?oc=5",
-     "fecha": "2026-12-26T17:24-06:00"
-    },
-    {
-     "titulo": "Alajuelense vs Cartaginés: quién tiene ventaja en caso de empate en la final del Apertura 2026",
-     "medio": "365Scores",
-     "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16Mkc1cW1PdTc2UTkzOHNqbnVFM1p2VzltTDdzaEk0Nms1STlfNVIxSXU1UG1ZWTU1SjZiRzlVbzFMd2d0NU1lMnhRWlluUXBoR0dZTC05a3hDZW5GTXVib0lMOThVOERFbzRRQk5UbmdfOUZWT01ZeVVONDFidkk?oc=5",
-     "fecha": "2026-12-26T17:02-06:00"
-    },
-    {
-     "titulo": "México regresa a los Juegos Olímpicos y presume un 2026 de títulos con sus selecciones menores",
-     "medio": "Sports Illustrated",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOTQ0SWUxWS1QVXZYUElHWm0yMW8ySldZU0dOaDI0RWU4YWZIRHVMT3ZiOUx1emo0ODhQQm41RkRsRW9SMEl4dlhBdlpRN0M5X2Y1WmNMX3c2OGUtVUlMSk1JSnczdXljMlpHR016LVBYQXpVdFRJWlEtcGUyS1hyN1hjd09BUE1vY1VlR0dITVpUZ3Jjalhoc0M2TU40LVBLU25vRXBmM2tIYzg5X1dISnJzdzFnQ0Z5dHI0MVNHYWM?oc=5",
-     "fecha": "2026-12-26T17:00-06:00"
+     "titulo": "La Concacaf confirma fechas y horarios para el esperado debut de Lionel Messi y el Inter Miami en la Concachampions 2027",
+     "medio": "Tribuna.com",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT1IxMEJTZVhmZFlTbTYtMWxKVmlEeFZ3S25uWllrTko2bWEwMkFXdy1UZGZYMnh5VnYwLUF1OVplZThSWVNaaXFXRU1UdW43dDBEeFB3Q2NpdlVaV2RTYlZtUXFFemI0UUpmbG1RMDEzT3pnY1h4allDQ0ZrZExkTXVwMzhjV3FEOUlsUzlsd1hhQndpN1RoSEg0el9rTy1ZTnZTMDZnWlRCMVozMXQxdmFuajBwVm5UNjBvNGRlUXRuWU1vWnJN0gHMAUFVX3lxTE1BUVNycmN0RVhqc2tfeGY2Q2dNTHVUaG1jVU1wQ0VzbERSMEhSeFZrYUp6dzJoUWxXSDdpODhUWkRZRW0tVjQ1bmZXMU1acWMwUnZ3ZHhqaHByU0p2dnlsUEtoVzM3VFRpTEVvNUhSXzZzeUk2QmY2WlJOcElpUXowR0dHNjhvRHlzMndZMzJRYUotSGFIRlhTUTdVUkVSZWhlQjVtb2ZZdkRWM25KNVdENVAxaTNCMEQwVjltcUlPRFNVRlBfMml4RFB1bg?oc=5",
+     "fecha": "2026-12-26T23:50-06:00"
     }
    ]
   },
@@ -179,6 +172,12 @@
    "id": "estadios",
    "nombre": "Estadios",
    "notas": [
+    {
+     "titulo": "Guatemala lleva 30 años sin guerra interna ¿Qué país dejaron los Acuerdos de Paz?",
+     "medio": "Prensa Libre",
+     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGd4dXU3dExaRWtXekhiTXhTRXFjVnVtZFpyM3FsYmIxcHRQN2taX195Mkwta1Buc1ByZFVmR2dDZzZFeXNxMlNVRTRMa3NkOFoyRjlSd21BY2tBTTNtWnU1NUdoWDBwUDZjUEg4QlgxSkFEc2NPaVc4SFhvT25RWWIzZ2FIM3dyaU5zdg?oc=5",
+     "fecha": "2026-12-27T05:00-06:00"
+    },
     {
      "titulo": "¿El Estadio Doroteo Guamuch Flores reabrirá en 2027? Lo que se sabe del proyecto que está en manos del PNUD",
      "medio": "La Hora",
@@ -202,6 +201,12 @@
    "id": "rumores",
    "nombre": "Rumores y polémicas",
    "notas": [
+    {
+     "titulo": "El nuevo refuerzo de Suchitepéquez llega desde Estados Unidos",
+     "medio": "Guatefutbol.com",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUFBSnFRV2duQlRDVU5SbDNZbU5QS3ltU0lJOUM0Y0dkUG1GY1dOa3RFcDdyZ3piUkdtenBFQzM4T0VLYzNvM0gwMmFIMUhSTWgwLVY0YTJlYVFoZUN2SmRMSTJGenBvWUI1UHRKMmJ1bEZnMWFjTWRBSi1TUHZ2SEdfdnJDMXpHczVSaFpialg0MkFzVGFXR25qTkRndw?oc=5",
+     "fecha": "2026-12-27T09:23-06:00"
+    },
     {
      "titulo": "Fichajes Alianza Lima: altas, bajas, renovaciones y rumores para la Liga1 2027",
      "medio": "RPP Noticias",
@@ -243,12 +248,6 @@
      "medio": "Emisoras Unidas",
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcU5QRmFnWkpnUmpWYmt2c3JpUVVNem1fZFhsc29Hajk5RlZKVUtVMUxvQTVmWDFFY0dTMEk5QXZ0ZElwZGw2S3NQLWFVVnY3U1RRcm5XQWExLTI5eS1CdUtiNGl5Wm1EdnpXMWJBbXBHNFRiMXZGVE5vdGFKbmhWalhQT3RzcXpuSERDS1JDM0s3cmM2TU1jaWJ5dnRoOGo30gGoAUFVX3lxTE1rYjREUzNSOXNzTW5fYzFYZURtblo1WFpZSjh6VHdjT2E4d2w2TVdTbEJ3b1Bkb1F1Y2pIM2FxRy1KM3g1Q0xXekRHNUNBS3ZiRXdEOW94NGxtZnc4NVdlN0cteEhEYXFDQ0VxSlpCY1dqU0EwR2NZYlNJX3FOcWI3ZkNzQk9vYXp4ZTFZNWsxY2x5X0VpelMtSGdwQWVKTm1oNFlfXzBPUw?oc=5",
      "fecha": "2026-12-25T15:23-06:00"
-    },
-    {
-     "titulo": "Javier López se pronuncia sobre su futuro en Motagua: ¿Será fichaje de club en Guatemala?",
-     "medio": "ElHeraldo.hn",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTkdCQmdoTU82ajk1TFdRU3VKTzMwdm45cXB5NUFLc3VUaXo5OTZSWFZ1MXZ1Ql9vMm1uQjc5UUlVMndwZEVSRVkwNktpRkU3NURRV0t0Tks5ekhoM1hNZTlldjZDUHBOc1g2cHNFNGxEOUZ0ZURZN0U5aGJLLWdrVmlTa1ZWSHRMQzA3dDA4a3VPOXFxbklWNDZ6U0tHMnFEbnQ2R181N2JkZw?oc=5",
-     "fecha": "2026-12-25T15:06-06:00"
     }
    ]
   },
@@ -257,52 +256,52 @@
    "nombre": "Boxeo, UFC y WWE",
    "notas": [
     {
-     "titulo": "Leyenda de la UFC explica cómo destronar a Islam Makhachev",
+     "titulo": "¿Es Josh Briggs el misterioso enmascarado de AAA en NXT?",
      "medio": "AhoraMismo.com",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdnFwd2xQVHFtamVseF9jMlYzWG1qUmNEZWdLTGxjcWtaSHl6MnBDZ0lIU2Vqb3dxdXRYUlpXY0JJbnJQWnF5akVZcEJwai1yX2o0bWNmbUdKVm5ycDlkMzhRUkFZSHNaQjBtd0t5ZVR3YVUzZWtsclFGUkZuSVBVUlBPNWRtNGYyZVFXeVBXTlhXeVJJbk4tTWt1dw?oc=5",
-     "fecha": "2026-12-26T23:01-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTFhTV9HWWI5Q0pKZlBlYmY0X2JnRktKUy04YkJlWE1IZnBQMjZHQ3hWSGRhWWJtbWFrUmdQdS1EeVBmSnpmSEdOeFA2cnNjSDBkMEtKeDVSRUN5UnpiNkN2czM4YThJUEVEand4eVlDUVJKVmxxZFNicWczako2MGlyVlBCOURrcXY1RjlTOGpaSF96blVLNFl6cFZLdzhXVU1r?oc=5",
+     "fecha": "2026-12-27T11:18-06:00"
     },
     {
-     "titulo": "Rey Mysterio se despide del Madison Square Garden en su gira del retiro",
-     "medio": "Diario AS",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY19za3pmVkduTXo2M1BOSXhZMFJ6WXNzTFl4YU9GSk9xb3E2bzBnOHhXeklZX3RTRGdEOGM0ZGhjUW85VTNNY3FqdU80ZDhSVVNPUi1IMzJsdjZQZy1uWTgtYjBYZDFJMW9ZRmFjUk9FdElpNExaOEhhVl9UN1c5UGZSNmNUd1ozYkVGeVdNUWtDVWk4RTNqdVM3cWJrZGFuS0F3RDJyemdKM0RiWU1wRNIBxAFBVV95cUxOOWdxLU5aUE5zSE5jSVctOWxkTlUxTFdOYW5kc0ljblAtclF5T01Ya0d5S3dqT0hBblBhQ2xzYWtRdjZGci1fdXBVTFNGUnBDOHpyRFJ1YUdEZERzS3BZNURYTFl4N2JRNWdpaXNzTzg0b0RNODRyTm1EVy05bGdzc3RYTFFsM0tUdlU0WERDbktSVWhiTVEwVlhwbFlfTWlWd2xETWxsWDZSQk1xWmlYdjNZcE56WWVoS0JWZV9tSVNRb1lM?oc=5",
-     "fecha": "2026-12-26T22:32-06:00"
-    },
-    {
-     "titulo": "¿Quiénes son los luchadores a seguir en 2027? Estos son algunos nombres a seguir",
+     "titulo": "VIDEO: Cody Rhodes sufre una aparatosa caída en el houseshow de WWE en el Madison Square Garden",
      "medio": "Récord",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaU1lWENrT0Z3TVZEcHA0Ti1SQlpEN1NBUms3ZEdIeDhUelJtWmhIY3pDcVpPR2N2Y00wSmNKcmFfWld2SzlQYU5DZmRMZnNTYi1nandlZjRiZDA3ak1mTVZneVdQblJZZWxNb1JWTE9ENHlRY09xcGNMY3ZLOW1La2tyRk1QT0pTMTRWby1EN250QQ?oc=5",
-     "fecha": "2026-12-26T22:25-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmkyQzNjeUdBdTFJOGFrbWZHb2RQcHYxODB2WUp3QlJ3Ym5xTmM3VUtuVGtsby1TRUVKRDN4Q1BOaVhWaE9LcmNTXy1ja3JIZktTT01mdTR1T0YxNUlxYk5xcThvdHAyRlNxd214c3o1NzFhYUJORHh1bm9KbEtOREhhNDRVZHpMU1B3X3BiQm5KZmthdlNCNUVKRndjQXA2ekZUT2dGMkM?oc=5",
+     "fecha": "2026-12-27T10:55-06:00"
     },
     {
-     "titulo": "Hrgović sobre Usyk: defensa, nocauts y espectáculo",
-     "medio": "KarloBag.eu",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGxtdG1ncGZuMEFYa09OTi1uXzNhbmdxNUV0ZnFNc0p5SFVlQ3RkNlFKX1ltTTg5RTJCMFZpYTZmcjJRNUZnY3Y3WUxPQktVc1QycUtGYTBJVXI5Z2E5RjcwdlU5bmk1d3VmU2hENXZFNk4tNm1FenNIaGVHanY3a1E1eDVlYW5qbDUybzY5OVRIYURzRkpoQnllSlZsS0hUSUlibGlRSWhUcDgtYmd3eGhfRWZCUkxteUE?oc=5",
-     "fecha": "2026-12-26T21:25-06:00"
+     "titulo": "Interpretó a una luchadora de WWE en una película y hoy forma parte de los Avengers de Marvel",
+     "medio": "Mediotiempo",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1JfYzBGdEdrUDJxaFJHaE9rLTZhcFNzZG43Q0FXbXBkZ1J6Vnh5cExnTlZGTmZWR3R1UExySTN3aHZJandsOTNiLWxOVGg4V3NuaUZrT1llN1ZNZDFJWV9nLWdQRktmc3VaQmVwSFVub0J3OF9wQ3FBZXZIcm11Tk9fenRGLXAxR0R1ZWV6NnhRRFdpc2dEMHpyWUJXeDA5ODljWNIBpAFBVV95cUxPdHE4V0JFUnFnMnkyRzk1MEtNcUNxWXZqSmlOdmoxd0ZMcHJYSXRXN2ZicW8tbm9OQVdUb09nT0FpZDZ4SkpqQWZoNWt5aU5LUWEyS1FyUE9mVjRTeS00VnlQVjUtanF2VFpzZXJXbHhvb1hxcDFqVVNkcWw5SVg2am45cmtTYlhnaGt2a1BPTTd2VFY0RjUtN0FEMVhxVm9mc2pRZg?oc=5",
+     "fecha": "2026-12-27T10:40-06:00"
     },
     {
-     "titulo": "Watch: AAA Guerra de Titanes: December 26, 2026",
+     "titulo": "Brittney Palmer bebe leche navideña en lencería transparente",
+     "medio": "Daily Beirut",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkZlYmd5VHByMWtnckY3MHQ3UXFpdnRxT1ZyWUVzNlJjblBMWndObG1rR1pWSXBjMHUtaWIyRHAwUzU0cWFXY3NFaTgzYVRuLTZYQlFQYzRvbXM1Tzl4ZEdIUjdhMUkxUXJpVzhIYnBjM2lmS3VuWXQ2cmVDRkRJa25JWTN2NDBJVnFpMml4dHRCM3pxUVh1NnA4TnJmbWYzcXdhenBiMUJ5YUVoZmE5M2s2NA?oc=5",
+     "fecha": "2026-12-27T10:31-06:00"
+    },
+    {
+     "titulo": "WWE: Los momentos más impactantes que marcaron el 2026",
+     "medio": "Récord",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1IxYjMwaVR0RWViSlQ5Qkd0S0NqMFpYRl9pVlY2NnJxcGVnRURrWmJuaThmZkNQRTRfNHdRUlhKTWJ3enlqZjljQXNWU19KUXNnQTJiSWVWQW1hVjBsN1lSSHQwYmtyQWZsOC1ZWUk0ZlZEbndMU3JfSEoyVVBoVXkzTlM4MUpwTmtfYmhQQ1NENEZ5RmlMUWxMQ0dWREQ1Wmc?oc=5",
+     "fecha": "2026-12-27T10:25-06:00"
+    },
+    {
+     "titulo": "WWE borra de Netflix un ensayo emitido por error en Raw",
+     "medio": "AhoraMismo.com",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGVxNzgxVDFQSjVSUWNxUXI4eTBURzRtcnA2ZVY2QW1PT2xxQVQ2ZFRjV2RfTjVDc0NjY3pUVGhhOVYtajdieS0wNTI4SGNqdVlfZ1lJejFLOWRYUjQ3OUVqZU40SUgxRlVxVWFZV0VJaGtPVUstaXdaSmhmLUFQR2NGYTFiVFpPSTV0SzAyelY3cXgzMEM4ZHRZYXV1WGxiZnNRWA?oc=5",
+     "fecha": "2026-12-27T10:23-06:00"
+    },
+    {
+     "titulo": "Excampeones de WWE se retiran a sus 32 años juntos tras ganar su última lucha",
+     "medio": "PRWrestling",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEpTZDQ2OFoxTUNnZ0R6Z1dER0JmbTFQajFZSU9RdDBBUkpGYkVXSzBjTVkyLXRHWmJqbVo1eWJKalhfeklqSzJqNld5dnZDMW9zbl9qLWY4Sy1EWHFrV2VUVVNQMmRrZFF0cXR1OHhvbERhcUFlcGlIaXJwSVhxQzlwRWpIWlhhaU1iaXA3dnA0MURIU0E5RkZfT0VWbEtVQ3BacENBazRDclJqVmc?oc=5",
+     "fecha": "2026-12-27T10:14-06:00"
+    },
+    {
+     "titulo": "NJPW New Japan Cup 2027 Dates Announced",
      "medio": "Fightful",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOckM3bjBCN003ZlJnX0FuZFhGeU51M0xyUHZwYjV3amxDTlpYUUFlRUdOSU9Dc2VQN242MEttX3hkOU54eEJ2TjV3OWFFVVFyYjBWRUN1d3U1X05lTTVpc3FDaXFycHR1MWljNElvT3BHUTNGVE9xbEVKb0ZNN2hQakxPLVY5WjA?oc=5",
-     "fecha": "2026-12-26T19:30-06:00"
-    },
-    {
-     "titulo": "Luchadoras de WWE arremeten contra luchadora liberada tras sus polémicas declaraciones",
-     "medio": "PRWrestling",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTi1SdDZJVVRMWGUyeFhTbUdVQmI5MzlFTEJaU2xEZTJuVnJiaUpyRUhpa3lqYnM5bzVEdk51dVhqNnFUeHlsbVRNS1lKRTlvMTZtaWNPS3NzMndrenkzdm4yc2hDeGhjWUlCNVU0dl91N0pRNWkzMzI5MnFuYndqUTFtd3Iwdy1hc1hscktWUlY1blVGTzdBQTJNS0ZaRnUxT294NTJBYkw5VkxORzROWU9OTEh4Rkp4UVE?oc=5",
-     "fecha": "2026-12-26T18:49-06:00"
-    },
-    {
-     "titulo": "Estrella de WWE termina el año con 31 victorias y ninguna derrota desde su debut en el ring",
-     "medio": "PRWrestling",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUE3aXdmbUx1RXZJMFhHZ1VtSnEtNEFEZWxiQklaSGlaVFBNWl8zQTR3M3ZuUUltOVBKMm1aeml6bElxdUdOWnhFaVFGTVEzNEVpQkQxX21qbDYtazBKQUIxQkpHRF92ckRhUVFKVWN0dmh2YzNqYnhtNld2c2YyWktMRktIc0c5R3RvVzJtSl82amR5a21SQ2gxeGlvNjV1eW5fcWVjZUU0a2hVaERYZVVUTjNVODdVaFBSMGd2MWs?oc=5",
-     "fecha": "2026-12-26T18:39-06:00"
-    },
-    {
-     "titulo": "Calendario UFC y MMA 2026: veladas, fechas, horarios, canal, TV y dónde ver online las peleas confirmadas",
-     "medio": "DAZN",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRDZwZHJBbktWS1FNWEptVWJDeU9pVGRwWmhOQXJ0VkxXakZFMUhHR0JOMkdIT2txTXZTUGNYbnVEMTREYzVtcmdHNDY0MWhwX1Q4QTFoalpFOWNWX0lycTJWaGUtZ3ozN0RCeTl6NWp4MFlMc3lmdl9TeFl5SkNKNUFTcjNfbW1ZaTAwN3VkNnVOX3hoMEdXTnMyOGlaYlI2RHJfQ0dVYmtrTG5FeXprZFpqZXo1U3Y0UVd3UDEyUkRtVldrVmFFSThfRklfejlW?oc=5",
-     "fecha": "2026-12-26T18:28-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSVcwM0sxdGcwaW4wek1ReVdJc0pSQmVDX0xMY3VkMUZBc0xFRXpoUzJzbEZ4LUd4bklmbXRRMk5sSkFITHVGeEtVX3ZpbUpwVTc1UzNBeXZCQ0NtUEF4N0EwRFJmMjBDNmM3RGszdDZfN2wwaVB3bi1ZQlJRUU9RcA?oc=5",
+     "fecha": "2026-12-27T10:06-06:00"
     }
    ]
   }
