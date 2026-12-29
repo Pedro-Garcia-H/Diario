@@ -1,15 +1,7 @@
 {
- "actualizado": "2026-12-28T15:40-06:00",
+ "actualizado": "2026-12-29T13:03-06:00",
  "avisos": [],
- "eventos": [
-  {
-   "titulo": "Asuetos y feriados del 2027 en Guatemala: estas son las fechas de descanso y los fines de semana largos del año",
-   "enlace": "https://www.prensalibre.com/vida/asuetos-y-feriados-del-2027-en-guatemala-estas-son-las-fechas-de-descanso-y-los-fines-de-semana-largos-del-ano/",
-   "medio": "Prensa Libre",
-   "resumen": "El calendario de asuetos del 2027 en Guatemala incluye fines de semana largos, descansos trasladados y fechas clave para organizar vacaciones y actividades durante el año.",
-   "fecha": "2026-12-26T14:57:16-06:00"
-  }
- ],
+ "eventos": [],
  "cartelera": {
   "cine": "Cinestar Pradera Vistares",
   "url": "https://www.cinestar.com.gt/pradera-vistares/home/",
@@ -19,12 +11,12 @@
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/avengers-doomsday/"
    },
    {
-    "titulo": "EBENEZER",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/ebenezer/"
-   },
-   {
     "titulo": "DUNE: PARTE 3",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/dune-parte-3-2/"
+   },
+   {
+    "titulo": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG Y JAKARTA LIVE VIEWING",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/bts-world-tour-arirang-in-buenos-aires-live-viewing/"
    },
    {
     "titulo": "Angry Birds 3: La película",
