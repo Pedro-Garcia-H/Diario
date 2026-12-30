@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-29T13:03-06:00",
- "avisos": [],
+ "actualizado": "2026-12-30T12:41-06:00",
+ "avisos": [
+  {
+   "titulo": "Dramática erupción del volcán de Fuego en 2018",
+   "enlace": "https://www.prensalibre.com/opinion/columnasdiarias/dramatica-erupcion-del-volcan-de-fuego-en-2018/",
+   "medio": "Prensa Libre",
+   "resumen": "La Cicig queda fuera de Guatemala.",
+   "fecha": "2026-12-30T00:02:00-06:00"
+  }
+ ],
  "eventos": [],
  "cartelera": {
   "cine": "Cinestar Pradera Vistares",
@@ -13,10 +21,6 @@
    {
     "titulo": "DUNE: PARTE 3",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/dune-parte-3-2/"
-   },
-   {
-    "titulo": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG Y JAKARTA LIVE VIEWING",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/bts-world-tour-arirang-in-buenos-aires-live-viewing/"
    },
    {
     "titulo": "Angry Birds 3: La película",
@@ -85,6 +89,10 @@
    {
     "titulo": "Maestros del crimen",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/maestros-del-crimen/"
+   },
+   {
+    "titulo": "Not Alone",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/not-alone/"
    }
   ]
  }
