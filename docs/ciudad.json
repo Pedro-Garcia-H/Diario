@@ -1,15 +1,51 @@
 {
- "actualizado": "2026-12-30T12:41-06:00",
+ "actualizado": "2026-12-31T12:58-06:00",
  "avisos": [
   {
-   "titulo": "Dramática erupción del volcán de Fuego en 2018",
-   "enlace": "https://www.prensalibre.com/opinion/columnasdiarias/dramatica-erupcion-del-volcan-de-fuego-en-2018/",
-   "medio": "Prensa Libre",
-   "resumen": "La Cicig queda fuera de Guatemala.",
-   "fecha": "2026-12-30T00:02:00-06:00"
+   "titulo": "VIDEO. Extraño objeto luminoso sorprende durante erupción del Volcán de Fuego",
+   "enlace": "https://www.publinews.gt/tendencias/2026/12/30/video-extrano-objeto-luminoso-sorprende-durante-erupcion-del-volcan-de-fuego/",
+   "medio": "Publinews",
+   "resumen": "Las imágenes se han hecho virales en las últimas horas.",
+   "fecha": "2026-12-30T12:18:24-06:00"
+  },
+  {
+   "titulo": "El destello que cruzó el cielo hacia el volcán de Fuego durante una erupción en Guatemala",
+   "enlace": "https://www.infobae.com/guatemala/2026/12/30/el-destello-que-cruzo-el-cielo-hacia-el-volcan-de-fuego-durante-una-erupcion-en-guatemala/",
+   "medio": "Infobae",
+   "resumen": "La transmisión de Afar TV registró el fenómeno a las 3:06 de la madrugada del 30 de diciembre, pero las autoridades científicas no confirmaron que fuera un meteorito ni que…",
+   "fecha": "2026-12-30T16:58:04-06:00"
   }
  ],
- "eventos": [],
+ "eventos": [
+  {
+   "titulo": "Conciertos en Guatemala 2027: la lista de los espectáculos más esperados del año",
+   "enlace": "https://www.publinews.gt/espectaculos/2026/12/31/conciertos-en-guatemala-2027-la-lista-de-los-espectaculos-mas-esperados-del-ano/",
+   "medio": "Publinews",
+   "resumen": "Desde el regreso triunfal de Shakira hasta el cierre urbano con Don Omar, la agenda musical de 2027 promete noches inolvidables en distintos escenarios del",
+   "fecha": "2026-12-31T06:04:56-06:00"
+  },
+  {
+   "titulo": "Capturan a guardias del SP por caso de reo que habría salido de la cárcel Los Jocotes, en Zacapa, para ir a una feria",
+   "enlace": "https://www.prensalibre.com/guatemala/justicia/capturan-a-guardias-del-sp-por-caso-de-reo-que-habria-salido-de-la-carcel-los-jocotes-en-zacapa-para-ir-a-una-feria-breaking/",
+   "medio": "Prensa Libre",
+   "resumen": "La Fiscalía señala a dos guardias penitenciarios por cooperación en la evasión y a otros cinco por un posible incumplimiento de deberes en el caso de la prisión Los Jocotes.",
+   "fecha": "2026-12-30T14:30:11-06:00"
+  },
+  {
+   "titulo": "Conciertos en Guatemala: Shakira, La Adictiva y Apocalyptica, entre las presentaciones de enero de 2027",
+   "enlace": "https://www.prensalibre.com/vida/escenario/conciertos-en-guatemala-shakira-la-adictiva-y-apocalyptica-entre-las-presentaciones-de-enero-de-2027/",
+   "medio": "Prensa Libre",
+   "resumen": "Enero traerá los primeros conciertos del año, con presentaciones de Shakira, Dominic Miller y Apocalyptica, quienes se reunirán con sus fanáticos.",
+   "fecha": "2026-12-30T14:21:42-06:00"
+  },
+  {
+   "titulo": "Ocho capturados por la salida ilegal de un reo a la Feria de Chiquimula",
+   "enlace": "https://www.publinews.gt/noticias/2026/12/30/ocho-capturados-por-la-salida-ilegal-de-un-reo-a-la-feria-de-chiquimula/",
+   "medio": "Publinews",
+   "resumen": "El Ministerio de Gobernación y el Ministerio Público ejecutaron diligencias en el centro penitenciario de Los Jocotes",
+   "fecha": "2026-12-30T14:08:06-06:00"
+  }
+ ],
  "cartelera": {
   "cine": "Cinestar Pradera Vistares",
   "url": "https://www.cinestar.com.gt/pradera-vistares/home/",
