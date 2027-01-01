@@ -1,28 +1,21 @@
 {
- "actualizado": "2026-12-31T12:58-06:00",
+ "actualizado": "2027-01-01T13:00-06:00",
  "avisos": [
   {
-   "titulo": "VIDEO. Extraño objeto luminoso sorprende durante erupción del Volcán de Fuego",
-   "enlace": "https://www.publinews.gt/tendencias/2026/12/30/video-extrano-objeto-luminoso-sorprende-durante-erupcion-del-volcan-de-fuego/",
-   "medio": "Publinews",
-   "resumen": "Las imágenes se han hecho virales en las últimas horas.",
-   "fecha": "2026-12-30T12:18:24-06:00"
-  },
-  {
-   "titulo": "El destello que cruzó el cielo hacia el volcán de Fuego durante una erupción en Guatemala",
-   "enlace": "https://www.infobae.com/guatemala/2026/12/30/el-destello-que-cruzo-el-cielo-hacia-el-volcan-de-fuego-durante-una-erupcion-en-guatemala/",
-   "medio": "Infobae",
-   "resumen": "La transmisión de Afar TV registró el fenómeno a las 3:06 de la madrugada del 30 de diciembre, pero las autoridades científicas no confirmaron que fuera un meteorito ni que…",
-   "fecha": "2026-12-30T16:58:04-06:00"
+   "titulo": "Cuaresma y Semana Santa 2027 en Guatemala: cuándo será el Miércoles de Ceniza, el Domingo de Ramos y el Triduo Pascual",
+   "enlace": "https://www.prensalibre.com/vida/salud-y-familia/cuaresma-y-semana-santa-2027-en-guatemala-cuando-sera-el-miercoles-de-ceniza-el-domingo-de-ramos-y-el-triduo-pascual/",
+   "medio": "Prensa Libre",
+   "resumen": "Guatemala se prepara para dos de los períodos más significativos para los fieles católicos: la Cuaresma y la Semana Santa. Estas son las fechas clave que debe conocer.",
+   "fecha": "2026-12-31T17:41:54-06:00"
   }
  ],
  "eventos": [
   {
-   "titulo": "Conciertos en Guatemala 2027: la lista de los espectáculos más esperados del año",
-   "enlace": "https://www.publinews.gt/espectaculos/2026/12/31/conciertos-en-guatemala-2027-la-lista-de-los-espectaculos-mas-esperados-del-ano/",
-   "medio": "Publinews",
-   "resumen": "Desde el regreso triunfal de Shakira hasta el cierre urbano con Don Omar, la agenda musical de 2027 promete noches inolvidables en distintos escenarios del",
-   "fecha": "2026-12-31T06:04:56-06:00"
+   "titulo": "Este fin de semana vuelve la actividad de LaLiga española",
+   "enlace": "https://emisorasunidas.com/deportes/2027/01/01/este-fin-de-semana-vuelve-la-actividad-de-laliga-espanola/",
+   "medio": "Emisoras Unidas",
+   "resumen": "Después del parón por las fiestas de fin de año, el fútbol español está listo para volver a la acción. Este fin de semana, entre el 2 y el 4 de enero, se disputará la jornada 18…",
+   "fecha": "2027-01-01T09:30:19-06:00"
   },
   {
    "titulo": "Capturan a guardias del SP por caso de reo que habría salido de la cárcel Los Jocotes, en Zacapa, para ir a una feria",
@@ -44,6 +37,13 @@
    "medio": "Publinews",
    "resumen": "El Ministerio de Gobernación y el Ministerio Público ejecutaron diligencias en el centro penitenciario de Los Jocotes",
    "fecha": "2026-12-30T14:08:06-06:00"
+  },
+  {
+   "titulo": "Conciertos en Guatemala 2027: la lista de los espectáculos más esperados del año",
+   "enlace": "https://www.publinews.gt/espectaculos/2026/12/31/conciertos-en-guatemala-2027-la-lista-de-los-espectaculos-mas-esperados-del-ano/",
+   "medio": "Publinews",
+   "resumen": "Desde el regreso triunfal de Shakira hasta el cierre urbano con Don Omar, la agenda musical de 2027 promete noches inolvidables en distintos escenarios del",
+   "fecha": "2026-12-31T06:04:56-06:00"
   }
  ],
  "cartelera": {
@@ -55,12 +55,12 @@
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/avengers-doomsday/"
    },
    {
-    "titulo": "DUNE: PARTE 3",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/dune-parte-3-2/"
-   },
-   {
     "titulo": "Angry Birds 3: La película",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/angry-birds-3-la-pelcula/"
+   },
+   {
+    "titulo": "Jumanji: En El Mundo Real",
+    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/jumanji-en-el-mundo-real/"
    },
    {
     "titulo": "Ice Age: Boiling Point",
@@ -81,10 +81,6 @@
    {
     "titulo": "La resurrección de Cristo: Parte 1",
     "url": "https://www.cinestar.com.gt/pradera-vistares/movie/la-resurreccin-de-cristo-parte-1/"
-   },
-   {
-    "titulo": "Jumanji: En El Mundo Real",
-    "url": "https://www.cinestar.com.gt/pradera-vistares/movie/jumanji-en-el-mundo-real/"
    },
    {
     "titulo": "EL EXORCISTA: MÁRTIRES",
