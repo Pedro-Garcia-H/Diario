@@ -1,10 +1,16 @@
 {
- "actualizado": "2027-01-01T16:12-06:00",
+ "actualizado": "2027-01-01T23:52-06:00",
  "temas": [
   {
    "id": "cremas",
    "nombre": "Comunicaciones",
    "notas": [
+    {
+     "titulo": "Comunicaciones cierra otro año para el olvido y vuelve a mirar de reojo el descenso",
+     "medio": "Prensa Libre",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRVRwQ3lUMHNGZTc3bHBYT2dIT2JvRW04ZFVESEN2WC1tcTZDcWJXNFVzYzZkNVRrWlZQVmEyYmgzVC1NWmlDcHJBcm5IN3pvNHlyOVJFSDNRYjRTYWRDMjdaQzBuU0lqdW9SUGM1blY0U0RYRVJsTUhiUnpfZUpkU1NRaHRvRHF4d2ltLW5OM3gwaXJqU2F0NmpCVkVlZElrY1h4MWg1SUppaVR4QnNiRmU5SkNOWkVnNE1YQ2p4dmR3NHhZdjZIbGZ4YmZCQk1rLVN2VFUwdF90YWxpQ3g0?oc=5",
+     "fecha": "2027-01-01T19:50-06:00"
+    },
     {
      "titulo": "Cuestión de horas para que Comunicaciones anuncie a su sexto refuerzo",
      "medio": "Guatefutbol.com",
@@ -28,12 +34,6 @@
      "medio": "Guatefutbol.com",
      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UU3VzU2htRHV1ZUh3TWZzekprUlc4NHd4cTJwb0JZUzZvc25jZm9VREFhQkp0eGJRX0E1dEhobHRIR1RvYTVGYTJoNzdzaHRoTnQwdjR6eFdUcHhjRTQzVzlndlFEbEphNWpJWmJ2WVdpMktzVWR3TjRYc2w?oc=5",
      "fecha": "2026-12-31T19:45-06:00"
-    },
-    {
-     "titulo": "Kevin López apunta a regresar a la Liga Nacional de Honduras en 2027",
-     "medio": "Diario Tiempo de Honduras",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUEFHak1JU1ZEWkEtaGRnNUgwZE5rVHc3UFNYT2hpZXZIdDA0UnBYNEZGMWdUZE10RVljalpWZ0xMajFHNi1WQVlvTHQyVkZGYUNfWnpHMWM1QVpIakhFX0RVUS02R0l4SEY1Y0E3VFBhSEhWTEs5ZGVmYUthLThQcG9IUzZidUliSVZoQ0tqdjRXM202QmNfX1prbHZ5ODg5Nl9JRXFaYWV1aTNDNGFnYVh4em56VWVVTURnd0NXOA?oc=5",
-     "fecha": "2026-12-31T16:02-06:00"
     },
     {
      "titulo": "¡Ahora sí! Comunicaciones anuncia la contratación de Kevin Ramírez",
@@ -60,52 +60,52 @@
    "nombre": "Liga Nacional",
    "notas": [
     {
+     "titulo": "Michaell Chirinos dice adiós a Olimpia con una emotiva carta",
+     "medio": "Howl.link",
+     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kMnJMbndPNFE0amRPQXJhUjlXaVZBeWFxT1lWMHRhdFBjQm1JaFc1M0FfVHlXakZWODRJ?oc=5",
+     "fecha": "2027-01-01T20:27-06:00"
+    },
+    {
+     "titulo": "Pedro Báez regresa al futbol guatemalteco",
+     "medio": "Guatefutbol.com",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHpDQ0g0bjRyb1ZyMUNKQ1FNcXBVcVN4NVhYX25pRzkxSjhyZnFvNGJBcmlFcHYya0E5M2h2TF9TRWMwSjFvaU95TndRYmRyTW1XbVdVWUZHbV9UYXBiTWxDallsU0lxNkNYdThkZkNrQzhmSmdHd0xyNm9Uem4tWGk5aw?oc=5",
+     "fecha": "2027-01-01T20:02-06:00"
+    },
+    {
+     "titulo": "Pedro Báez Es Pechoamarillo: Su Trayectoria Y Qué Aportará A Guastatoya",
+     "medio": "La Red 106.1 FM",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTmJqTlRkZ19ock8wU1o5bHRGSWR1LUdjSXctTDFyVE5tcGJIOEZOR3FFRUVQeG5IYTBKYjVVcHh3WE4tOHJRejVDOW5EallZeTNwc21jSTNLVGFyNVZmU3dxUnZyRVdhY09QTWVQUEF1cUQ5SmRqTjlXb0Jid3BwcHRmZl8yRmhyMml0MXdpTzUycnU1cC1lcTFNdFN4Y1Y4eEZiRA?oc=5",
+     "fecha": "2027-01-01T19:19-06:00"
+    },
+    {
+     "titulo": "Antigua GFC arranca el 2027 con dos fichajes argentinos",
+     "medio": "ESPN Costa Rica",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUGhnLTFXeFlFSjUxa000TDNTM1ZQNWVtUFhZQnBydFVTbmdnS2FieEFYcWVVMGp6eklkLU9TS2JGa05DU3o3TlR1eEdybWl6aVRKR2FOeEh1TWs0Zk51WkpxaE02Q0NzZWlac0o5VmtTV2k5VHpXMHE1ZTliLWNrNWVEREQ4V2hhU1JvMWZhelQ0VjhOcGpibEtyWmdqOFRlZ2c?oc=5",
+     "fecha": "2027-01-01T19:18-06:00"
+    },
+    {
+     "titulo": "Javier Delgado es el nuevo director técnico de la Liga Deportiva Alajuelense",
+     "medio": "Infobae",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdVpwWG92MDFFaWNGNTZydkk3SEhTbHltc3lyUXlBSzhEUFdNNUw0LW1aY0VMMnBSVVIyelJkVjYtWVRVR2NzUm5xaFlQN2hPUDlQdFMzRVFjTFEzVTJSVlBidS0wRjhVRVgtelNmV21BVUpLd0tPZy1zVnJSaWRGWFNNQzBjZ2RsdVlUWU5RTGxKVVRydnUxLVZSaGdMZmhKeWt2WnZWU1lJc205TVBqa2JfeEJSRGdZZ3kzRlFNWWXSAdsBQVVfeXFMTW95QU1jOHROZ2g5MWpFZXJ1ZS1tZGxweVRqekc5c1ZiZ2QzbEVJVnlHaXdJX3Npc1dXTUx6UHlmeHhpMUZJWFcybHlmYzF1MVo3Q3R3VWxFVzcwZ1N1eHItdkZLQm91TEpodDQwd285SEUtWVQ0Nk9McjE3Y2xYR213YkNoUWxLVUZHaE16VXh5bEdZN2hhUUlrOUdOM19ZSVoyY3Z6c1JhQ05acEpsYmRiS1ZsOGZxSkpkMF9UakwxZXJzYl9jVFRSQUFDdFhLQ0dJTi01M012UUpZ?oc=5",
+     "fecha": "2027-01-01T17:48-06:00"
+    },
+    {
      "titulo": "¿Quiénes son Julio Vila y Facundo González? Los nuevos refuerzos de Antigua GFC para el Clausura 2027",
      "medio": "Prensa Libre",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNGYtc3FFeG1DUVdBTUY0ODVEcXhhS0swSGczZmJKTE9YWnpId1AyNm1vX3ppd0d3Wkd2NHdZdUd4bkxXSE9ER19YRW9md1lSX09OVGltVHdrT3J6djU2anhiTHYza0xGd2UtN2lsMHdUamw2TDhvZ3dpa1h5dm9IdmVRZUFlaEZ0bmVYTVAyLTl1R0dtaGY4SXQzZ1cyejhQOTdFLVpJOGRBUkJvSXk2dDJLT3dxUDQwUmRiUTZDSWs4REpld1NBblRfSFpQM0tOQmwwTUJhU1hzSS03MElwck5ZQkxTTWZVYy02QzF6S3B1eEQz?oc=5",
      "fecha": "2027-01-01T14:50-06:00"
     },
     {
-     "titulo": "Gastón Rodríguez, presentado en Blooming con contrato hasta fines de 2027",
-     "medio": "懂球帝",
-     "enlace": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80dEhWb0MyT3VfOGIyWU45V0Y1R3J5RjlHVmlsby1wRDBBLThiYkpoRzY0aTJwaEw2Q3pZZnhjVEoyVGRyWmZYSTBjNnlhcjg?oc=5",
-     "fecha": "2027-01-01T11:02-06:00"
-    },
-    {
-     "titulo": "Marathón hace oficial el regreso de Yustin Arboleda tras su salida de Olimpia",
-     "medio": "Howl.Link",
-     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2ai1JNFdlWWtyQnZyekozTWxsSUlFMGNGLWpQUk56NC1mdGtnRzFCdDhCUXNUN1lBV2Fj?oc=5",
-     "fecha": "2027-01-01T10:45-06:00"
-    },
-    {
-     "titulo": "Michaell Chirinos se pronuncia tras confirmarse su salida de Olimpia y llegada a Municipal",
-     "medio": "Deportes TVC",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1pMYnV5QjBRT1FOaThET2ktSUpoMDMxOExPYXhLWktjS1J6VjR3SWxlbjRkbEg4WVZYd3ltbkVYc1l0T085WWhLeE9TbThpMEhMZjM3bXZXUlcxMThwNDJEenY4UU9lQWRNZjRva3k3eEdXY0QwR1cxRzZnT3ZpaGZRTzI2LTJYcGEta1hVbF8yc0NGTUVuMndkb1lkVUVLdkgxSWRkaWVMemNHc2lsRWlpcDhUWjc0MXFnUE8wLTdVbXFTYmIw?oc=5",
-     "fecha": "2027-01-01T10:43-06:00"
-    },
-    {
-     "titulo": "Fallece Arthur Sales, futbolista del Mamelodi Sundowns de Sudáfrica",
+     "titulo": "Antigua GFC anuncia a dos refuerzos extranjeros para el Clausura 2027",
      "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRXdCM2tkV19yLWRBczl0Ymg3bmczYlFMNjVJWTJOVlB6U1BOSktVSV9SM2w2b2NmalI0bG1CYXphclFYdkNOYnFidFZCX1ZTUktfWTFQMGw5RGRrZE1ua0V5bWJNSVFLVlZEN0FFeUlyRGJjUS1CQTE1YjRBd19uX1dvNTVCYmU5ZFVzbkFSUHdESkxickFseFk4S3l1Rm9kRTdsODFwZGoyOHdIZDVEMWNhTzHSAbwBQVVfeXFMT1ZEQWtUaFREbU1yX0tRWmd2ZnNPZmYtc0lyaURDZU94QnBKRGN5anBiam1NYWRjeVlNVXBZYkVweTRJUzdwVkc5N2plUk5WakJ6YXZaSXY0XzdaME81RUFXUVpuSHVydnhNMUU5NDhaOENDZzV5TVM4NnExVTZfQmhDNHAwakJBbmFLV2RoZy02LVZ6YmlOdkFURFl1NnlYRkkxZVdreUdPS1YwaVp1a2E2VU1vMlg1TzV3Y3A?oc=5",
-     "fecha": "2027-01-01T10:22-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGNJb0ItSzdldy16ZnZoaUJYbFFKUl8zMy1VS0hqYm1RNWRMcktCQ1FhRXR1aFcxOVUwbUZ0bGpqTFE3d09vMEJpX05iNVEteFotemx3ZU95Q2NFaUl3RVo4b0hqY0RHZl9KYUcwUDYxbkNxcFEyMVhjTF9oaUNjWUVZZUIzcVRGRzZvN1B5TzdLWWpvR3JlekdVZk5uYkxyZDdrWUNRUWpvSzQ4WmlaTEZYeUlkdkU00gHAAUFVX3lxTE1kX1BCQVAxVW5qUnFIZlc5NWFlTVB2SktTODJXdkJoNDVlNWl3OHRlV3JhODg0NEFBS2tjelpmbndkdmIxVW5CMVpmRkw1b3RDNTNuMlFYcmhPN2NqTU54SXRzTTJBUXQ2QlYzVUV4WVNjM0hycUdzWnhrQ3BpZ1dYN2N0MmNEcVVQLUJoOHE5ZC16QU40ZzI1dEM0Wkx2TWZVbFNLVUh0Qlc1SWMzbFNHMlZBc3l5SEh6b1FGUFhuTQ?oc=5",
+     "fecha": "2027-01-01T13:50-06:00"
     },
     {
-     "titulo": "¿Qué ganó Javier Delgado en el pasado con Alajuelense?",
-     "medio": "CR Hoy",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb2J2Y1hYR0puV2VsNnNSV3VsenM4THM5RjJGTkZvWUN2NzNWYWI1UTdqRkNmWFY1NFNmYnBLVHc2LUNFUDFHRC1rMzg0RmV1Uy1DcXZpTEtvWVJ3Yks3Y2E0cGVfZ1I1R1ZhN09CWEVfMUpWeXdyZHY3TmNBQXlESVlvVWIxSTA?oc=5",
-     "fecha": "2027-01-01T09:29-06:00"
-    },
-    {
-     "titulo": "¿Cuándo juega Guatemala su primer partido del 2027?",
-     "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTWE1Zld3eXVIdGh3WWRUMHphOF9MTFFhRElKanBqZ1d3TVc5YlQ0US1HSTlWOTlGbGVkQk54bC1mRjJMZ3dxSHlEeHFJZ0VVd0t6WnpmVTdwSDI4eFJ4TS1CV0R6QnNHYlB4OXh2M0lYYldNbzRyRWw0b2kyQXVOQUFITFVqNmVSUlVfQ0d0TURXRjBoLUJmaXhmQkF4QdIBpgFBVV95cUxOZkFDQnd5RHIxRVBSdGpPZURJWFB6UjhtVENFSlpsams4cTRteDJhVnRQd295d2otdVEzZ3FRZ1N2YnplQWh6d085UklWLXAtZm5iR3pKdmE5WDlNaU45N1JhRzgwSEVHWDd2ck9ZenJnY0ZqVHhEU2RNY2JYREk4X1V0T3pUOU1HY2pONkJteTd5eHRMcm8wb3VDa0hjQmx3WVJWOWxn?oc=5",
-     "fecha": "2027-01-01T09:02-06:00"
-    },
-    {
-     "titulo": "Javier Delgado apunta a segundo título local y de CONCACAF como DT manudo",
-     "medio": "Radio Columbia - Tu Estación de Radio Costarricense",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYVpIZmdiTzBFYmI3VnVnRWptcVQyRk9IMTVwSm81cHpNWi03YTFIaTNLVjY0SmhMRnpfSjRQazM2MUk0N1hXNGdGNkNkQi15YllLelFBczJKYXBUNE9NNExoMjRvUXhJbjNlZTQ2eVF2Nm1TampUbElYSTFiZXZKZkxMRzMzMGpxNHBkX3pLeG9EMWd6bE9ES3RXVUk?oc=5",
-     "fecha": "2027-01-01T00:30-06:00"
+     "titulo": "Antigua concreta sus primeros fichajes",
+     "medio": "Guatefutbol.com",
+     "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNdVJXaDJlakRNdGV5dldzMXRycDJwRExjc1gtRG80VDh3aHF2QXVwOXgzQm9mc0VEOWR3cWJmZWFZNjBKb0g3VTl1aDNidkRBQW5aU1ZfaGtXeTExSTR4YThGQjhHTGxfZTlmb0JLN0JpcWE2QTZTWFdaNG5LdjQ?oc=5",
+     "fecha": "2027-01-01T13:31-06:00"
     }
    ]
   },
@@ -114,22 +114,22 @@
    "nombre": "Selección",
    "notas": [
     {
-     "titulo": "🔴🔵 Luto en el fútbol 🕊⚽ Reconocido futbolista murió tras un accidente durante un entrenamiento 👇",
-     "medio": "Facebook",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRmhmclk0M2htekVxWVI4bjNpbDQ0YldJeG5yaWY1RHBkQklBVHg0blBfbm05QXhnOFdRenpOUmx2bFJPVnJkWExTcEhaMEVRcmNvdEtwRE1XNDhXdnZOR1JEcFROM01ZZ3Buc0V2aFhlQnZzRlc1Y3JydTRGYnF1RGFQWnlnSk9nSEZFTU5jSE5xelRDLUVUN0MzdUROdkpQcGpsQ3lZVDFWbm9McXV4M053UWRYeG8zUHMtWHpDWS1wQ29CTlUtYXA4cFFnem9PU0NDUUl5YTdUVnZWMDR4dlF2dXVVQVN1OEcw?oc=5",
-     "fecha": "2027-01-01T13:13-06:00"
+     "titulo": "Marvin Ávila se alista para su primer torneo del 2027 con Sub-20 de Sao Paulo",
+     "medio": "ESPN Costa Rica",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd1B2cE5acUJVTURvN19NNGZMX0dUb2lfMWJuTV9RRXczOTFYeGNHbzZmVlA0aGNTUW5RUFd4UHBLVFhqUm45OU1rQUtnaURMZWNmZExPNHVITWtFS1lTcGVPcnloMTFBZTdIaklmZkxyZVNGSmtBUlRGd0UwNndyS0l5UFRvbldtLW1nOFNnenpvc2ZLNzZqZC1QTU5TSTZaRkh5THZCNHAwUQ?oc=5",
+     "fecha": "2027-01-01T19:18-06:00"
+    },
+    {
+     "titulo": "¿Cuándo juega Guatemala su primer partido del 2027?",
+     "medio": "Emisoras Unidas",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTWE1Zld3eXVIdGh3WWRUMHphOF9MTFFhRElKanBqZ1d3TVc5YlQ0US1HSTlWOTlGbGVkQk54bC1mRjJMZ3dxSHlEeHFJZ0VVd0t6WnpmVTdwSDI4eFJ4TS1CV0R6QnNHYlB4OXh2M0lYYldNbzRyRWw0b2kyQXVOQUFITFVqNmVSUlVfQ0d0TURXRjBoLUJmaXhmQkF4QdIBpgFBVV95cUxOZkFDQnd5RHIxRVBSdGpPZURJWFB6UjhtVENFSlpsams4cTRteDJhVnRQd295d2otdVEzZ3FRZ1N2YnplQWh6d085UklWLXAtZm5iR3pKdmE5WDlNaU45N1JhRzgwSEVHWDd2ck9ZenJnY0ZqVHhEU2RNY2JYREk4X1V0T3pUOU1HY2pONkJteTd5eHRMcm8wb3VDa0hjQmx3WVJWOWxn?oc=5",
+     "fecha": "2027-01-01T09:02-06:00"
     },
     {
      "titulo": "Kevin Ramírez se convierte en nuevo fichaje de Comunicaciones",
      "medio": "Emisoras Unidas",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnNRanI5QksyS3FIZGp4YklvTzh4V1NuMlNGcUhPbmNYazlWY0NpTWYtV09uY2RUTVU1dTVoekl6SHJXUHRuUUlraFN0a0NydS1pck5ldmZCUUI5dkFuSGVtTDlEMzhjZjBReGZqVjFXT1lCb3J2a2taRWpjVl91eWltU0Zqa0RPaG1aX25icGxpNjlUbWRueVpTM0NDVGRoX0ZBVk1taWN1NTQwaVHSAbYBQVVfeXFMUHo1dWl4cHVvTWxMdGdjTzhwSWhJSEFRWS1JQXNSZHNWX2gteWNnMzVXQnhjSlNjVTlQVWV6VVdwZ1MtN0JnYmNuVDdjNUVvd3dDVTNnRFk5QTZBdkpKV2YxN2hwbGNDT2FTQ0lMSkliLVo3Wk9MSW1ZVnJnLWxOWjhfWVRPcHI2cWZWSjRRbHotNWhKd0VWbDVpTlZnbGwwTjUzNnZfN1NsVTdlOVU3cUFNNk5NRFE?oc=5",
      "fecha": "2026-12-31T12:00-06:00"
-    },
-    {
-     "titulo": "Partidos políticos piden al TSE priorizar cuatro temas de camino a las elecciones generales del 2027",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3BQc3lQTkh2Znp4TDd5bHUxVk5kNmN5NC1sR0xtb3Q3cVVwcXVJUjFocWtzN0ZjYkxCYnhDX0FYWVdvaFpRLU1Ba2lQaUFNc3BIZWJjZ2kxUUp0bU9yM1FNdjcxcXdFQ0p4VVppTk05TG9tMVpsVnNRbnlVWEx5cGlqNnVpUHJrNXFldTh3VFA4VFRuQThIRGlHb2dDbXRPRzN5MXduWUFrWXlIZGFHQ3o5d19hTm9BUFRxU2x4b0lFbWEzLXduQ2YzNGdNbFlZelF2amZMdVFmWE1Fb1VlTkxB?oc=5",
-     "fecha": "2026-12-31T04:00-06:00"
     }
    ]
   },
@@ -137,6 +137,12 @@
    "id": "concacaf",
    "nombre": "Concacaf",
    "notas": [
+    {
+     "titulo": "¡Por el resurgimiento! Los retos de la “Sele” este 2027",
+     "medio": "Radio Columbia - Tu Estación de Radio Costarricense",
+     "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tNEF4MGJXVXlBR2F3N01uUXV5eWdYRXdDV1NaYkctcmgtT1BvM1hRQTdmQkZMaVdORUJoZFlqZkFQTUlGZnlzNlVOXzA0ZW5kQS1jZVgyNk95dHhGcjRYaWZURE4zYzFPSXc0MUlVXy1yWjV1d2xGZE10b1Ezakk?oc=5",
+     "fecha": "2027-01-01T21:58-06:00"
+    },
     {
      "titulo": "Tensiones entre Cuba y EE.UU. amenazan su presencia en la Copa Oro y Copa América: esto se sabe",
      "medio": "La FM",
@@ -178,12 +184,6 @@
      "medio": "Fútbol Centroamérica",
      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYTJHWm5rWkZZV2ZvR0NaTExRakcxbjhuUkJpQzV0VjljZGJQWW00aUdjUnAxOXZhNmFwMVExZG5iSVlzaFZrUTJOMUpvcERNRF9ta2c4Y0RQcmpzV2Z1bDBBTEphVlNCLWlaOUloUVVXdDcwNFhxdGJKYWRnWWVVMEo5RXFjTmNMRjJpaE03dHkzMDUwNGpoZ1IwUEFEUUVIMzJkZVB6b2lzYXZ6TUtRZEMycExxbDAxazd3cEp3VGt0QzVYdGRoajRSMkR1bGg5amdGZDRNVzl4MVJKSTlka0thUlA3dDNYS2ljV2FzOHUwWUJ0aWphVEJR?oc=5",
      "fecha": "2027-01-01T01:30-06:00"
-    },
-    {
-     "titulo": "Alajuelense remonta ante Cartaginés y conquista histórico tetracampeonato centroamericano",
-     "medio": "CRC 891",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMy03N3d3Z05vUlVuRk5nUzZIR0NIbXA3OXhTeVB6d1ZPcUdYQUZSSDhwRGgxTWlmZ2QwMjZEamJ3ZlZuUlhwTUU0S3VzaF9qTVhTQjNIUkZHRmxuY0I0cG9FWUxyd2NQQXltLW5wMF9vNlRRN1oxX0pJaDl2ZG8xSHBtb3F5dTQ4SFJReUFCR2gtcmhuRml2dlFYQTFBcm9xSUlyMXdEdzJmNzZlWllMZTdzd2dKN2tLcnc?oc=5",
-     "fecha": "2026-12-31T22:22-06:00"
     }
    ]
   },
@@ -208,18 +208,6 @@
      "medio": "Prensa Latina",
      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlVlTTl5UldsekhHemxrRlllMFZONFcyY0FRQWEzVXoxYjRjcmpJdURrVXB2QWh1czNGWDFJR2JQTzNaanFoSERwWUZKYVVNQ0d4N3U3eWNqTjVId1k3S0hjMlpmRms3UGRWNlR4TDkxUHJUeThNeFBuemxlNC1uNXc3TVFZaWdrY1M0Ykd3NnFXLWxoVVlaU1VWNTRqRFIzUXdQTmMxUEc5NmNF?oc=5",
      "fecha": "2026-12-30T23:57-06:00"
-    },
-    {
-     "titulo": "¿Circularás en la capital este 31 de diciembre? Policía MT anuncia desvíos por carrera San Silvestre",
-     "medio": "La Hora",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTXNXVVJ3RnVzdUlrZXE0aDNEcHkwQzVHVktfb01KVTZMcUxibTdvckpLbzhVS2pidkNBOWtSVUZrNmFxMHhXVGZ5cGQ5akhKZ2J4Ui1jRHY1anB2MmlXS0F1cmFqRFBCb3dmNjVNblY4VGE1aUNTYS1BRG5FbGRCdnk4VUtlUndpN1ppeWpILTNmS1o0NjhFM3ZUT01TdDI3S2tMdVNwU0VWTTJBU3R4Y0pBcmduQVlaRkJuUWVuZFNkQTdvdVVva2NGazVGOVhxc20ydm5VUHl5OEttUnc3enliWQ?oc=5",
-     "fecha": "2026-12-30T19:12-06:00"
-    },
-    {
-     "titulo": "Recomiendan rutas alternas por la carrera San Silvestre del 31 de diciembre",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLTU4N2ZkRjRObW9PRGFTSUFoMEthR1lXZjltemhHZ3VSMzhqVjlxSDFfUWdwdmYyV3d2ODExWXhuRlNWV3FfUXlRTGFGU0FkRGl0NGJXS3pTeHVJVUtFMkhrZE0wbGJkWkpyei1wa3BrY1MtYWNTYW1Da0JUNnVXQVJRNmUzZy1nZFZWODdhMVFNRDlzZFY3SkkxY3pUMENfbzd2djg4WHdZV1ptTkhpeHNKMjVkN0hwX0xGcEg4em5Hcmo1YlVSTDBPeHU?oc=5",
-     "fecha": "2026-12-30T17:28-06:00"
     }
    ]
   },
@@ -227,6 +215,12 @@
    "id": "legion",
    "nombre": "Legionarios",
    "notas": [
+    {
+     "titulo": "Michaell Chirinos se pronuncia tras confirmarse su salida de Olimpia y llegada a Municipal",
+     "medio": "Deportes TVC",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1pMYnV5QjBRT1FOaThET2ktSUpoMDMxOExPYXhLWktjS1J6VjR3SWxlbjRkbEg4WVZYd3ltbkVYc1l0T085WWhLeE9TbThpMEhMZjM3bXZXUlcxMThwNDJEenY4UU9lQWRNZjRva3k3eEdXY0QwR1cxRzZnT3ZpaGZRTzI2LTJYcGEta1hVbF8yc0NGTUVuMndkb1lkVUVLdkgxSWRkaWVMemNHc2lsRWlpcDhUWjc0MXFnUE8wLTdVbXFTYmIw?oc=5",
+     "fecha": "2027-01-01T10:43-06:00"
+    },
     {
      "titulo": "¡Es oficial! Michaell Chirinos es nuevo jugador del Municipal de Guatemala y utilizará el número 33",
      "medio": "Howl.Link",
@@ -246,16 +240,40 @@
    "nombre": "Rumores y polémicas",
    "notas": [
     {
+     "titulo": "Gastón Rodríguez, presentado en Blooming con contrato hasta fines de 2027",
+     "medio": "懂球帝",
+     "enlace": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80dEhWb0MyT3VfOGIyWU45V0Y1R3J5RjlHVmlsby1wRDBBLThiYkpoRzY0aTJwaEw2Q3pZZnhjVEoyVGRyWmZYSTBjNnlhcjg?oc=5",
+     "fecha": "2027-01-01T11:02-06:00"
+    },
+    {
+     "titulo": "Marathón hace oficial el regreso de Yustin Arboleda tras su salida de Olimpia",
+     "medio": "Howl.Link",
+     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2ai1JNFdlWWtyQnZyekozTWxsSUlFMGNGLWpQUk56NC1mdGtnRzFCdDhCUXNUN1lBV2Fj?oc=5",
+     "fecha": "2027-01-01T10:45-06:00"
+    },
+    {
      "titulo": "Fichajes Alianza Lima: ver las altas, bajas, renovaciones y rumores para Liga1 2027 y Copa Libertadores",
      "medio": "RPP Noticias",
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbzJJRnhPS3Ruc05ZRGU0cVgtZkthZGlPMXo5OXRhajgtWXE0TGRTSWlSMk1yb1JfR1Vqb3FHR3JGUEFyZDZnUXhBQ3V2ZlNvNFhobVQ2LVEtX2hLdHgzUUViZ0k5TDN4SjZSNGJkcnVuaWtwd1dRQmY1clA3X1luMVdQcktvMW9uLVJtX3dyY3ZtLVNFb0wtU1c4WnhFcUgtdDlhZUZ2MF9uUEhaU2lyV1pOd1l0UDJhWjFScHN2SEhrU0Z4ZUh6SkR3?oc=5",
      "fecha": "2027-01-01T09:09-06:00"
     },
     {
+     "titulo": "Los 10 fichajes más caros del 2026",
+     "medio": "Emisoras Unidas",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPenJ1WXhPdXVkY3BQQ2xqci1MUERQV0NSZ0hJNk1zanFBNDdiN2JhTmNvWjhBcHdfNGVQR2ZSaTVVQWtaZnZVaFBFSFdCYm5ob2RYako2QktxN1VfQk5JNVY0c1VrdWtLb2FYZnVNbzMwOEw0TkdRN3MyY3Q1ZmROQTIxZWhLVTZzWmfSAZIBQVVfeXFMUHgyYWNjWnN4bDliX0p0TUxGXzl2dEtWdzlXaXJfNlA0dURKWGlUTmo1c3hCNUc0XzBoRmFTbjJ5bkVvbzYwTFJ1M3o1VWE2ME9KUElvblRDZ2FmVEE4YkFiRzg0ejM4VHFhWUpWeUJJeDRUdUJDc1pybXZYNElvSW9QR3NyUXlfM25hZWRJNXdTTEE?oc=5",
+     "fecha": "2027-01-01T09:05-06:00"
+    },
+    {
      "titulo": "Fichajes Sporting Cristal: altas, bajas, renovaciones y rumores para la Liga 1 2027",
      "medio": "RPP Noticias",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaVZXSXlzN2JEOGt5TGUteUNwdU40Q0d1SXpNUUNXR2lZU2dGbVR5cFhqU1ZRMHdIaVl0bHBRTTY5Y3JmSTBmVzNwa3I5dm9fT3RfdmVsa25rX2ZadjZHMTNrSnlZejhyR04tSlBlR25xZFI2TVdFQ29lMlVaZktjVm9iRENFZjhsOHZzaF9qSEk5UVJHZUZJSmFkOFVYX1pNX1lCWkloNnk2b01BbXVvMUxCMGVZLWlHdlBTZFpBMlM0ZjdNZlFZM2kwc2pSREE?oc=5",
      "fecha": "2027-01-01T09:00-06:00"
+    },
+    {
+     "titulo": "Dónde ver EN VIVO Al Nassr vs. Al Hilal con Cristiano Ronaldo: hora, canales de TV y streaming online",
+     "medio": "Bolavip Perú",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlMxcXlRRm15ZUhwTnllRWRFSGlPcEFQbnF2V0NqQ0d4OWYwY2xyOWxpZWVnS1ZER1pDcVZIR3FUckc1a0JmUTFZTnprTklfYlRET2M2aEw4Q1BXNUVtTjNtVC12UFlIbkZ3WjdEZ0Y2UFJWY21oZmVaQ2c3eWZTZV9JdHBJZDY4R2k4YmxiMXFfVXM1TzZwenBzUWJFM1dqTjdNbF82U3lPbjA2Mk9qSkVMUWpNMHFMTU5NdEl0T1dQelhLaTRUSkFuSEV1Z0NDRzRDVU5fVmRjQdIB3wFBVV95cUxOcG4zWTA1ZXdoVU9ia2Z2NEVIaUwxWnNEUDFkMUYtNElMaHBJTnBjZmpSQ3dsNXRnZ1hudWliQ2RCOVB4NlhNMmFzOGMzNjQtdHg2am02a05TM1BDcnlYWEpycWZfbl9HNFRER212TnYzN0lXSS1HRHN1ckcxV0ZLM2dNTDJWWFNjRWZqSFR1eDhfY3RpUnZ0b2ZNd0hkTkNsanFRbHNTZThlWFZhbVBtNmdvNkcxSGVacmhhYVBlX0tsN2d1TVk2WGRPYmN1RGx3TjAzc1lUeGRnUUFHTjc4?oc=5",
+     "fecha": "2027-01-01T05:31-06:00"
     },
     {
      "titulo": "Fichajes Clausura 2027 Liga MX: altas, bajas y rumores por equipo",
@@ -268,24 +286,6 @@
      "medio": "Deportes TVC",
      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3VLRFVFNHRTZnRPc3Y3SkdiX1k0YldUSTFqUFVQYkZVRm5kLTU1ZVIwelJUT2ZvanNjbVpsQlV5dXoxS19GV19TdVpETkxKUGIwdnZwTWdZWEpPMjNfVm9mWXpvZlJ6M25ZR1ppWDVaRGhmUHM1OXQ5UllaWHBVd3FwaEduY1VVSmFDZXp4MjVhLW5nZTZEMFhXX0Y5ZE45Z2dWRnJEakpkUTQ?oc=5",
      "fecha": "2026-12-31T12:26-06:00"
-    },
-    {
-     "titulo": "Comunicaciones suma un nuevo refuerzo nacional y apuesta por Kevin Ramírez para el Clausura 2027",
-     "medio": "Prensa Libre",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTTJkeFZoTXkyRFhvRGNoUlFoYkNhTHhFT3JQWmdTeU9udl96WGFuNWNPTXJEZ1JWbzZwM2hCdkJlR2FTQU1QSWJfbFROV2ZQZndMTzB0bkg5MGQ4TUUyVGhrVHFEeVBOUjNySTVkem16UlFvYXNOUTJUUWt2ZnpnMFBqUjVMb1RhYnpSM3daYlVEc2M3ZHZuZWxnbE9idi1EWTdJZzZCRkFLZUZyTGFHeVlmTUN3Y1VVTDZWZ3BwTkZRWkxSQkpKRHpUQk9pUkQyZDdGRUQyS0NpUW9NamRwd1UtUXllT0FjcDZ6Qlkxc2U?oc=5",
-     "fecha": "2026-12-31T12:13-06:00"
-    },
-    {
-     "titulo": "¿Quién es JJ Gabriel, el fichaje del Real Madrid para el futuro?",
-     "medio": "Emisoras Unidas",
-     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmFuRS1qV3FnXzlxWGQzODVRMV9jejk1dU85WC1aN3NNM3BwTnBPZFlFc2kxa0RaMzVUNGJ6UHRmQVNDU3huREpjTDVGcExodUU1eXZ6STRRcmFSWnpDR1R2R1hmWEpJUG80dHZCc0tFQ2dxTkhfbGlWdXlob2MzaTBPblo4SWVlUmNiM1NrUDZYLXI4M2ljWm1ucXBQM2Y3Y1dj0gGrAUFVX3lxTE12eWx2UmZyLThaMlhRS0ZDNUU5QXZwOVhCRFZPZlBsYVhmZi1ZR2FDaHJZNklXcjJvSXE3ZVppckNLVldpcWNzMXNSbE1zbVc2dXF1S3UzWUhlY0k2MmVJNDFuaWJySHE5TTY5dXdVV3VGUEV5dmFhS1pRMlhMdk9Ya1hTWGpXWlBFdGVNTFZfZDlzazlpUXIwaDZnN0xSaGtYVjFOaHBvOEtoRQ?oc=5",
-     "fecha": "2026-12-31T11:12-06:00"
-    },
-    {
-     "titulo": "Atlético FC prepara su debut en la Liga Pro 2027 con siete refuerzos",
-     "medio": "El Comercio",
-     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0NpZFBlbnhPb3RNMzNyS3cybEFqOEc5VGdtWTFDNUNvb041UlBkdXN6MnFydHFRZnM4bUY2SHA4SDdIbV9HRGk2SnZxWnVtaENfQ1k0aDNzc1QyZUVra1JXUm1sSDV3X2pPaTUyeTVZcTVsTlpmU2YxZjZ0SzI4X0VuZGNLU0VrbE5ZZA?oc=5",
-     "fecha": "2026-12-30T20:24-06:00"
     }
    ]
   },
@@ -294,52 +294,52 @@
    "nombre": "Boxeo, UFC y WWE",
    "notas": [
     {
-     "titulo": "CMLL hace historia: supera a WWE en boletaje mundial y Puebla es parte del éxito",
-     "medio": "e-consulta.com",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjFtZWlndG5vRzNCZFZlNWRNNGxEOTF2ZDhOaFZfUng0anlVRGVpY3lqZUxtdlpGS2c3UFVZU0dySHJmNlFjRWMxYU5SZEVremQ2aTlFeHJWM0o0UUI2VUNVRlZxMzIyR0g5c2FMQ0p2MkFTRGZ2WjFFWm1zRHRJYjNNbHZ3b3d0emNxSk42NUJSeVE3cmkzdUpXb0xKVlpnTWdHbGhoZzNKcTNFcXNiLUFlc0hGUQ?oc=5",
-     "fecha": "2027-01-01T15:54-06:00"
+     "titulo": "Volkanovski y Joe Lopez ponen fin a 15 años de trabajo",
+     "medio": "KarloBag.eu",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzB0SHRJSTl1THZqNGFyUThCZlNqc3EwZFJKQWtqcC1WNzZzWDEyRnRXY2MzUFJnSmZPSUpUUmxqaXYyZWpSM0padDlCOHhNMTNlWTV3V21zWVNUM0hUU3V4UTFLZ0U2QTN4eUNmUkg4QWNMTGNpb1ItYVowY0JZQllqcXN6UEFzNjRYNXhMa015THYtYzdEYmZtNEVTVHRubXRBMklWTDlUa05NSlRqSERnbTBzU3pFMVlv?oc=5",
+     "fecha": "2027-01-01T23:31-06:00"
     },
     {
-     "titulo": "Hornswoggle regresó a WWE días después de una cirugía de espalda",
-     "medio": "Superluchas",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3pGbFpIcXJCekZ2eFhPTUtJT1Y4Y0hlSzRVNWg3N3FZM2FfWFJLdU5mQ2FQTVJtem94a09ORDN3UHpkMlY2Q1J1VnBvZVFISkNiNENwakZ3bWkwLWpjR1c4Z2E1WW9sQ1BCTmRtcjlCWXNkb0VVZEtaTS1Kdl9pUV8waVRYTWdkV3RYSHJlbDJDV1HSAZgBQVVfeXFMTU1nRWNBMUhnM3UzZlhUNWZkT1Y4aEZfbno2QUR2ZDRrSlowTm9sVERMLS1wM3pJWWMwcUFpc1dDcmlyM0hBdGJxTVdJdmRhcGR1OXRuMVFTYVlhZ2FUN3VGVWI4MnVtN2YybzBIZjZFWWoxeFBmYWxVdldXSE1Kc2VJX05LM2NTQjZxLUphbmlyMFV2N2tDQTc?oc=5",
-     "fecha": "2027-01-01T15:53-06:00"
-    },
-    {
-     "titulo": "Resultados de WWE SmackDown HOY, 1 de enero de 2027: Charlotte Flair nueva campeona de EE.UU.",
-     "medio": "Reporte Indigo",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSFhkQTJVR0RqTGdjWGJ0M09LRk1fWXVTZFBhc2pWeVpsMlhoWjNaX05ZaXBGX1dGR2FRUzBOZXNMRng5aWQzdWs5TEpNUWFzSkJua3VOTG5Jbkh5LWh2Mkp3WGNxOXZVTm9ORmZKMUcwX1VQTEpackd0bW1PQk56ektUVkRsd0d3RjFIak1qR1M2Tjd4bVZoNFdYeDAzdklZbExqUnFuVjVGUDVXbWRTdU56cnZSNHplVWFUekhadUJfMEJ1ZDdCSm1GcG9iM2hhOEFPaGtLYXA0bkdBS0tNeEpuYw?oc=5",
-     "fecha": "2027-01-01T15:53-06:00"
-    },
-    {
-     "titulo": "Alexander Volkanovski se separaría de su entrenador Joe Lopez",
-     "medio": "El Horizonte",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzl6TFFWSWJqdFdVaG9IVVhzalN1R0F0bnFEY2NXWjNsak1YVlVWUElqdjR5WWJFdnFvZExtV2FDdllPX3BDYWkyb3BVTHU2V2MwVFFPbTAwZXlCZFh0eEkxLVUwVEZMam8waXJJZFUwS3pIS2xDbWtVZzgzcFRReGpVNkxkN1ZYY0tvQ2FSWnFpODZKUDduLVd6ay04eGtqaW5zajVmeno4a1Ff?oc=5",
-     "fecha": "2027-01-01T15:45-06:00"
-    },
-    {
-     "titulo": "Jake Paul revela si continuará en el boxeo en 2027",
-     "medio": "Izquierdazo",
-     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUGJLQ0Y2MVdqWUpNZm91SW54VjZBeXgwYTB5V1JsQ09PMlNmUGo2Wmo2Z2l3Q2Q1MVA4d2xvVWhSb1llRWZEd3MxVVBRYzRkUTNPWGhGaUtJUkRiZG1jTlRFUU81aUwySmFkSlJrMDBuTml3ekxieEtJUlI0X1dKcWR3WEtJWG1fcm80?oc=5",
-     "fecha": "2027-01-01T15:38-06:00"
-    },
-    {
-     "titulo": "Max Holloway quiere ser el primer bicampeón BMF: \"Diego Lopes dijo que yo era su pelea soñada\"",
+     "titulo": "Alexander Volkanovski se separa de Joe Lopez, su entrenador por más de 15 años",
      "medio": "懂球帝",
-     "enlace": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51T3M0d1J6ZE5rVTZrVVlyVVhpOTdMaXhOalV4c2R6RDBHQm92alUxUm1EeGN0b3lGdGh1TGluTlZjWEtJVXd3U3Z4RExqNEk?oc=5",
-     "fecha": "2027-01-01T15:27-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KWmFYejV1Tm1xSlVkTkhkbmFONmdiM2F3OGIyX244SERPY0VCanJRZ2x5Mzczbjl5b09WWUVrNkc2djlOc2wzNmYwZFRpNmM?oc=5",
+     "fecha": "2027-01-01T23:30-06:00"
     },
     {
-     "titulo": "Josh Hokit desafía a Carlos Ulberg por el título de la UFC",
+     "titulo": "Volkanovski se separa de su entrenador Joe Lopez tras 15 años juntos",
+     "medio": "재경일보",
+     "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBldURwVGZPRkZPbEhnWVRBVTgzTVNPdEFvR296MTVJMmkzTkFwSEFKUjQzSjlmMkExc0xaZmZrajhqVzFxT3B4LTdNanhaeUFCMWtWU2wtTXVZd3J3ZC1nTVhB?oc=5",
+     "fecha": "2027-01-01T23:27-06:00"
+    },
+    {
+     "titulo": "WWE elige el duelo entre los Grandes Americanos como la mejor lucha de 2026",
+     "medio": "ESPN Deportes",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkdxVzFVNVdzbGxobGtCa0VxcU9mUTUzY0VOZHh2Z3pEZmJvcXBSbFl4UldrU2pUYmZlbHhjVWZIVTBfV3BoUXJ4dTdndWxmbFVFV2gyemhIYzlkSmZ5SGplMTNqNl9QRVgtR2Y5WnpQaVlLWW1zV1gzRUMwdThpMllneE1KWXdrTDlGNWZaT0RMV1E0X2NQaGZLVnNnSWZRT2hObUpqTmJDUHlNX1k5dG9R?oc=5",
+     "fecha": "2027-01-01T23:09-06:00"
+    },
+    {
+     "titulo": "Turki Alalshikh y el riesgo de inflar el mercado del boxeo",
+     "medio": "Sports Illustrated",
+     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFlEbC00ekdpRW5jeEVmZnJPdnJCRzIzQWR0dTRySngzQmJJLWtmN1VIa2RaOGtXckdGaVV3aFUtTTFoZVZsdGFoaUZjSVZIUnJLRHJHZGF5NURPbFFVd1BGQmo4WDI4Q0syRzdydFpaWE5VRGpGbWZDT1VHTmlNOVZEazRwQW1UTXo4SA?oc=5",
+     "fecha": "2027-01-01T23:00-06:00"
+    },
+    {
+     "titulo": "Canelo Álvarez planea tres peleas en 2027 y piensa en su retiro",
+     "medio": "La Verdad Noticias",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13T2lweFJKcXphU0lXRmlYNXViQ3dGZURCVl9JTDFCQWpqSmhXVzNxR0YyenFHcTNqSERCWHg1VkFZaU5JYVNvbE1fRXdxblhXR2ZBbnRKVkYwRmMxbm44SmFtZHdWTkstU2VXWUkzTkszZllabWtQei1YOUhRZ9IBhgFBVV95cUxOamQtZjZJejJqM3NQU1RoREc2d3lPWXByWExnNFlVSFlZN2hsLWRHWlhXU0JITC16eUcwX2pJQVhoTUVHVm9FdWFFTXJreTk1cnhHVnpLY0dCWjRoZzBHZkYtTjBDU192dTJ5ZXducFR1T25NMEJSYmdnS29CT1Mzd1RMSV91QQ?oc=5",
+     "fecha": "2027-01-01T23:00-06:00"
+    },
+    {
+     "titulo": "Fabian Edwards apunta a la UFC tras quedar fuera de MVP MMA",
      "medio": "AhoraMismo.com",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmE4YkZEcXZJWGk1NU9TejltTldmaEQ4ejltMlV5MXhobWlOdjYwN0ctTVNDZ2pIQi1QT3lVanFWdkhpeDlVeml1VzlqcUhkUm1hYWVGSEtHS0FnU1BSTjh5cEdCZk1UcURqT3lZWlk5VGR4Z3lnZDhhUW5ZNkVIYW9keE1sM0liLVpiRzE2S3NEdHVoOWRpYmN5VQ?oc=5",
-     "fecha": "2027-01-01T15:25-06:00"
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDBxSjFDZ0ZZeUZ6dmk5T2trUWFGS3hPa2lTbEJ4SjZvY1k3alg4TWtLNTA3SXFxNXdzS3ZDdmJ3V2M0Q1pJbnVraHo5U0JIN25sZnU3ekw0VlZOVHp1TEJCSGhIeHJ0QVQ5U3BoOW9QLTJSOUJJMzlwMHlVYXFXVGcxTkhOSU1JQXNmRGxSU2cyQlpUOTltNEpiZTc?oc=5",
+     "fecha": "2027-01-01T22:54-06:00"
     },
     {
-     "titulo": "Estos son los eventos de WWE confirmados en 2027, incluida la despedida de Rey Mysterio en México",
-     "medio": "Telediario",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNmpOaTJLZ2R5VmRxTUE5cFo0emtNSVg0Z2M0UnZFd0dWY2F4bzV5d2U2enZwNUhJUVVwa1hTZGZvTGJfdW9FM1o2Yk9wd0RfR0czaFppbk5wUmN1SUo0UmRLdFIzbW1KY0RZM2hCSHJ0Tm82bG5WRXp2WFF5LTVQNnJfZ3lSQ1AyWlUwdzVNNk9SWnp5eDhQYmV2TW9qbGZucDFGQtIBpAFBVV95cUxNVHFBVjFmLUcza1RBVXVYd2ZyaDU4ckxTUVpiYTFNdnd4RVJrVHBXRElpYjJKQ3ltZDhnTm5iZ2VyVTNHelYwSUJLdTdNQ3lCSjlvUmRBVGd1Tk8zb2JoSDVqaXZKeE1JWE5oWm0yVUJrZG5KVlMteXZ0LU9OeGxKZ2xONkUzZUZLSkl4dkY5RXBqSkxFaWVDZ3YxWXdabF9SbFlCSg?oc=5",
-     "fecha": "2027-01-01T15:14-06:00"
+     "titulo": "WWE SMACKDOWN 1 de enero 2027 | Resultados en vivo y cobertura | Damian Priest vs. Rey Fénix",
+     "medio": "Superluchas",
+     "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83T2RXWHRia0xpQzNOdGpnUjhQZHVoQ3RySWVNSk9Jb2JiQ0hCOU5HT1o2WHhob2FKRjliNmd6X0hVSzhoaTNHaGx6bTNoWjJLTlczcXpqV2FLal96eWQxWmZhd1fSAWpBVV95cUxObWxfRkdnN2gtNnUzaVh4T0lzMk5Lb0ZTUnR6X1pXY0phY1hweTNlX0ZNbDBSSm9JU1dWNlRPWUN0YnplZUhIVXo3ZnpvXzNTRk1nM2w2cWZ5RnhodlpkYWxzVzhscDFGU09B?oc=5",
+     "fecha": "2027-01-01T21:41-06:00"
     }
    ]
   }
